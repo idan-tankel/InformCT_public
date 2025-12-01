@@ -1,0 +1,44 @@
+{
+    "procedure": {
+        "INCIDENTAL LIVER MASS DETECTED ON CT": {
+            "< 1 cm": {
+                "Low-risk patient": "Benign, no further follow-up",
+                "High-risk patient": "Follow-up MRI in 3-6 months"
+            },
+            "1.0-1.5 cm": {
+                "Benign imaging features": "Benign, no further follow-up",
+                "Suspicious imaging features": "Hepatic MRI now",
+                "Flash-filling imaging feature": {
+                    "Low-risk patient": "Benign, no further follow-up",
+                    "High-risk patient": "Hepatic MRI now"
+                }
+            },
+            "> 1.5 cm": {
+                "Benign imaging features": "Benign, no further follow-up",
+                "Suspicious or Flash-filling imaging features": {
+                    "Low-risk patient": "Hepatic MRI now",
+                    "High-risk patient": "Hepatic MRI now or biopsy"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low-risk patient": "No known malignancy, no hepatic dysfunction, no hepatic risk factors [PDF reference: Page 1431]",
+        "high-risk patient": "Known malignancy with a propensity to metastasize to the liver, cirrhosis, and/or other hepatic risk factors [PDF reference: Page 1431]",
+        "Benign imaging features": "Sharp margin, homogeneous low attenuation (≤20 Hounsfield units) on noncontrast or portal venous-phase imaging, characteristic features of hemangiomas, focal nodular hyperplasia (FNH), focal fatty sparing or deposition, or perfusional changes [PDF reference: Page 1430, 1432]",
+        "Suspicious imaging features": "Ill-defined margins, heterogeneous density, mural thickening or nodularity, thick septa, intermediate to high attenuation on portal venous-phase imaging (>20 Hounsfield units, in the absence of pseudoenhancement), enhancement >20 Hounsfield units [PDF reference: Page 1430, 1432]",
+        "Flash-filling imaging feature": "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous-phase) postcontrast imaging [PDF reference: Page 1430, 1432]",
+        "Hepatic risk factors": "Hepatitis, nonalcoholic steatohepatitis, alcoholism, sclerosing cholangitis, primary biliary cirrhosis, choledochal cysts, hemochromatosis and other hereditary hepatic conditions, and anabolic steroid use [PDF reference: Page 1431]"
+    }
+}
+```
+
+### References:
+1. Low-risk patient: Page 1431: "Low-risk patients have no known malignancy, hepatic dysfunction, or hepatic risk factors."
+2. High-risk patient: Page 1431: "High-risk patients have known malignancies with a propensity to metastasize to the liver, cirrhosis, and/or other hepatic risk factors."
+3. Benign imaging features: Page 1430, 1432: "Benign features: sharp margin, homogeneous low attenuation (≤20 Hounsfield units) on noncontrast and/or portal venous-phase imaging, and characteristic features of hemangiomas, focal nodular hyperplasia (FNH), focal fatty sparing or deposition, or perfusional changes."
+4. Suspicious imaging features: Page 1430, 1432: "Suspicious features: ill-defined margins, heterogeneous density, mural thickening or nodularity, thick septa, and intermediate to high attenuation on portal venous-phase imaging (>20 Hounsfield units, in the absence of pseudoenhancement)."
+5. Flash-filling imaging feature: Page 1430, 1432: "Flash-filling feature: uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous-phase) postcontrast imaging."
+6. Hepatic risk factors: Page 1431: "Hepatic risk factors: hepatitis, nonalcoholic steatohepatitis, alcoholism, sclerosing cholangitis, primary biliary cirrhosis, choledochal cysts, hemochromatosis and other hereditary hepatic conditions, and anabolic steroid use."
+
+This JSON object is valid and provides comprehensive definitions and references from the provided PDF.

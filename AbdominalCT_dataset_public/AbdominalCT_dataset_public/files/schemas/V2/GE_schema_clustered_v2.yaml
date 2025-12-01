@@ -1,0 +1,2297 @@
+schema:
+  type: object
+  properties:
+    adrenal_gland_left_atrophy:
+      positive_sentence:
+      - atrophy
+      - adrenal gland left atrophy
+      negative_sentence:
+      - normal
+      - adrenal gland left normal
+      organ: adrenal gland left
+      type: bool
+      description: Reduction in size or wasting away of the left adrenal gland
+    adrenal_gland_left_hyperplasia:
+      positive_sentence:
+      - hyperplasia
+      - adrenal gland left hyperplasia
+      negative_sentence:
+      - normal
+      - adrenal gland left normal
+      organ: adrenal gland left
+      type: bool
+      description: Increase in the number of cells in the left adrenal gland, leading
+        to its enlargement
+    adrenal_gland_left_thickening:
+      positive_sentence:
+      - thickening
+      - adrenal gland left thickening
+      negative_sentence:
+      - normal
+      - adrenal gland left normal
+      organ: adrenal gland left
+      type: bool
+      description: Increased thickness of the left adrenal gland
+    adrenal_gland_left_nodules:
+      positive_sentence:
+      - nodules
+      - adrenal gland left nodules
+      - nodular lesion
+      negative_sentence:
+      - normal
+      - adrenal gland left normal
+      organ: adrenal gland left
+      type: bool
+      description: Small, rounded masses or lumps in the left adrenal gland
+    adrenal_gland_left_adenomas:
+      positive_sentence:
+      - adenomas
+      - adrenal gland left adenomas
+      negative_sentence:
+      - normal
+      - adrenal gland left normal
+      organ: adrenal gland left
+      type: bool
+      description: Benign tumors originating from the glandular tissue of the left
+        adrenal gland
+    adrenal_gland_right_mass:
+      positive_sentence:
+      - mass
+      - adrenal mass
+      - adrenal gland mass
+      - right adrenal mass
+      - right adrenal gland mass
+      - adrenal gland right mass
+      negative_sentence:
+      - normal adrenal gland
+      - 'adrenal gland: normal'
+      organ: adrenal_gland_right
+      type: bool
+      description: Any solid growth or mass in the right adrenal gland
+    adrenal_gland_right_hyperplasia:
+      positive_sentence:
+      - hyperplasia
+      - adrenal hyperplasia
+      - adrenal gland hyperplasia
+      - right adrenal hyperplasia
+      - right adrenal gland hyperplasia
+      - adrenal gland right hyperplasia
+      negative_sentence:
+      - normal adrenal gland
+      - 'adrenal gland: normal'
+      organ: adrenal_gland_right
+      type: bool
+      description: Increased cell production in the right adrenal gland leading to
+        enlargement
+    adrenal_gland_right_nodules:
+      positive_sentence:
+      - nodular image
+      - hypodense nodular image
+      - nodule
+      - adrenal nodule
+      - adrenal gland nodule
+      - right adrenal nodule
+      - right adrenal gland nodule
+      - adrenal gland right nodule
+      negative_sentence:
+      - normal adrenal gland
+      - 'adrenal gland: normal'
+      organ: adrenal_gland_right
+      type: bool
+      description: Small, rounded growths or nodules in the right adrenal gland
+    adrenal_gland_right_thickening:
+      positive_sentence:
+      - thickening
+      - adrenal thickening
+      - adrenal gland thickening
+      - right adrenal thickening
+      - right adrenal gland thickening
+      - adrenal gland right thickening
+      negative_sentence:
+      - normal adrenal gland
+      - 'adrenal gland: normal'
+      organ: adrenal_gland_right
+      type: bool
+      description: Increased thickness of the right adrenal gland tissue
+    adrenal_gland_right_adenomas:
+      positive_sentence:
+      - adenomas
+      - adrenal adenomas
+      - adrenal gland adenomas
+      - right adrenal adenomas
+      - right adrenal gland adenomas
+      - adrenal gland right adenomas
+      negative_sentence:
+      - normal adrenal gland
+      - 'adrenal gland: normal'
+      organ: adrenal_gland_right
+      type: bool
+      description: Benign tumors originating from the adrenal gland cortex in the
+        right adrenal gland
+    acute_appendicitis:
+      positive_sentence:
+      - acute appendicitis
+      - inflammatory changes
+      - inflammatory involvement
+      - inflammation
+      - inflamed
+      - infiltration
+      - infiltrate
+      - microperforation
+      negative_sentence:
+      - 'appendix: normal'
+      - normal appendix
+      organ: appendix
+      type: bool
+      description: Acute inflammation of the appendix, often requiring surgical intervention
+    appendiceal_thickening:
+      positive_sentence:
+      - thickened
+      - thickening
+      - thickened appendix
+      - thickened walls
+      - trabeculation
+      negative_sentence:
+      - 'appendix: normal'
+      - normal appendix
+      organ: appendix
+      type: bool
+      description: Increased thickness of the appendix walls, often indicative of
+        inflammation or other pathology
+    appendiceal_dilation:
+      positive_sentence:
+      - increased caliber
+      - dilated
+      negative_sentence:
+      - 'appendix: normal'
+      - normal appendix
+      organ: appendix
+      type: bool
+      description: Abnormal enlargement or widening of the appendix
+    appendiceal_hyperenhancement:
+      positive_sentence:
+      - hyperuptake
+      - increased enhancement
+      negative_sentence:
+      - 'appendix: normal'
+      - normal appendix
+      organ: appendix
+      type: bool
+      description: Increased contrast uptake in the appendix, often indicative of
+        inflammation or other pathology
+    appendicoliths:
+      positive_sentence:
+      - appendicoliths
+      negative_sentence:
+      - 'appendix: normal'
+      - normal appendix
+      organ: appendix
+      type: bool
+      description: Calcified deposits within the appendix, often associated with appendicitis
+    bladder_free_fluid:
+      positive_sentence:
+      - free fluid
+      - perivesical fluid
+      negative_sentence:
+      - no free fluid
+      - no perivesical fluid
+      organ: bladder
+      type: bool
+      description: Presence of free fluid around the bladder
+    bladder_obstruction:
+      positive_sentence:
+      - ureterohydronephrosis
+      - hydronephrosis
+      - ureteral obstruction
+      negative_sentence:
+      - no ureterohydronephrosis
+      - no hydronephrosis
+      organ: bladder
+      type: bool
+      description: Obstruction of the ureter leading to hydronephrosis
+    bladder_mass:
+      positive_sentence:
+      - mass
+      - dense lesion
+      - dense pedicled lesion
+      - tumor infiltration
+      - focal lesion
+      - neoplasia
+      - lesion
+      negative_sentence:
+      - no mass
+      - no lesion
+      organ: bladder
+      type: bool
+      description: Presence of a mass or lesion in the bladder
+    bladder_calcifications:
+      positive_sentence:
+      - calcifications
+      - bladder stones
+      negative_sentence:
+      - no calcifications
+      - no bladder stones
+      organ: bladder
+      type: bool
+      description: Presence of calcifications or stones in the bladder
+    bladder_thickening:
+      positive_sentence:
+      - mural thickening
+      - thickening
+      negative_sentence:
+      - no mural thickening
+      - no thickening
+      organ: bladder
+      type: bool
+      description: Thickening of the bladder wall
+    bladder_diverticulum:
+      positive_sentence:
+      - diverticulum
+      negative_sentence:
+      - no diverticulum
+      organ: bladder
+      type: bool
+      description: Presence of a diverticulum in the bladder
+    bladder_arboriform_images:
+      positive_sentence:
+      - arboriform images
+      negative_sentence:
+      - no arboriform images
+      organ: bladder
+      type: bool
+      description: Arboriform images seen in the bladder
+    bladder_catheter:
+      positive_sentence:
+      - Foley catheter
+      negative_sentence:
+      - no Foley catheter
+      organ: bladder
+      type: bool
+      description: Presence of a Foley catheter in the bladder
+    bladder_hyperuptake_lesion:
+      positive_sentence:
+      - focal hyperuptake lesion
+      - hyperuptake lesion
+      negative_sentence:
+      - no hyperuptake lesion
+      organ: bladder
+      type: bool
+      description: Presence of a hyperuptake lesion in the bladder
+    lytic_lesions:
+      positive_sentence:
+      - lytic lesion
+      - osteolytic injury
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Areas of bone destruction or loss, often seen in metastatic disease
+        or infections
+    hyperdensity:
+      positive_sentence:
+      - hyperdensity
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Increased bone density, which can be due to various conditions
+        including sclerosis or metastatic disease
+    metastatic_involvement:
+      positive_sentence:
+      - metastatic involvement
+      - blast predominance
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Presence of metastatic disease in the bones, indicating spread
+        from a primary cancer
+    sclerosis:
+      positive_sentence:
+      - sclerosis
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Abnormal hardening or increased density of bone tissue
+    fracture:
+      positive_sentence:
+      - fracture
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Break or crack in the bone
+    spondyloarthrosis:
+      positive_sentence:
+      - spondyloarthrosis
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Degenerative joint disease affecting the spine
+    arteriosclerosis:
+      positive_sentence:
+      - arteriosclerosis
+      negative_sentence:
+      - normal
+      organ: bones
+      type: bool
+      description: Thickening and hardening of the walls of the arteries, which can
+        affect blood supply to the bones
+    fluid_accumulation:
+      positive_sentence:
+      - free fluid
+      - increased fluid
+      - fluid
+      - liquid content
+      - liquid bands
+      - increased attenuation
+      negative_sentence:
+      - no fluid accumulation
+      organ: colon
+      type: bool
+      description: Presence of abnormal fluid accumulation in the colon
+    inflammatory_changes:
+      positive_sentence:
+      - inflammatory changes
+      - inflammatory appearance
+      - inflammatory
+      - inflammation
+      - inflammatory signs
+      - colitis
+      - enterocolitis
+      - pancolitis
+      - rectosigmoiditis
+      - peritonitis
+      - appendagitis
+      - epiploic appendagitis
+      - mesenteric panniculitis
+      negative_sentence:
+      - no inflammatory changes
+      organ: colon
+      type: bool
+      description: Inflammatory conditions affecting the colon
+    wall_thickening:
+      positive_sentence:
+      - mural thickening
+      - thickening
+      - thickened
+      - parietal thickening
+      - mucosal thickening
+      - thickened cecum
+      negative_sentence:
+      - no wall thickening
+      organ: colon
+      type: bool
+      description: Thickening of the colon wall
+    collections:
+      positive_sentence:
+      - wall collection
+      - collection
+      - laminar collection
+      - pericolic collections
+      - abscess
+      negative_sentence:
+      - no collections
+      organ: colon
+      type: bool
+      description: Presence of collections or abscesses in the colon
+    neoplastic_process:
+      positive_sentence:
+      - mass
+      - neoplasm
+      - neoplastic process
+      - neoformation
+      negative_sentence:
+      - no neoplastic process
+      organ: colon
+      type: bool
+      description: Presence of neoplastic growths or masses in the colon
+    diverticular_disease:
+      positive_sentence:
+      - diverticulosis
+      - diverticulum
+      - diverticular perforation
+      negative_sentence:
+      - no diverticular disease
+      organ: colon
+      type: bool
+      description: Presence of diverticula or complications related to diverticula
+        in the colon
+    post_surgical_changes:
+      positive_sentence:
+      - post-surgical changes
+      - splenectomy
+      negative_sentence:
+      - no post-surgical changes
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Changes in the spleen following surgical intervention
+    bowel_dilatation:
+      positive_sentence:
+      - distension
+      - dilatation
+      - dilation
+      negative_sentence:
+      - no bowel dilatation
+      organ: colon
+      type: bool
+      description: Dilatation or distension of the bowel
+    perforation:
+      positive_sentence:
+      - perforation
+      - diverticular perforation
+      negative_sentence:
+      - no perforation
+      organ: colon
+      type: bool
+      description: Presence of perforation in the colon
+    hernia:
+      positive_sentence:
+      - hernia
+      negative_sentence:
+      - no hernia
+      organ: colon
+      type: bool
+      description: Presence of hernia involving the colon
+    infarction:
+      positive_sentence:
+      - infarction
+      negative_sentence:
+      - no infarction
+      organ: colon
+      type: bool
+      description: Presence of infarction in the colon
+    edema:
+      positive_sentence:
+      - edema
+      negative_sentence:
+      - no edema
+      organ: colon
+      type: bool
+      description: Presence of edema in the colon
+    reactive_lymph_nodes:
+      positive_sentence:
+      - reactive lymph nodes
+      negative_sentence:
+      - no suspicious lymphadenopathy
+      - No suspicious intra-abdominal lymphadenopathy
+      organ: lymph nodes
+      type: bool
+      description: Lymph nodes that are reacting to infection or inflammation, typically
+        benign
+    involvement_of_adjacent_fat:
+      positive_sentence:
+      - involvement of adjacent fat
+      - loss of fatty planes
+      - infiltration
+      - spiculation
+      negative_sentence:
+      - no involvement of adjacent fat
+      organ: colon
+      type: bool
+      description: Involvement of adjacent fat or loss of fatty planes around the
+        colon
+    gallbladder_distension:
+      positive_sentence:
+      - distended
+      negative_sentence:
+      - 'gallbladder: normal'
+      - gallbladder not distended
+      organ: gallbladder
+      type: bool
+      description: Abnormal enlargement or swelling of the gallbladder
+    gallstones:
+      positive_sentence:
+      - lithiasis
+      - calcium lithiasis
+      - cholelithiasis
+      - microcalcifications
+      - microstones
+      negative_sentence:
+      - no stones
+      - normal
+      - not visualized
+      - absent
+      organ: gallbladder
+      type: bool
+      description: Presence of stones or calcifications within the gallbladder
+    cholecystitis:
+      positive_sentence:
+      - cholecystitis
+      - inflammatory changes
+      - parietal enhancement
+      - edema
+      - mural edema
+      negative_sentence:
+      - normal
+      - not visualized
+      - absent
+      organ: gallbladder
+      type: bool
+      description: Inflammation of the gallbladder
+    gallbladder_wall_thickening:
+      positive_sentence:
+      - thickened walls
+      - wall thickening
+      - thickening
+      - mural thickening
+      negative_sentence:
+      - normal
+      - not visualized
+      - absent
+      organ: gallbladder
+      type: bool
+      description: Abnormal thickening of the gallbladder wall
+    perivesicular_fluid:
+      positive_sentence:
+      - perivesicular fluid
+      - perihepatic fluid
+      - periventricular fluid
+      negative_sentence:
+      - normal
+      - not visualized
+      - absent
+      organ: gallbladder
+      type: bool
+      description: Presence of fluid around the gallbladder
+    gallbladder_absent:
+      positive_sentence:
+      - cholecystectomy
+      - cholecystectomy clips
+      - absent
+      - not visualized
+      negative_sentence:
+      - normal
+      organ: gallbladder
+      type: bool
+      description: Absence of the gallbladder, typically due to surgical removal
+    gallbladder_stenosis:
+      positive_sentence:
+      - stenosis
+      negative_sentence:
+      - normal
+      - not visualized
+      - absent
+      organ: gallbladder
+      type: bool
+      description: Narrowing of the gallbladder or its ducts
+    cholelithiasis:
+      positive_sentence:
+      - cholelithiasis
+      - lithiasis
+      - calcium lithiasis
+      negative_sentence:
+      - 'gallbladder: normal'
+      - no gallstones
+      organ: gallbladder
+      type: bool
+      description: Presence of gallstones in the gallbladder
+    cholecystectomy:
+      positive_sentence:
+      - cholecystectomy
+      - gallbladder not visualized
+      - not visualized
+      - surgical clips
+      - staples
+      - surgical staples
+      negative_sentence:
+      - 'gallbladder: normal'
+      - gallbladder present
+      organ: gallbladder
+      type: bool
+      description: Surgical removal of the gallbladder
+    bile_duct_dilation:
+      positive_sentence:
+      - dilation
+      - bile duct dilation
+      negative_sentence:
+      - undilated bile duct
+      - bile duct undilated
+      - non-dilated biliary tract
+      - undilated duct
+      organ: biliary tract
+      type: bool
+      description: Abnormal widening of the bile duct
+    gas_in_gallbladder:
+      positive_sentence:
+      - gas
+      negative_sentence:
+      - no gas in gallbladder
+      organ: gallbladder
+      type: bool
+      description: Presence of gas in the gallbladder
+    kidney_left_mass:
+      positive_sentence:
+      - mass
+      - hypodense image
+      - hypodensity
+      - renal mass
+      - left renal mass
+      - renal lesion
+      - left renal lesion
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Solid or hypodense lesions in the left kidney
+    kidney_left_cysts:
+      positive_sentence:
+      - renal cysts
+      - left renal cyst
+      - cysts
+      - simple cystic formation
+      - simple cortical cysts
+      - microcyst
+      - parapyelic cysts
+      # {renal cysts} *
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Fluid-filled sacs or cysts in the left kidney
+    kidney_left_calcifications:
+      positive_sentence:
+      - calcification
+      - microlithiasis
+      - lithiasis
+      - non-obstructive lithiasis
+      - renal lithiasis
+      - coralliform stone
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Presence of calcified deposits or stones in the left kidney
+    kidney_left_inflammation:
+      positive_sentence:
+      - nephritis
+      - non-obstructive pyelonephritis
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Inflammatory conditions affecting the left kidney
+    kidney_left_surgical_changes:
+      positive_sentence:
+      - surgical clips
+      - nephrectomy
+      - partial nephrectomy
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Surgical alterations or presence of surgical materials in the left
+        kidney
+    kidney_left_atrophy:
+      positive_sentence:
+      - atrophic
+      - atrophy
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Reduction in size or wasting away of the left kidney
+    kidney_left_thickening:
+      positive_sentence:
+      - thickening
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Increased thickness of the left kidney tissue
+    kidney_left_collections:
+      positive_sentence:
+      - abscess
+      - collection
+      - laminar collection
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Fluid or pus collections in the left kidney
+    kidney_left_diverticulum:
+      positive_sentence:
+      - diverticulum
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Outpouching or sac formation in the left kidney
+    kidney_left_engorgement:
+      positive_sentence:
+      - engorgement
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Swelling or congestion of the left kidney
+    kidney_left_retraction:
+      positive_sentence:
+      - retraction
+      - parenchymal retraction
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Pulling back or shrinking of the left kidney tissue
+    kidney_left_dilation:
+      positive_sentence:
+      - dilation
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Expansion or widening of the left kidney structures
+    kidney_left_double_excretory_system:
+      positive_sentence:
+      - double excretory system
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Presence of a duplicated excretory system in the left kidney
+    kidney_left_circumcaortic_vein:
+      positive_sentence:
+      - circumcaortic vein
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Presence of a vein encircling the aorta in the left kidney
+    kidney_left_nephrogram:
+      positive_sentence:
+      - nephrogram
+      - bilateral and symmetrical nephrogram
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Imaging appearance of the left kidney during a nephrogram phase
+    kidney_left_non_dilated_excretory_tract:
+      positive_sentence:
+      - non-dilated excretory tract
+      negative_sentence:
+      - normal
+      organ: kidney_left
+      type: bool
+      description: Normal appearance of the excretory tract in the left kidney
+    renal_cysts:
+      positive_sentence:
+      - renal cysts
+      - cysts
+      - Right kidney cysts
+      - simple cortical cysts
+      - Bosniak II cyst
+      - complicated cyst
+      - punctate microcyst
+      - parapylic cyst
+      - corticosinus cysts
+      negative_sentence:
+      - normal
+      - no cysts
+      organ: kidney_right
+      type: bool
+      description: Fluid-filled sacs within the kidney
+    renal_lithiasis:
+      positive_sentence:
+      - microlithiasis
+      - calcium lithiasis
+      - microstone
+      - lithiasis
+      - renal lithiasis
+      - calcification
+      negative_sentence:
+      - normal
+      - no stones
+      organ: kidney_right
+      type: bool
+      description: Presence of stones or calcifications in the kidney
+    renal_mass:
+      positive_sentence:
+      - mass
+      - nodular lesion
+      - nodule
+      - neoplasm
+      - angiomyolipoma
+      negative_sentence:
+      - normal
+      - no mass
+      organ: kidney_right
+      type: bool
+      description: Solid growths or masses in the kidney
+    renal_inflammation:
+      positive_sentence:
+      - pyelonephritis
+      - inflammatory changes
+      - inflammatory involvement
+      negative_sentence:
+      - normal
+      - no inflammation
+      organ: kidney_right
+      type: bool
+      description: Inflammatory conditions affecting the kidney
+    renal_scarring:
+      positive_sentence:
+      - cortical scars
+      - right renal cortical scar
+      - cortical scarring
+      negative_sentence:
+      - normal
+      - no scarring
+      organ: kidney_right
+      type: bool
+      description: Scarring of the renal cortex
+    renal_size:
+      positive_sentence:
+      - decreased size
+      - slightly decreased size
+      negative_sentence:
+      - normal
+      - normal size
+      organ: kidney_right
+      type: bool
+      description: Changes in the size of the kidney
+    renal_hypoperfusion:
+      positive_sentence:
+      - hypoperfusion
+      negative_sentence:
+      - normal
+      - normal perfusion
+      organ: kidney_right
+      type: bool
+      description: Reduced blood flow to the kidney
+    renal_fat_infiltration:
+      positive_sentence:
+      - fat infiltration
+      negative_sentence:
+      - normal
+      - no fat infiltration
+      organ: kidney_right
+      type: bool
+      description: Presence of fat within the kidney
+    renal_gas_bubble:
+      positive_sentence:
+      - gas bubble
+      negative_sentence:
+      - normal
+      - no gas bubble
+      organ: kidney_right
+      type: bool
+      description: Presence of gas within the kidney
+    renal_cortical_thinning:
+      positive_sentence:
+      - cortical thinning
+      negative_sentence:
+      - normal
+      - no cortical thinning
+      organ: kidney_right
+      type: bool
+      description: Thinning of the renal cortex
+    renal_heterogeneous_uptake:
+      positive_sentence:
+      - heterogeneous uptake
+      negative_sentence:
+      - normal
+      - homogeneous uptake
+      organ: kidney_right
+      type: bool
+      description: Uneven uptake of contrast or tracer in the kidney
+    renal_globular_appearance:
+      positive_sentence:
+      - globular appearance
+      negative_sentence:
+      - normal
+      - no globular appearance
+      organ: kidney_right
+      type: bool
+      description: Globular or rounded appearance of the kidney
+    renal_focality:
+      positive_sentence:
+      - focality
+      negative_sentence:
+      - normal
+      - no focality
+      organ: kidney_right
+      type: bool
+      description: Presence of focal lesions or abnormalities in the kidney
+    renal_hypodense_image:
+      positive_sentence:
+      - hypodense image
+      negative_sentence:
+      - normal
+      - no hypodense image
+      organ: kidney_right
+      type: bool
+      description: Hypodense areas within the kidney on imaging
+    renal_nephrogram:
+      positive_sentence:
+      - nephrogram
+      negative_sentence:
+      - normal
+      - no nephrogram
+      organ: kidney_right
+      type: bool
+      description: Imaging appearance of the kidney during the nephrographic phase
+    hepatic_cysts:
+      positive_sentence:
+      - cysts
+      - Hepatic cysts
+      - microcysts
+      - subcapsular cyst
+      - cystic images
+      - cystic lesion
+      - small cyst
+      - cystic appearance
+      negative_sentence:
+      - no cysts
+      - no cystic lesions
+      organ: liver
+      type: bool
+      description: Fluid-filled sacs within the liver
+    hepatic_steatosis:
+      positive_sentence:
+      - steatosis
+      - Minimal diffuse hepatic steatosis
+      - fat infiltration
+      - hepatic steatosis
+      - Mild diffuse hepatic steatosis
+      - fatty liver
+      - Diffuse hepatic steatosis
+      - Steatotic hepatic parenchyma
+      - Mild hepatic steatosis
+      - greater steatosis
+      - greater steatosis in segment IV
+      - mild diffuse steatosis
+      - respected area of steatosis
+      - mild steatosis
+      negative_sentence:
+      - no steatosis
+      - normal liver parenchyma
+      organ: liver
+      type: bool
+      description: Accumulation of fat in the liver
+    hepatic_hypodensity:
+      positive_sentence:
+      - decreased density
+      - hypodense
+      - low-density nodules
+      - hypodense center
+      - low density
+      - hypodense images
+      - hypodense nodular image
+      - hypodense nodules
+      - hypodense areas
+      - hypodense focal image
+      - low-attenuation lesion
+      - decrease in hepatic attenuation
+      - decreased attenuation
+      - decrease in attenuation
+      negative_sentence:
+      - normal density
+      - no hypodense lesions
+      organ: liver
+      type: bool
+      description: Areas of the liver that appear less dense on imaging
+    hepatic_solid_lesions:
+      positive_sentence:
+      - solid tumors
+      - tumor
+      - nodule
+      - lesions
+      - hepatic lesions
+      - nodular lesions
+      - solid focal lesion
+      - hypovascular lesions
+      - hypodense lesions
+      - nodular borders
+      - nodular lesions
+      negative_sentence:
+      - no solid lesions
+      - no focal lesions
+      organ: liver
+      type: bool
+      description: Non-fluid filled growths or masses in the liver
+    hepatic_metastasis:
+      positive_sentence:
+      - metastasis
+      - metastatic hepatomegaly
+      negative_sentence:
+      - no metastasis
+      - no metastatic disease
+      organ: liver
+      type: bool
+      description: Secondary malignant growths in the liver
+    hepatic_calcifications:
+      positive_sentence:
+      - calcified granuloma
+      negative_sentence:
+      - no calcifications
+      organ: liver
+      type: bool
+      description: Calcified deposits within the liver
+    hepatic_inflammation:
+      positive_sentence:
+      - chronic liver disease
+      - chronic disease
+      - advanced chronic liver disease
+      - liver disease
+      - slight changes in liver disease
+      - slight changes
+      - changes in liver disease
+      negative_sentence:
+      - no liver disease
+      - no chronic liver disease
+      organ: liver
+      type: bool
+      description: Inflammatory conditions affecting the liver
+    hepatic_enlargement:
+      positive_sentence:
+      - enlarged
+      - hepatomegaly
+      negative_sentence:
+      - normal liver size
+      - no hepatomegaly
+      organ: liver
+      type: bool
+      description: Enlargement of the liver
+    hepatic_vascular_changes:
+      positive_sentence:
+      - collateral circulation
+      negative_sentence:
+      - normal vascularity
+      organ: liver
+      type: bool
+      description: Changes in the liver's blood vessels
+    hepatic_fluid:
+      positive_sentence:
+      - free fluid
+      - fluid
+      - ascites
+      - subhepatic fluid
+      - scarce fluid
+      negative_sentence:
+      - no fluid
+      - no ascites
+      organ: liver
+      type: bool
+      description: Presence of fluid around the liver
+    hepatic_bile_duct_dilation:
+      positive_sentence:
+      - bile duct dilation
+      negative_sentence:
+      - no bile duct dilation
+      organ: liver
+      type: bool
+      description: Dilation of the bile ducts
+    hepatic_shape_changes:
+      positive_sentence:
+      - capsular retraction
+      - lobed margins
+      - globular edges
+      - nodular borders
+      negative_sentence:
+      - normal liver shape
+      organ: liver
+      type: bool
+      description: Changes in the shape or contour of the liver
+    fibrotic_changes:
+      positive_sentence:
+      - fibrotic changes
+      - fibroscarring
+      - fibroscarring lesion
+      - scarring
+      - scar
+      - scar lesion
+      negative_sentence:
+      - no fibrotic changes
+      - no scarring
+      organ: lung
+      type: bool
+      description: Presence of fibrotic tissue or scarring in the lung
+    adenopathy:
+      positive_sentence:
+      - adenopathy
+      - adenopathic conglomerate
+      - lymphadenopathy
+      negative_sentence:
+      - no adenopathy
+      - no lymphadenopathy
+      organ: lung
+      type: bool
+      description: Enlargement of lymph nodes in the lung
+    nodular_lesions:
+      positive_sentence:
+      - nodular lesions
+      - nodules
+      - Right pulmonary nodules
+      - Right nodules
+      - pseudonodular image
+      - micronodules
+      - micronodular involvement
+      - cavitated nodule
+      negative_sentence:
+      - no nodular lesions
+      - no nodules
+      organ: lung
+      type: bool
+      description: Presence of nodules or small rounded growths in the lung
+    calcifications:
+      positive_sentence:
+      - calcium deposit
+      - punctate lesion
+      negative_sentence:
+      - no calcifications
+      organ: lung
+      type: bool
+      description: Presence of calcium deposits in the lung
+    atelectasis:
+      positive_sentence:
+      - atelectasis
+      negative_sentence:
+      - no atelectasis
+      organ: lung
+      type: bool
+      description: Partial or complete collapse of the lung
+    cysts:
+      positive_sentence:
+      - cysts
+      - bullae
+      negative_sentence:
+      - no cysts
+      organ: lung
+      type: bool
+      description: Presence of cysts or bullae in the lung
+    hyperplasia:
+      positive_sentence:
+      - hyperplasia
+      negative_sentence:
+      - no hyperplasia
+      organ: lung
+      type: bool
+      description: Increase in the number of cells in the lung tissue
+    consolidation:
+      positive_sentence:
+      - consolidation
+      - condensation
+      negative_sentence:
+      - no consolidation
+      organ: lung
+      type: bool
+      description: Solidification of lung tissue due to accumulation of fluid or cells
+    effusion:
+      positive_sentence:
+      - effusion
+      - pleural effusion
+      - slight bilateral pleural effusion
+      - loculated fluid
+      - fluid
+      negative_sentence:
+      - no pleural effusion
+      organ: lung
+      type: bool
+      description: Accumulation of fluid in the pleural space
+    granulomas:
+      positive_sentence:
+      - microgranuloma
+      - granulomas
+      negative_sentence:
+      - no granulomas
+      organ: lung
+      type: bool
+      description: Presence of granulomas in the lung
+    emphysema:
+      positive_sentence:
+      - emphysema
+      negative_sentence:
+      - no emphysema
+      organ: lung
+      type: bool
+      description: Destruction of alveoli leading to enlarged air spaces in the lung
+    masses:
+      positive_sentence:
+      - mass
+      - masses
+      - neoplasm
+      - paratracheal masses
+      - parenchymal lesions
+      - parenchymal lesions reduction
+      - metastases
+      - cavitated lesion
+      negative_sentence:
+      - no masses
+      - no lesions
+      organ: lung
+      type: bool
+      description: Presence of abnormal growths or tumors in the lung
+    PTE:
+      positive_sentence:
+      - PTE
+      negative_sentence:
+      - no PTE
+      organ: lung
+      type: bool
+      description: Pulmonary thromboembolism
+    infiltrates:
+      positive_sentence:
+      - infiltrates
+      negative_sentence:
+      - no infiltrates
+      organ: lung
+      type: bool
+      description: Presence of substances such as fluid or cells within the lung tissue
+    bronchiectasis:
+      positive_sentence:
+      - bronchiectasis
+      negative_sentence:
+      - no bronchiectasis
+      organ: lung
+      type: bool
+      description: Permanent enlargement of parts of the airways of the lung
+    septal_thickening:
+      positive_sentence:
+      - septal thickenings
+      negative_sentence:
+      - no septal thickening
+      organ: lung
+      type: bool
+      description: Thickening of the septal walls in the lung
+    ground_glass_opacities:
+      positive_sentence:
+      - ground-glass opacities
+      - ground glass
+      - ground glass areas
+      negative_sentence:
+      - no ground-glass opacities
+      organ: lung
+      type: bool
+      description: Hazy opacities in the lung that do not obscure the underlying structures
+    cobblestone_pattern:
+      positive_sentence:
+      - cobblestone pattern
+      negative_sentence:
+      - no cobblestone pattern
+      organ: lung
+      type: bool
+      description: Appearance of the lung resembling a cobblestone pattern
+    decompensated_CHF:
+      positive_sentence:
+      - decompensated CHF
+      negative_sentence:
+      - no decompensated CHF
+      organ: lung
+      type: bool
+      description: Decompensated congestive heart failure affecting the lung
+    infection:
+      positive_sentence:
+      - possible viral infection
+      - possible infection
+      negative_sentence:
+      - no infection
+      organ: lung
+      type: bool
+      description: Possible infection in the lung
+    bronchial_wall_thickening:
+      positive_sentence:
+      - bronchial wall thickening
+      negative_sentence:
+      - no bronchial wall thickening
+      organ: lung
+      type: bool
+      description: Thickening of the bronchial walls in the lung
+    massive_reduction:
+      positive_sentence:
+      - Massive reduction
+      negative_sentence:
+      - no massive reduction
+      organ: lung
+      type: bool
+      description: Significant reduction in lung volume or function
+    centered_mediastinum:
+      positive_sentence:
+      - Centered mediastinum
+      negative_sentence:
+      - no centered mediastinum
+      organ: lung
+      type: bool
+      description: Mediastinum is centered
+    lymphadenopathy:
+      positive_sentence:
+      - adenopathy
+      - lymphadenopathy
+      - enlarged nodes
+      - adenopathies
+      - paratracheal adenopathies
+      - adenopathic conglomerate
+      - adenopathic dissemination
+      - lymphadenopathies
+      negative_sentence:
+      - no suspicious lymphadenopathy
+      - No suspicious intra-abdominal lymphadenopathy
+      organ: lymph nodes
+      type: bool
+      description: Enlargement of lymph nodes, often indicative of infection, inflammation,
+        or malignancy
+    calcified_lymph_nodes:
+      positive_sentence:
+      - Calcified nodes
+      - Calcified mesenteric nodes
+      negative_sentence:
+      - no suspicious lymphadenopathy
+      - No suspicious intra-abdominal lymphadenopathy
+      organ: lymph nodes
+      type: bool
+      description: Lymph nodes that have undergone calcification, often due to previous
+        infections or other chronic conditions
+    nonspecific_lymph_nodes:
+      positive_sentence:
+      - nonspecific nodes
+      - doubtful pathological character
+      - doubtful
+      - non-significant size
+      - small nodes
+      negative_sentence:
+      - no suspicious lymphadenopathy
+      - No suspicious intra-abdominal lymphadenopathy
+      organ: lymph nodes
+      type: bool
+      description: Lymph nodes that do not show specific characteristics of malignancy
+        or significant pathology
+    pancreatic_solid_lesions:
+      positive_sentence:
+      - mass
+      - nodule
+      - hypodense image
+      - neoformation
+      - focal hypodensity
+      - pseudomass
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Non-fluid filled growths or masses in the pancreas
+    pancreatic_inflammation:
+      positive_sentence:
+      - pancreatitis
+      - acute pancreatitis
+      - chronic pancreatitis
+      - inflammatory changes
+      - inflammation
+      - acute edematous pancreatitis
+      - edematous pancreatitis
+      - interstitial pancreatitis
+      - inflammatory involvement
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Inflammatory conditions affecting the pancreas
+    pancreatic_edema:
+      positive_sentence:
+      - edema
+      - edematous appearance
+      - acute edematous pancreatitis
+      - edematous pancreatitis
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Swelling or fluid accumulation in the pancreas
+    pancreatic_cysts:
+      positive_sentence:
+      - cyst
+      - cystic image
+      - pseudocysts
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Fluid-filled sacs within the pancreas
+    pancreatic_calcifications:
+      positive_sentence:
+      - calcifications
+      - microcalcifications
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Calcium deposits within the pancreas
+    pancreatic_dilation:
+      positive_sentence:
+      - dilation
+      - duct ectasia
+      - Wirsung's duct ectasia
+      - ectasia
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Enlargement or widening of the pancreatic ducts
+    pancreatic_fat_infiltration:
+      positive_sentence:
+      - increased fat density
+      - fat infiltration
+      - lipomatous infiltration
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Accumulation of fat within the pancreas
+    pancreatic_heterogeneity:
+      positive_sentence:
+      - heterogeneity
+      - irregularity
+      - blurring
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Irregular or mixed appearance of the pancreatic tissue
+    pancreatic_thickening:
+      positive_sentence:
+      - thickening
+      - diffuse thickening
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Increased thickness of the pancreatic tissue
+    pancreatic_size_increase:
+      positive_sentence:
+      - increased volume
+      - increase in size
+      - size increase
+      - increased diameter
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Enlargement of the pancreas
+    pancreatic_fluid_collections:
+      positive_sentence:
+      - peripancreatic collections
+      - collections
+      - fluid collection
+      - free fluid
+      - ascites
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Accumulation of fluid around the pancreas
+    pancreatic_postoperative_changes:
+      positive_sentence:
+      - postoperative changes
+      - splenectomy
+      - pancreatectomy
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Changes in the pancreas following surgery
+    pancreatic_venous_collaterality:
+      positive_sentence:
+      - venous collaterality
+      - circumcaortic vein
+      negative_sentence:
+      - normal
+      organ: pancreas
+      type: bool
+      description: Formation of collateral veins around the pancreas
+    portal_vein_patency:
+      positive_sentence:
+      - permeable splenoportal axis
+      - permeable splenoportal confluence
+      - permeable portal
+      - portal vein present
+      negative_sentence:
+      - normal
+      organ: portal vein
+      type: bool
+      description: Indicates that the portal vein and its branches are open and unobstructed
+    portal_hypertension:
+      positive_sentence:
+      - portal HT
+      - portal hypertension
+      - collateral circulation
+      negative_sentence:
+      - no portal hypertension
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Increased blood pressure within the portal venous system, often
+        affecting the spleen
+    vascular_calcification:
+      positive_sentence:
+      - calcified aneurysm
+      - vascular calcification
+      - calcified vessel
+      negative_sentence:
+      - normal
+      organ: vascular
+      type: bool
+      description: Presence of calcified deposits within the blood vessels
+    venous_collaterals:
+      positive_sentence:
+      - venous collaterality
+      - collateral veins
+      - venous collateral formation
+      negative_sentence:
+      - normal
+      organ: vascular
+      type: bool
+      description: Formation of alternative pathways for blood flow due to obstruction
+        or increased pressure in the main veins
+    vascular_stenosis:
+      positive_sentence:
+      - stenosis
+      - vascular narrowing
+      - vessel stenosis
+      negative_sentence:
+      - normal
+      organ: vascular
+      type: bool
+      description: Narrowing of the blood vessels, which can restrict blood flow
+    normal_vascular_structure:
+      positive_sentence:
+      - normal
+      negative_sentence:
+      - calcified aneurysm
+      - venous collaterality
+      - stenosis
+      - permeable splenoportal confluence
+      organ: vascular
+      type: bool
+      description: Normal appearance of the vascular structures without any abnormalities
+    prostate_enlargement:
+      positive_sentence:
+      - enlarged
+      - enlargement
+      - Slight enlargement
+      - hyperplasia
+      - BPH
+      negative_sentence:
+      - normal
+      organ: prostate
+      type: bool
+      description: Increase in size of the prostate gland, including benign prostatic
+        hyperplasia (BPH)
+    prostate_heterogeneity:
+      positive_sentence:
+      - heterogeneous
+      negative_sentence:
+      - normal
+      organ: prostate
+      type: bool
+      description: Non-uniform texture or composition of the prostate gland
+    prostate_post_surgical_changes:
+      positive_sentence:
+      - prostatectomy changes
+      negative_sentence:
+      - normal
+      organ: prostate
+      type: bool
+      description: Changes in the prostate gland following surgical removal or partial
+        removal of the prostate
+    small_intestine_distension:
+      positive_sentence:
+      - distension
+      - dilation
+      - caliber changes
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Abnormal enlargement or swelling of the small intestine
+    small_intestine_perforation:
+      positive_sentence:
+      - microperforation
+      - perforation
+      - intestinal perforation
+      - pneumoperitoneum
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Presence of a hole or tear in the small intestine
+    small_intestine_free_fluid:
+      positive_sentence:
+      - free fluid
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Presence of fluid in the abdominal cavity not contained within
+        the small intestine
+    small_intestine_hernia:
+      positive_sentence:
+      - hernia
+      - parastomal herniation
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Protrusion of the small intestine through an abnormal opening
+    small_intestine_diverticulum:
+      positive_sentence:
+      - diverticulum
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Presence of small pouches or sacs in the small intestine
+    small_intestine_thickening:
+      positive_sentence:
+      - thickening
+      - nodular thickening
+      - mural thickening
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Abnormal thickening of the walls of the small intestine
+    small_intestine_stenosis:
+      positive_sentence:
+      - stenosis
+      - occlusion
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Narrowing or blockage of the small intestine
+    small_intestine_eventration:
+      positive_sentence:
+      - eventration
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Protrusion of the small intestine through a weakened area of the
+        abdominal wall
+    small_intestine_ischemia:
+      positive_sentence:
+      - ischemia
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Reduced blood flow to the small intestine
+    small_intestine_inflammation:
+      positive_sentence:
+      - inflammatory changes
+      - mucosal hyperemia
+      - increased enhancement
+      - trabeculation
+      negative_sentence:
+      - normal
+      organ: small intestine
+      type: bool
+      description: Inflammatory conditions affecting the small intestine
+    splenomegaly:
+      positive_sentence:
+      - splenomegaly
+      - enlarged spleen
+      - increased size
+      - slightly enlarged spleen
+      negative_sentence:
+      - normal spleen size
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Enlargement of the spleen
+    splenic_infarction:
+      positive_sentence:
+      - splenic infarction
+      - infarction
+      - splenic hypodensities
+      negative_sentence:
+      - no splenic infarction
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Areas of tissue death in the spleen due to loss of blood supply
+    splenic_fluid_collection:
+      positive_sentence:
+      - free fluid
+      - fluid
+      - blood content
+      - collection
+      - perisplenic fluid
+      negative_sentence:
+      - no fluid collection
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Presence of fluid around or within the spleen
+    splenic_calcifications:
+      positive_sentence:
+      - calcified aneurysm
+      - microcalcification
+      - splenic calcifications
+      negative_sentence:
+      - no calcifications
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Presence of calcified deposits in the spleen
+    accessory_spleen:
+      positive_sentence:
+      - accessory spleen
+      - splenunculus
+      negative_sentence:
+      - no accessory spleen
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Presence of additional splenic tissue separate from the main spleen
+    splenic_lesions:
+      positive_sentence:
+      - focal lesion
+      - lesion
+      - hypodense focal image
+      - nodule
+      - angioma
+      - focality
+      - cyst
+      negative_sentence:
+      - no splenic lesions
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Abnormal growths or masses within the spleen
+    splenic_laceration:
+      positive_sentence:
+      - laceration
+      - small discontinuity
+      - discontinuity
+      - splenic discontinuity
+      negative_sentence:
+      - no splenic laceration
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Tears or cuts in the splenic tissue
+    splenic_perfusion_alteration:
+      positive_sentence:
+      - perfusion pattern alteration
+      - morphology alteration
+      negative_sentence:
+      - normal perfusion
+      - 'spleen: normal'
+      organ: spleen
+      type: bool
+      description: Changes in the blood flow or structure of the spleen
+    stomach_hernia:
+      positive_sentence:
+      - hernia
+      - hiatal hernia
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Protrusion of the stomach through the diaphragm or other abnormal
+        openings
+    stomach_thickening:
+      positive_sentence:
+      - thickening
+      - nodular thickening
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Abnormal thickening of the stomach wall
+    stomach_neoplasm:
+      positive_sentence:
+      - neoplasm
+      - nodule
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Abnormal growths or tumors in the stomach
+    stomach_diverticulum:
+      positive_sentence:
+      - GASTRIC diverticulum
+      - diverticulum
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Outpouchings or sacs in the stomach wall
+    stomach_edema:
+      positive_sentence:
+      - edema
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Swelling caused by fluid accumulation in the stomach
+    stomach_trabeculation:
+      positive_sentence:
+      - trabeculation
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Irregular ridges or folds in the stomach wall
+    stomach_collaterals:
+      positive_sentence:
+      - gastric collaterals
+      - collaterals
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Formation of collateral blood vessels in the stomach
+    stomach_post_surgery_changes:
+      positive_sentence:
+      - post-surgery changes
+      negative_sentence:
+      - normal
+      organ: stomach
+      type: bool
+      description: Changes in the stomach structure following surgical procedures
+    uterine_surgical_changes:
+      positive_sentence:
+      - hysterectomy changes
+      - Postoperative changes
+      - hysterectomy
+      - adnexectomy
+      negative_sentence:
+      - normal
+      organ: uterus
+      type: bool
+      description: Changes in the uterus due to surgical procedures such as hysterectomy
+        or adnexectomy
+    uterine_inflammation:
+      positive_sentence:
+      - inflammatory changes
+      negative_sentence:
+      - normal
+      organ: uterus
+      type: bool
+      description: Inflammatory conditions affecting the uterus
+    uterine_masses:
+      positive_sentence:
+      - mass
+      - myomatous
+      - fibroid
+      negative_sentence:
+      - normal
+      organ: uterus
+      type: bool
+      description: Presence of masses or growths in the uterus, including fibroids
+        and myomatous changes
+    uterine_dilation:
+      positive_sentence:
+      - dilation
+      negative_sentence:
+      - normal
+      organ: uterus
+      type: bool
+      description: Dilation of the uterus
+    intrauterine_device:
+      positive_sentence:
+      - intrauterine device
+      - IUD
+      negative_sentence:
+      - normal
+      organ: uterus
+      type: bool
+      description: Presence of an intrauterine device (IUD) in the uterus
+    uterine_fluid:
+      positive_sentence:
+      - liquid
+      - fluid
+      negative_sentence:
+      - normal
+      organ: uterus
+      type: bool
+      description: Presence of fluid or liquid in the uterus
+
+findings_to_labels_map:
+  atrophy: kidney_left_atrophy
+  hyperplasia: prostate_enlargement
+  normal: uterine_surgical_changes
+  thickening: stomach_thickening
+  nodules: nodular_lesions
+  adenomas: adrenal_gland_right_adenomas
+  nodular lesion: renal_mass
+  mass: uterine_masses
+  nodular image: adrenal_gland_right_nodules
+  hypodense nodular image: hepatic_hypodensity
+  nodule: stomach_neoplasm
+  acute appendicitis: acute_appendicitis
+  hyperuptake: appendiceal_hyperenhancement
+  increased caliber: appendiceal_dilation
+  thickened: wall_thickening
+  dilated: appendiceal_dilation
+  inflammatory changes: uterine_inflammation
+  increased enhancement: small_intestine_inflammation
+  inflammatory involvement: pancreatic_inflammation
+  microperforation: small_intestine_perforation
+  thickened appendix: appendiceal_thickening
+  infiltration: pancreatic_fat_infiltration
+  thickened walls: gallbladder_wall_thickening
+  trabeculation: stomach_trabeculation
+  inflammation: pancreatic_inflammation
+  appendicoliths: appendicoliths
+  inflamed: acute_appendicitis
+  infiltrate: acute_appendicitis
+  free fluid: splenic_fluid_collection
+  ureterohydronephrosis: bladder_obstruction
+  calcifications: pancreatic_calcifications
+  dense lesion: bladder_mass
+  dense pedicled lesion: bladder_mass
+  tumor infiltration: bladder_mass
+  mural thickening: small_intestine_thickening
+  diverticulum: stomach_diverticulum
+  arboriform images: bladder_arboriform_images
+  Foley catheter: bladder_catheter
+  focal lesion: splenic_lesions
+  neoplasia: bladder_mass
+  focal hyperuptake lesion: bladder_hyperuptake_lesion
+  hyperuptake lesion: bladder_hyperuptake_lesion
+  lesion: splenic_lesions
+  lytic lesion: lytic_lesions
+  osteolytic injury: lytic_lesions
+  hyperdensity: hyperdensity
+  metastatic involvement: metastatic_involvement
+  blast predominance: metastatic_involvement
+  sclerosis: sclerosis
+  fracture: fracture
+  spondyloarthrosis: spondyloarthrosis
+  arteriosclerosis: arteriosclerosis
+  increased fluid: fluid_accumulation
+  fluid: uterine_fluid
+  liquid content: fluid_accumulation
+  liquid bands: fluid_accumulation
+  increased attenuation: fluid_accumulation
+  inflammatory appearance: inflammatory_changes
+  inflammatory: inflammatory_changes
+  inflammatory signs: inflammatory_changes
+  colitis: inflammatory_changes
+  enterocolitis: inflammatory_changes
+  pancolitis: inflammatory_changes
+  rectosigmoiditis: inflammatory_changes
+  peritonitis: inflammatory_changes
+  appendagitis: inflammatory_changes
+  epiploic appendagitis: inflammatory_changes
+  mesenteric panniculitis: inflammatory_changes
+  parietal thickening: wall_thickening
+  mucosal thickening: wall_thickening
+  thickened cecum: wall_thickening
+  wall collection: collections
+  collection: splenic_fluid_collection
+  laminar collection: kidney_left_collections
+  pericolic collections: collections
+  abscess: kidney_left_collections
+  neoplasm: stomach_neoplasm
+  neoplastic process: neoplastic_process
+  neoformation: pancreatic_solid_lesions
+  diverticulosis: diverticular_disease
+  diverticular perforation: perforation
+  ileostomy: post_surgical_changes
+  post-surgical changes: post_surgical_changes
+  eventration: small_intestine_eventration
+  distension: small_intestine_distension
+  dilatation: bowel_dilatation
+  dilation: uterine_dilation
+  perforation: small_intestine_perforation
+  hernia: stomach_hernia
+  infarction: splenic_infarction
+  edema: stomach_edema
+  reactive lymph nodes: reactive_lymph_nodes
+  involvement of adjacent fat: involvement_of_adjacent_fat
+  loss of fatty planes: involvement_of_adjacent_fat
+  spiculation: involvement_of_adjacent_fat
+  distended: gallbladder_distension
+  distended gallbladder: gallbladder_distension
+  lithiasis: renal_lithiasis
+  calcium lithiasis: renal_lithiasis
+  cholelithiasis: cholelithiasis
+  microcalcifications: pancreatic_calcifications
+  microstones: gallstones
+  cholecystitis: cholecystitis
+  parietal enhancement: cholecystitis
+  mural edema: cholecystitis
+  wall thickening: gallbladder_wall_thickening
+  perivesicular fluid: perivesicular_fluid
+  perihepatic fluid: perivesicular_fluid
+  periventricular fluid: perivesicular_fluid
+  cholecystectomy: cholecystectomy
+  cholecystectomy clips: gallbladder_absent
+  absent: gallbladder_absent
+  not visualized: cholecystectomy
+  stenosis: small_intestine_stenosis
+  no stones: gallstones
+  surgical clips: kidney_left_surgical_changes
+  staples: cholecystectomy
+  surgical staples: cholecystectomy
+  bile duct dilation: hepatic_bile_duct_dilation
+  undilated bile duct: bile_duct_dilation
+  bile duct undilated: bile_duct_dilation
+  non-dilated biliary tract: bile_duct_dilation
+  undilated duct: bile_duct_dilation
+  gas: gas_in_gallbladder
+  hypodense image: pancreatic_solid_lesions
+  hypodensity: kidney_left_mass
+  renal cysts: renal_cysts
+  cysts: cysts
+  simple cystic formation: kidney_left_cysts
+  simple cortical cysts: renal_cysts
+  microcyst: kidney_left_cysts
+  parapyelic cysts: kidney_left_cysts
+  calcification: renal_lithiasis
+  microlithiasis: renal_lithiasis
+  non-obstructive lithiasis: kidney_left_calcifications
+  renal lithiasis: renal_lithiasis
+  coralliform stone: kidney_left_calcifications
+  nephritis: kidney_left_inflammation
+  non-obstructive pyelonephritis: kidney_left_inflammation
+  nephrectomy: kidney_left_surgical_changes
+  partial nephrectomy: kidney_left_surgical_changes
+  atrophic: kidney_left_atrophy
+  engorgement: kidney_left_engorgement
+  retraction: kidney_left_retraction
+  parenchymal retraction: kidney_left_retraction
+  double excretory system: kidney_left_double_excretory_system
+  circumcaortic vein: pancreatic_venous_collaterality
+  nephrogram: renal_nephrogram
+  bilateral and symmetrical nephrogram: kidney_left_nephrogram
+  non-dilated excretory tract: kidney_left_non_dilated_excretory_tract
+  fat infiltration: pancreatic_fat_infiltration
+  gas bubble: renal_gas_bubble
+  cortical scars: renal_scarring
+  decreased size: renal_size
+  slightly decreased size: renal_size
+  right renal cortical scar: renal_scarring
+  Bosniak II cyst: renal_cysts
+  microstone: renal_lithiasis
+  pyelonephritis: renal_inflammation
+  hypoperfusion: renal_hypoperfusion
+  Right kidney cysts: renal_cysts
+  cortical scarring: renal_scarring
+  complicated cyst: renal_cysts
+  punctate microcyst: renal_cysts
+  cortical thinning: renal_cortical_thinning
+  angiomyolipoma: renal_mass
+  corticosinus cysts: renal_cysts
+  heterogeneous uptake: renal_heterogeneous_uptake
+  globular appearance: renal_globular_appearance
+  parapylic cyst: renal_cysts
+  focality: splenic_lesions
+  steatosis: hepatic_steatosis
+  Hepatic cysts: hepatic_cysts
+  Minimal diffuse hepatic steatosis: hepatic_steatosis
+  decreased density: hepatic_hypodensity
+  hypodense: hepatic_hypodensity
+  lesions: hepatic_solid_lesions
+  low-density nodules: hepatic_hypodensity
+  hypodense center: hepatic_hypodensity
+  solid tumors: hepatic_solid_lesions
+  low density: hepatic_hypodensity
+  enlarged: splenomegaly
+  tumor: hepatic_solid_lesions
+  metastasis: hepatic_metastasis
+  calcified granuloma: hepatic_calcifications
+  hepatic steatosis: hepatic_steatosis
+  Mild diffuse hepatic steatosis: hepatic_steatosis
+  fatty liver: hepatic_steatosis
+  Diffuse hepatic steatosis: hepatic_steatosis
+  metastatic hepatomegaly: hepatic_metastasis
+  Steatotic hepatic parenchyma: hepatic_steatosis
+  non-specific millimetric images: hepatic_solid_lesions
+  microcysts: hepatic_cysts
+  hepatic lesions: hepatic_solid_lesions
+  hypovascular lesions: hepatic_solid_lesions
+  subcapsular cyst: hepatic_cysts
+  cystic images: hepatic_cysts
+  steatotic: hepatic_steatosis
+  cystic lesion: hepatic_cysts
+  hypodense images: hepatic_hypodensity
+  capsular retraction: hepatic_shape_changes
+  lobed margins: hepatic_shape_changes
+  LHD hypertrophy: hepatic_enlargement
+  nodular lesions: nodular_lesions
+  hemangiomas: hepatic_solid_lesions
+  Mild hepatic steatosis: hepatic_steatosis
+  greater steatosis: hepatic_steatosis
+  slight changes in liver disease: hepatic_inflammation
+  greater steatosis in segment IV: hepatic_steatosis
+  liver disease: hepatic_inflammation
+  Mild steatosis: hepatic_steatosis
+  slight changes: hepatic_inflammation
+  changes in liver disease: hepatic_inflammation
+  hypodense nodules: hepatic_hypodensity
+  small cyst: hepatic_cysts
+  collateral circulation: portal_hypertension
+  ascites: pancreatic_fluid_collections
+  chronic liver disease: hepatic_inflammation
+  globular edges: hepatic_shape_changes
+  chronic disease: hepatic_inflammation
+  mild diffuse steatosis: hepatic_steatosis
+  hypodense areas: hepatic_hypodensity
+  respected area of steatosis: hepatic_steatosis
+  subhepatic fluid: hepatic_fluid
+  scarce fluid: hepatic_fluid
+  nodular borders: hepatic_shape_changes
+  small size: hepatic_enlargement
+  advanced chronic liver disease: hepatic_inflammation
+  hepatomegaly: hepatic_enlargement
+  angiomas: hepatic_solid_lesions
+  hypodense lesions: hepatic_hypodensity
+  cystic appearance: hepatic_cysts
+  hypodense focal image: splenic_lesions
+  solid focal lesion: hepatic_solid_lesions
+  no focal lesions: hepatic_solid_lesions
+  homogeneous: hepatic_solid_lesions
+  decrease in hepatic attenuation: hepatic_hypodensity
+  decreased attenuation: hepatic_hypodensity
+  decrease in attenuation: hepatic_hypodensity
+  low-attenuation lesion: hepatic_hypodensity
+  fibrotic changes: fibrotic_changes
+  fibroscarring: fibrotic_changes
+  fibroscarring lesion: fibrotic_changes
+  scarring: fibrotic_changes
+  scar: fibrotic_changes
+  scar lesion: fibrotic_changes
+  adenopathy: lymphadenopathy
+  adenopathic conglomerate: lymphadenopathy
+  lymphadenopathy: lymphadenopathy
+  Right pulmonary nodules: nodular_lesions
+  Right nodules: nodular_lesions
+  pseudonodular image: nodular_lesions
+  micronodules: nodular_lesions
+  micronodular involvement: nodular_lesions
+  cavitated nodule: nodular_lesions
+  calcium deposit: calcifications
+  punctate lesion: calcifications
+  atelectasis: atelectasis
+  bullae: cysts
+  consolidation: consolidation
+  condensation: consolidation
+  effusion: effusion
+  pleural effusion: effusion
+  slight bilateral pleural effusion: effusion
+  loculated fluid: effusion
+  microgranuloma: granulomas
+  granulomas: granulomas
+  emphysema: emphysema
+  masses: masses
+  paratracheal masses: masses
+  parenchymal lesions: masses
+  parenchymal lesions reduction: masses
+  metastases: masses
+  cavitated lesion: masses
+  PTE: PTE
+  infiltrates: infiltrates
+  bronchiectasis: bronchiectasis
+  septal thickenings: septal_thickening
+  ground-glass opacities: ground_glass_opacities
+  ground glass: ground_glass_opacities
+  ground glass areas: ground_glass_opacities
+  cobblestone pattern: cobblestone_pattern
+  decompensated CHF: decompensated_CHF
+  possible viral infection: infection
+  possible infection: infection
+  bronchial wall thickening: bronchial_wall_thickening
+  Massive reduction: massive_reduction
+  Centered mediastinum: centered_mediastinum
+  enlarged nodes: lymphadenopathy
+  adenopathies: lymphadenopathy
+  paratracheal adenopathies: lymphadenopathy
+  adenopathic dissemination: lymphadenopathy
+  lymphadenopathies: lymphadenopathy
+  Calcified nodes: calcified_lymph_nodes
+  Calcified mesenteric nodes: calcified_lymph_nodes
+  nonspecific nodes: nonspecific_lymph_nodes
+  doubtful pathological character: nonspecific_lymph_nodes
+  doubtful: nonspecific_lymph_nodes
+  non-significant size: nonspecific_lymph_nodes
+  small nodes: nonspecific_lymph_nodes
+  No suspicious intra-abdominal lymphadenopathy: lymphadenopathy
+  no suspicious lymphadenopathy: lymphadenopathy
+  increased fat density: pancreatic_fat_infiltration
+  mass effect: pancreatic_solid_lesions
+  venous collaterality: venous_collaterals
+  pseudomass: pancreatic_solid_lesions
+  acute edematous pancreatitis: pancreatic_inflammation
+  heterogeneity: pancreatic_heterogeneity
+  pancreatitis: pancreatic_inflammation
+  increased volume: pancreatic_size_increase
+  acute pancreatitis: pancreatic_inflammation
+  edematous pancreatitis: pancreatic_inflammation
+  chronic pancreatitis: pancreatic_inflammation
+  irregularity: pancreatic_heterogeneity
+  increase in size: pancreatic_size_increase
+  size increase: pancreatic_size_increase
+  ectasia: pancreatic_dilation
+  increased diameter: pancreatic_size_increase
+  splenectomy: post_surgical_changes
+  pancreatectomy: pancreatic_postoperative_changes
+  cystic image: pancreatic_cysts
+  focal hypodensity: pancreatic_solid_lesions
+  duct ectasia: pancreatic_dilation
+  Wirsung's duct ectasia: pancreatic_dilation
+  blurring: pancreatic_heterogeneity
+  cyst: splenic_lesions
+  peripancreatic collections: pancreatic_fluid_collections
+  diffuse thickening: pancreatic_thickening
+  collections: pancreatic_fluid_collections
+  pseudocysts: pancreatic_cysts
+  fluid collection: pancreatic_fluid_collections
+  edematous appearance: pancreatic_edema
+  interstitial pancreatitis: pancreatic_inflammation
+  lipomatous infiltration: pancreatic_fat_infiltration
+  postoperative changes: pancreatic_postoperative_changes
+  permeable splenoportal axis: portal_vein_patency
+  permeable splenoportal confluence: normal_vascular_structure
+  permeable portal: portal_vein_patency
+  portal vein present: portal_vein_patency
+  portal hypertension: portal_hypertension
+  portal HT: portal_hypertension
+  calcified aneurysm: splenic_calcifications
+  enlargement: prostate_enlargement
+  Slight enlargement: prostate_enlargement
+  BPH: prostate_enlargement
+  heterogeneous: prostate_heterogeneity
+  prostatectomy changes: prostate_post_surgical_changes
+  caliber changes: small_intestine_distension
+  intestinal perforation: small_intestine_perforation
+  pneumoperitoneum: small_intestine_perforation
+  parastomal herniation: small_intestine_hernia
+  nodular thickening: stomach_thickening
+  occlusion: small_intestine_stenosis
+  ischemia: small_intestine_ischemia
+  mucosal hyperemia: small_intestine_inflammation
+  splenomegaly: splenomegaly
+  slightly enlarged: splenomegaly
+  increased size: splenomegaly
+  hypodensities: splenic_infarction
+  blood content: splenic_fluid_collection
+  microcalcification: splenic_calcifications
+  accessory spleen: accessory_spleen
+  angioma: splenic_lesions
+  laceration: splenic_laceration
+  small discontinuity: splenic_laceration
+  discontinuity: splenic_laceration
+  splenic discontinuity: splenic_laceration
+  perfusion pattern alteration: splenic_perfusion_alteration
+  morphology alteration: splenic_perfusion_alteration
+  hiatal hernia: stomach_hernia
+  GASTRIC diverticulum: stomach_diverticulum
+  gastric collaterals: stomach_collaterals
+  collaterals: stomach_collaterals
+  post-surgery changes: stomach_post_surgery_changes
+  hysterectomy changes: uterine_surgical_changes
+  Postoperative changes: uterine_surgical_changes
+  hysterectomy: uterine_surgical_changes
+  adnexectomy: uterine_surgical_changes
+  myomatous: uterine_masses
+  fibroid: uterine_masses
+  intrauterine device: intrauterine_device
+  IUD: intrauterine_device
+  liquid: uterine_fluid

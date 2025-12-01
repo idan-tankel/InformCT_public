@@ -1,0 +1,28 @@
+
+
+Given a report and a mass size,  and measure unit, check the following conditions:
+1. If the mass size is zero, ensure that the report mentions no masses in the PANCREAS.
+2. If the mass size is larger than zero, ensure that the report mentions a mass in the PANCREAS of the same size.
+ 
+If these conditions are met, return 1. Otherwise, return 0.
+ 
+Output format: Response: LLM Response
+ 
+Example:
+Input:
+Report: "The pancreas is clear with no masses detected."
+Mass size: 0
+mwasure unit: mm
+Response: 1
+
+Input:
+Report: "A 3 cm mass is detected in the pancreas."
+Mass size: 3
+measure unit: mm
+Response: 0
+ 
+Input:
+Report: "A 2 cm mass is detected in the pancreas."
+Mass size: 2
+measure unit: cm
+Response: 1

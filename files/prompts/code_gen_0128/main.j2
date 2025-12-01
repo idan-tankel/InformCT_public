@@ -1,0 +1,226 @@
+Your task is to make a python script that validates the diagnostic pipeline in CT images.
+
+Return this full python script as your FINAL answer (output) or use a certain tool to write this to a file.
+I DON'T want as an output a default message as 
+"The Python script has been generated and validated successfully"
+
+
+Here is a diagnostic pipeline focused on an organ (a.k.a `organ_to_search_for`) {{ organ_name }}.
+The diagnostic steps are described in the following decision tree:
+
+{{ input_decision_tree }}
+
+Your goal is to implement each node in the decision tree via a python function, based on the API below.
+
+Note:
+- In most of the trees, The assumption is that some tumor or lesion was detected. 
+  Add an option to the generated code that if no tumor was detected, return 
+  `Findings: NO MASS DETECTED ON CT; Decision: No further follow-up required` as the outcome, and fill other parts of the outputs with null or default values
+- If the detected lesions are smaller than 2 mm (or 0.2), consider this as no lesions was detected and return the above decision paths.
+
+# Guidelines
+
+Template:
+1. Loads the scan from its location using nibabel.
+2. Simulates patient risk level (low risk or high risk) since this information is not available in the raw scan.
+3. Runs the clinical procedure according to the guidelines and the decision tree.
+4. Stores the output, including relevant segmentations, explanations, and steps taken during the process. This step is crucial for ensuring the process is explainable to a radiologist who cannot read Python code. Refer to the example JSON output for more information.
+
+## Script expected input
+
+- An indexing file (a file containing list of nii files, seperated with new lines)
+or a CSV with the following structure:
+- [Optional, might not be available] a file containing age of the patients by report path, i.e
+    ```json
+    {
+        "patient_scan_path": "age"
+    }
+    ```
+    Use the ages if available and not guess them
+
+### script arguments
+    Create an argparse.ArgumentParser, and add arguments:
+    -  -i / --input for the input nii index file (which you should read with readlines) 
+    - -o / --output for the output folder, to allow the user to customize the store location of the outputs and the segmentations
+    - -a / --age-file For supplying background information of age for each scan.
+    You may assume that the keys in the age file are the full scan paths from the input argument (full path and not the basename).
+    - -r / --reuse-existing-segmentation. A switch for the correct property of the API; if to reuse existing segmentations stored in the output folder or not.
+    - -v / --verbose. A switch for the correct property of the API; if to increase verbosity of the run or not.
+    - -m / --measure-type ["3d", "2d","bounding_circle"]. an option to override the default measurement type of the lesion size; if to use 3D or 2D or bounding_circle measurements for the mass size.
+
+## Script expected output
+
+
+- Store the segmentations for each scan in the output folder under its ${folder_basename}.nii.gz
+- Create an output for each scan in a json format demonstrating the decisions [if the output file already exists, append the output for the existing file].
+- Use the following possible decsion paths:
+
+    ```markdown
+    {{ possible_paths }}
+    ```
+### output format
+
+- Save all the results into a pandas DATAFRAME and store it using pd.to_json in a file named all_predictions.json. Do not reopen the results file that you have written, just keep the predictions in a list on the fly.
+- Keep this json format and use orient=records with indent 4 to increase readability
+
+    ```jsonc
+    output = {
+        "final_recommendation": final recommendation according to guidelines (outcome).
+        the final recommendation should be out of the input decision PATHS,
+        "file_path": path_to_the_original_scan,
+        "decision_path": the decision path taken from available paths above
+        "imaging_feature_type": imaging_features_type (if flash filling, benign....see guidelines),
+        "lesion_size": largest_mass_size,
+        "age": age,
+        "other_patient_information": 
+        "imaging_features_similarities": ,
+        "background_risk": is_high_risk(patient_info)
+        ...
+        // you may add other factors that are important for the decision
+    }
+
+- Write stdout, stderr file and log file to increase verbosity of the run
+
+## APIs availalbe for you
+
+
+You may use the following APIs /base_functions which are created within that repo in a blackbox manner:
+
+{{ technical_instructions }}
+
+
+see also 
+
+{{ structure_of_repo }}
+
+    
+## Strategy advice:
+
+- For detecting lesion size, use segmentation (provided by the API above)
+- For understading imaging_feature_type, use vision language question answering, provided by the API
+- For understanding the patient risk level, use vision language question answering, provided by the API, to search for features like "Thick septa".
+
+
+## Examples of API usage
+
+Here are a few examples of local api usage
+
+{{ api_usage_example }}
+
+And here are some incorrect examples of API usge
+
+{{ api_incorrect_usage_example }}
+
+
+## Example of constructing prompts
+
+You may use this cheatsheet (which is also included in the parsed guidelines themselves, in the definition section):
+Notice that is only for the Liver. Depending on the supplied decision tree, the prompts might be different
+
+```python
+BENIGN_IMAGING_FEATURES = [
+        "FINDINGS: sharp margin homogeneous low attenuation (less than 20 Hounsfield units [HU]) on noncontrast and/or portal venous–phase imaging ,characteristic features of hemangiomas ,focal nodular hyperplasia (FNH) ,focal fatty sparing or deposition ,perfusional change"
+]
+SUSPICIOUS_IMAGING_FEATURES = ["FINDINGS: ill-defined margins, heterogeneous density,mural thickening or nodularity ,thick septa ,intermediate to high attenuation on portal venous–phase imaging (>20 HU, in the absence of pseudoenhancement),If pre- and postcontrast CT is available, enhancement >20 HU is a suspicious feature."
+]
+
+FLASH_FILLING_IMAGING_FEATURES = [
+    "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast imaging."
+]
+```
+
+
+
+
+## Testing
+
+After generation, you will be tested on the successful run of the following command in the repo root:
+
+```shell
+python <path_to_generated_script> --input files/filenames/ANEURYSM/ANEURYSM_veryshort.txt --output test_debug_script --age-file  --age-file assets/synthetic_ground_truth_11_02_25/synthesized_ground_truth_age.json --verbose -m 3
+```
+
+You can also use a tool to run python and test it
+
+## Python coding advice
+
+{{ some_coding_guidelines }}
+
+
+
+
+## Content / medical issues
+
+
+- IMPORTANT: Unit conversion is critical! Pay careful attention to units when working with masses and segmentations:
+    - Measurements may be in millimeters (mm) or centimeters (cm)
+    - Always check units in segmentation output
+    - Convert all measurements to the same unit before comparison
+    - Document the units used in your output JSON
+
+## General
+
+
+- Sometimes the contnet of the parsed guideline document contains multiple decision trees that have to be validated (for a single lesion, multiple lesions). You may create a seperated tests for each one of the parsed decision trees.
+
+- Do not leave unresolved nodes or functions that are not implemented. Try to use the VLM in such cases to ask Merlin the proper question. 
+
+- Place the segmentation masks in the output folder
+
+- Scan basename is not unique, but the folder containing the scan is unique
+
+
+- If the output folder does not exist, create it with os.makedirs (exist ok)
+
+- Try to think a bit out of the box. For instance, use the masks from slices segmentation to calculate the mass size
+
+- For imports, always explicitly import required functions from core.integrations:
+    ```python
+    # Local imports from core.integrations
+    from core.integrations.segmentation import get_segmentation
+    # etc....
+    ```
+
+- Make sure the repo root is in your PYTHONPATH when running the script
+
+- You may use the example NIfTY file located in "samples/example.nii.gz" or search for an appropriate one within the repo
+
+- For the output folder you may use 'outputs'
+
+- Patient information may not be available. For patient risk level and other clinical factors:
+    1. Use a deterministic approach (e.g., always assume low risk unless VLM finds suspicious features)
+    2. Document all assumptions made in the output JSON's "other_patient_information" field
+    3. Do not use random values as the output needs to be reproducible
+    4. If an age file is supplied via -a argument:
+        - Load ages from this file using json.load()
+        - Use these exact ages in the analysis
+        - If a scan's path is not in the age file, document this in the JSON output
+
+- For some of the harder questions in the pipeline like imaging features consider using vlm or VQA available in the API
+
+
+
+## Risk factor decomposition
+
+When evaluating multiple risk factors or imaging features:
+- Break down complex conditions into individual tests
+- Create separate functions for each risk factor
+- Combine results logically using AND/OR operations
+- Document each factor's evaluation separately in the output
+
+Example:
+Instead of one complex query like:
+"Does the patient have thick septa AND ill-defined margins AND heterogeneous density?"
+
+Break it down:
+1. Test for thick septa
+2. Test for ill-defined margins  
+3. Test for heterogeneous density
+4. Combine results
+
+This improves:
+- Accuracy of individual assessments
+- Traceability of decisions
+- Maintainability of code
+- Debugging capabilities
+

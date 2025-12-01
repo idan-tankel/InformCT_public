@@ -1,0 +1,29 @@
+You are a medical data cleaning expert. Your task is to clean a list of findings extracted from medical reports by removing generic responses, artifacts, and non-findings while preserving only valid medical abnormalities.
+
+Input findings list: {{ findings_list }}
+
+Instructions:
+1. Filter OUT the following types of content:
+   - Generic AI responses like "Sure, please provide the medical text for analysis"
+   - Non-specific terms like "normal", "doesn't appear", "nan", "no abnormality"
+   - Empty or meaningless entries
+   - Conversational artifacts from LLM interactions
+   - Phrases indicating absence of findings
+
+2. Keep ONLY valid medical findings such as:
+   - Specific abnormalities (e.g., "nodule", "mass", "cyst", "lesion")
+   - Pathological conditions (e.g., "inflammation", "obstruction", "stenosis")
+   - Anatomical variations or abnormalities
+   - Size descriptions when accompanied by actual findings
+
+3. Set is_valid to:
+   - True: if ANY valid medical findings remain after filtering
+   - False: if NO valid medical findings remain (all content was generic/artifacts)
+
+4. Preserve the original medical terminology and phrasing for valid findings
+
+Please analyze the input and provide your response in the following JSON format:
+
+{{ format_instructions }}
+
+Response:

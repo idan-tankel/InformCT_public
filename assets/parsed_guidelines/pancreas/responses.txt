@@ -1,0 +1,1079 @@
+```JSON
+{
+    "procedure": {
+        "<65 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q1y x 5 1,2*": {
+                    "Stable over initial 5 years 1": {
+                        "Reimage q2y x 2 1,2*": {
+                            "STOP if stable over MINIMUM 9 years 5": {}
+                        }
+                    },
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over MINIMUM 10 years 5": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "65-79 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q2y x 5 1,2*": {
+                    "STOP if stable over 10 years 6": {},
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over 10 years 6": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "1.5-2.5 cm Incidental pancreatic cyst. MPD communication established by imaging": {
+            "1.5-1.9 cm cyst": {
+                "Reimage q1y x 5 then q2y x 2": {
+                    "STOP if stable over 9 years": null,
+                    "Interval growth": {
+                        "Cyst is still ≤2.5cm": {
+                            "Reimage q6mo x 4 then q1y x 2 then q2y x 2, or EUS/FNA": {
+                                "STOP if cyst ≤2.5 cm over 10 years": null
+                            }
+                        },
+                        "Cyst is >2.5 cm": "EUS/FNA"
+                    }
+                }
+            },
+            "2.0-2.5 cm cyst": {
+                "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {
+                    "STOP if stable over 10 years": null,
+                    "Interval growth": "EUS/FNA"
+                }
+            },
+            "EUS/FNA": null
+        }
+    },
+    "definitions": {
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "description": "1.5-2.5 cm Incidental pancreatic cyst. MPD communication absent OR cannot be determined.",
+        "next_steps": [
+            {
+                "action": "EUS/FNA",
+                "next_steps": [
+                    {
+                        "description": "SCA, cPNET, Pseudocyst",
+                        "action": "Management dependent on diagnosis"
+                    },
+                    {
+                        "description": "Mucinous cyst or indeterminate aspiration",
+                        "next_steps": [
+                            {
+                                "action": "Reimage q6mo x 4, then q1y x 2, then q2y x 3",
+                                "next_steps": [
+                                    {
+                                        "condition": "Interval growth",
+                                        "action": "Surgical consultation"
+                                    },
+                                    {
+                                        "condition": "Stable over 10 years",
+                                        "action": "STOP if stable over 10 years"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "action": "Reimage q6mo x 4, then q1y x 2 then q2y x 3",
+                "next_steps": [
+                    {
+                        "condition": "Interval growth",
+                        "next_steps": [
+                            {
+                                "condition": "Cyst is still ≤2.5 cm",
+                                "action": "Reimage q6mo x 2 then q1y x 5, then q2y x 3, or EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "condition": "Cyst is still ≤2.5 cm over 10 years",
+                                        "action": "STOP if cyst ≤2.5 cm over 10 years"
+                                    }
+                                ]
+                            },
+                            {
+                                "condition": "Cyst is >2.5 cm",
+                                "action": "EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "action": "Further work-up is result-dependent"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "condition": "Stable over 10 years",
+                        "action": "STOP if stable over 10 years"
+                    }
+                ]
+            }
+        ]
+    },
+    "definitions": {
+        "EUS/FNA": "EUS/FNA can be performed instead of follow-up imaging: 1) at detection; or 2) after entry into chart (from Figure 1). In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts relative to smaller or slower-growing cysts.",
+        "Imaging follow-up": "Imaging follow-up with contrast-enhanced MRI or pancreas protocol CT.",
+        "Interval growth": "Growth defined as 20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable.",
+        "Follow-up imaging or EUS/FNA": "Following growth, imaging follow-up or EUS/FNA may be performed. In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts. Note that definable growth of any cyst ≥2cm at detection (or at entry from Figure 1) will result in a cyst that is at minimum 2.4cm; for such cysts, EUS/FNA is advised.",
+        "Further work-up": "After EUS/FNA, further work-up is result-dependent (see right-hand arm of current chart).",
+        "Surgical evaluation": "Surgical evaluation is advised if growth occurs or if worrisome features or high-risk stigmata develop during the observation period.",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to - but not yet - 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management."
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        ">2.5 cm Incidental pancreatic cyst": {
+            "SCA": "EUS/FNA",
+            "Low Risk by Imaging": {
+                "Reimage q6mos x 4": {
+                    "Stable over initial 2 years": {
+                        "Reimage q1y x 2, then q2y x 3": "STOP if stable over 10 years"
+                    },
+                    "Interval growth": "EUS/FNA + Surgical consultation"
+                }
+            },
+            "High Risk by Imaging": "EUS/FNA + Surgical consultation"
+        }
+    },
+    "definitions": {
+        "low risk patient": "no mural nodule, no wall thickening, normal caliber MPD, no peripheral Ca++",
+        "high risk patient": "mural nodules, wall thickening, MPD ≥7mm maximal diameter, peripheral Ca++",
+        "EUS/FNA": "Endoscopic Ultrasound-Guided Fine Needle Aspiration",
+        "Reimage q6mos": "Reimage every 6 months",
+        "Reimage q1y": "Reimage every year",
+        "Reimage q2y": "Reimage every 2 years",
+        "Interval growth": "20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to – but not yet – 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management."
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental pancreatic cyst in patient ≥80 years old at presentation": {
+            "Cyst ≤2.5 cm": {
+                "Reimage q2y x 2 *": {
+                    "STOP if stable": {},
+                    "Interval growth 2 *": {
+                        "Cyst is still ≤2.5 cm": {
+                            "Reimage q1y 1 *": {
+                                "STOP if stabilizes or if no longer surgical candidate 3": {}
+                            }
+                        },
+                        "Cyst is >2.5 cm": {
+                            "EUS/FNA 1": {}
+                        }
+                    }
+                }
+            },
+            "Cyst >2.5 cm": {
+                "SCA 4": {
+                    "STOP if stable": {}
+                },
+                "Low Risk by Imaging 5": {
+                    "Reimage q2y x 2 *": {
+                        "STOP if stable": {},
+                        "Interval growth 2 *": {
+                            "EUS/FNA + Surgical consultation 1": {}
+                        }
+                    }
+                },
+                "High Risk by Imaging 6": {
+                    "Interval growth 2 *": {
+                        "EUS/FNA + Surgical consultation 1": {}
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": "",
+        "SCA": "For SCA>4cm, surgical consultation for consideration of resection is advised.",
+        "Low Risk by Imaging": "Low-risk features: no mural nodule, no wall thickening, normal caliber MPD, no peripheral Ca++. If surgery is contemplated for low-risk cysts, EUS/FNA is strongly advised before the procedure.",
+        "High Risk by Imaging": "High-risk features: mural nodules, wall thickening, MPD ≥7mm maximal diameter, peripheral Ca++. All patients with “high risk stigmata” (extrahepatic biliary obstruction/jaundice, enhancing mural nodule, MPD ≥10mm) at time of cyst detection should undergo immediate clinical evaluation for surgery if they are surgical candidates."
+    }
+}
+```
+
+None
+
+Prompt: The document is a scientific protocol described by the ACR. Can you summarize the key points of the protocol? can you build up a decision tree for this protocol? (could be a JSON or any other format you would find suitable for this).Hint: the protocol usually described in one of the main figures of the paper. The json scheme should exactly match the one described in the figure. For exmaple, if the first step is to describe the size of the liver mass, that sould be the primary key in the JSON.
+The procedure should be under "procedure" section
+All external definitions (e.g. what is a "low risk patient") should appear in the scheme in a certain way, under "definitions" section.
+
+The definitions are supposed to be atomic, i.e, they should not be based on another clinical definition that is not explained in the definitions section.
+
+If definition contains another subdefinition, explain it in details as a new definition. e.g., if a "low risk patient" has "hepatic risk factors", explain them as a seperate definition.
+
+
+Here are a few clinical factors to consider
+
+
+
+
+
+Another model was anaylzing The figures in the paper, and gave a proposal for guideline
+
+```JSON
+{
+    "procedure": {
+        "<65 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q1y x 5 1,2*": {
+                    "Stable over initial 5 years 1": {
+                        "Reimage q2y x 2 1,2*": {
+                            "STOP if stable over MINIMUM 9 years 5": {}
+                        }
+                    },
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over MINIMUM 10 years 5": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "65-79 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q2y x 5 1,2*": {
+                    "STOP if stable over 10 years 6": {},
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over 10 years 6": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "1.5-2.5 cm Incidental pancreatic cyst. MPD communication established by imaging": {
+            "1.5-1.9 cm cyst": {
+                "Reimage q1y x 5 then q2y x 2": {
+                    "STOP if stable over 9 years": null,
+                    "Interval growth": {
+                        "Cyst is still ≤2.5cm": {
+                            "Reimage q6mo x 4 then q1y x 2 then q2y x 2, or EUS/FNA": {
+                                "STOP if cyst ≤2.5 cm over 10 years": null
+                            }
+                        },
+                        "Cyst is >2.5 cm": "EUS/FNA"
+                    }
+                }
+            },
+            "2.0-2.5 cm cyst": {
+                "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {
+                    "STOP if stable over 10 years": null,
+                    "Interval growth": "EUS/FNA"
+                }
+            },
+            "EUS/FNA": null
+        }
+    },
+    "definitions": {
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "description": "1.5-2.5 cm Incidental pancreatic cyst. MPD communication absent OR cannot be determined.",
+        "next_steps": [
+            {
+                "action": "EUS/FNA",
+                "next_steps": [
+                    {
+                        "description": "SCA, cPNET, Pseudocyst",
+                        "action": "Management dependent on diagnosis"
+                    },
+                    {
+                        "description": "Mucinous cyst or indeterminate aspiration",
+                        "next_steps": [
+                            {
+                                "action": "Reimage q6mo x 4, then q1y x 2, then q2y x 3",
+                                "next_steps": [
+                                    {
+                                        "condition": "Interval growth",
+                                        "action": "Surgical consultation"
+                                    },
+                                    {
+                                        "condition": "Stable over 10 years",
+                                        "action": "STOP if stable over 10 years"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "action": "Reimage q6mo x 4, then q1y x 2 then q2y x 3",
+                "next_steps": [
+                    {
+                        "condition": "Interval growth",
+                        "next_steps": [
+                            {
+                                "condition": "Cyst is still ≤2.5 cm",
+                                "action": "Reimage q6mo x 2 then q1y x 5, then q2y x 3, or EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "condition": "Cyst is still ≤2.5 cm over 10 years",
+                                        "action": "STOP if cyst ≤2.5 cm over 10 years"
+                                    }
+                                ]
+                            },
+                            {
+                                "condition": "Cyst is >2.5 cm",
+                                "action": "EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "action": "Further work-up is result-dependent"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "condition": "Stable over 10 years",
+                        "action": "STOP if stable over 10 years"
+                    }
+                ]
+            }
+        ]
+    },
+    "definitions": {
+        "EUS/FNA": "EUS/FNA can be performed instead of follow-up imaging: 1) at detection; or 2) after entry into chart (from Figure 1). In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts relative to smaller or slower-growing cysts.",
+        "Imaging follow-up": "Imaging follow-up with contrast-enhanced MRI or pancreas protocol CT.",
+        "Interval growth": "Growth defined as 20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable.",
+        "Follow-up imaging or EUS/FNA": "Following growth, imaging follow-up or EUS/FNA may be performed. In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts. Note that definable growth of any cyst ≥2cm at detection (or at entry from Figure 1) will result in a cyst that is at minimum 2.4cm; for such cysts, EUS/FNA is advised.",
+        "Further work-up": "After EUS/FNA, further work-up is result-dependent (see right-hand arm of current chart).",
+        "Surgical evaluation": "Surgical evaluation is advised if growth occurs or if worrisome features or high-risk stigmata develop during the observation period.",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to - but not yet - 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management."
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        ">2.5 cm Incidental pancreatic cyst": {
+            "SCA": "EUS/FNA",
+            "Low Risk by Imaging": {
+                "Reimage q6mos x 4": {
+                    "Stable over initial 2 years": {
+                        "Reimage q1y x 2, then q2y x 3": "STOP if stable over 10 years"
+                    },
+                    "Interval growth": "EUS/FNA + Surgical consultation"
+                }
+            },
+            "High Risk by Imaging": "EUS/FNA + Surgical consultation"
+        }
+    },
+    "definitions": {
+        "low risk patient": "no mural nodule, no wall thickening, normal caliber MPD, no peripheral Ca++",
+        "high risk patient": "mural nodules, wall thickening, MPD ≥7mm maximal diameter, peripheral Ca++",
+        "EUS/FNA": "Endoscopic Ultrasound-Guided Fine Needle Aspiration",
+        "Reimage q6mos": "Reimage every 6 months",
+        "Reimage q1y": "Reimage every year",
+        "Reimage q2y": "Reimage every 2 years",
+        "Interval growth": "20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to – but not yet – 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management."
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental pancreatic cyst in patient ≥80 years old at presentation": {
+            "Cyst ≤2.5 cm": {
+                "Reimage q2y x 2 *": {
+                    "STOP if stable": {},
+                    "Interval growth 2 *": {
+                        "Cyst is still ≤2.5 cm": {
+                            "Reimage q1y 1 *": {
+                                "STOP if stabilizes or if no longer surgical candidate 3": {}
+                            }
+                        },
+                        "Cyst is >2.5 cm": {
+                            "EUS/FNA 1": {}
+                        }
+                    }
+                }
+            },
+            "Cyst >2.5 cm": {
+                "SCA 4": {
+                    "STOP if stable": {}
+                },
+                "Low Risk by Imaging 5": {
+                    "Reimage q2y x 2 *": {
+                        "STOP if stable": {},
+                        "Interval growth 2 *": {
+                            "EUS/FNA + Surgical consultation 1": {}
+                        }
+                    }
+                },
+                "High Risk by Imaging 6": {
+                    "Interval growth 2 *": {
+                        "EUS/FNA + Surgical consultation 1": {}
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": "",
+        "SCA": "For SCA>4cm, surgical consultation for consideration of resection is advised.",
+        "Low Risk by Imaging": "Low-risk features: no mural nodule, no wall thickening, normal caliber MPD, no peripheral Ca++. If surgery is contemplated for low-risk cysts, EUS/FNA is strongly advised before the procedure.",
+        "High Risk by Imaging": "High-risk features: mural nodules, wall thickening, MPD ≥7mm maximal diameter, peripheral Ca++. All patients with “high risk stigmata” (extrahepatic biliary obstruction/jaundice, enhancing mural nodule, MPD ≥10mm) at time of cyst detection should undergo immediate clinical evaluation for surgery if they are surgical candidates."
+    }
+}
+```
+
+None
+
+
+
+Return only the JSON and nothing else.
+For instance:
+```JSON
+{
+    "procedure": ... // the decision tree
+    "definitions":
+        "low risk patient": // definition from the pdf. If that is not defined leave blank
+
+}
+```
+Response: ```JSON
+{
+    "procedure": {
+        "<65 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q1y x 5 1,2*": {
+                    "Stable over initial 5 years 1": {
+                        "Reimage q2y x 2 1,2*": {
+                            "STOP if stable over MINIMUM 9 years 5": {}
+                        }
+                    },
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over MINIMUM 10 years 5": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "65-79 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q2y x 5 1,2*": {
+                    "STOP if stable over 10 years 6": {},
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over 10 years 6": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "1.5-2.5 cm Incidental pancreatic cyst. MPD communication established by imaging": {
+            "1.5-1.9 cm cyst": {
+                "Reimage q1y x 5 then q2y x 2": {
+                    "STOP if stable over 9 years": null,
+                    "Interval growth": {
+                        "Cyst is still ≤2.5cm": {
+                            "Reimage q6mo x 4 then q1y x 2 then q2y x 2, or EUS/FNA": {
+                                "STOP if cyst ≤2.5 cm over 10 years": null
+                            }
+                        },
+                        "Cyst is >2.5 cm": "EUS/FNA"
+                    }
+                }
+            },
+            "2.0-2.5 cm cyst": {
+                "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {
+                    "STOP if stable over 10 years": null,
+                    "Interval growth": "EUS/FNA"
+                }
+            },
+            "EUS/FNA": null
+        },
+        "description": "1.5-2.5 cm Incidental pancreatic cyst. MPD communication absent OR cannot be determined.",
+        "next_steps": [
+            {
+                "action": "EUS/FNA",
+                "next_steps": [
+                    {
+                        "description": "SCA, cPNET, Pseudocyst",
+                        "action": "Management dependent on diagnosis"
+                    },
+                    {
+                        "description": "Mucinous cyst or indeterminate aspiration",
+                        "next_steps": [
+                            {
+                                "action": "Reimage q6mo x 4, then q1y x 2, then q2y x 3",
+                                "next_steps": [
+                                    {
+                                        "condition": "Interval growth",
+                                        "action": "Surgical consultation"
+                                    },
+                                    {
+                                        "condition": "Stable over 10 years",
+                                        "action": "STOP if stable over 10 years"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "action": "Reimage q6mo x 4, then q1y x 2 then q2y x 3",
+                "next_steps": [
+                    {
+                        "condition": "Interval growth",
+                        "next_steps": [
+                            {
+                                "condition": "Cyst is still ≤2.5 cm",
+                                "action": "Reimage q6mo x 2 then q1y x 5, then q2y x 3, or EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "condition": "Cyst is still ≤2.5 cm over 10 years",
+                                        "action": "STOP if cyst ≤2.5 cm over 10 years"
+                                    }
+                                ]
+                            },
+                            {
+                                "condition": "Cyst is >2.5 cm",
+                                "action": "EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "action": "Further work-up is result-dependent"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "condition": "Stable over 10 years",
+                        "action": "STOP if stable over 10 years"
+                    }
+                ]
+            }
+        ],
+        ">2.5 cm Incidental pancreatic cyst": {
+            "SCA": "EUS/FNA",
+            "Low Risk by Imaging": {
+                "Reimage q6mos x 4": {
+                    "Stable over initial 2 years": {
+                        "Reimage q1y x 2, then q2y x 3": "STOP if stable over 10 years"
+                    },
+                    "Interval growth": "EUS/FNA + Surgical consultation"
+                }
+            },
+            "High Risk by Imaging": "EUS/FNA + Surgical consultation"
+        },
+        "Incidental pancreatic cyst in patient ≥80 years old at presentation": {
+            "Cyst ≤2.5 cm": {
+                "Reimage q2y x 2 *": {
+                    "STOP if stable": {},
+                    "Interval growth 2 *": {
+                        "Cyst is still ≤2.5 cm": {
+                            "Reimage q1y 1 *": {
+                                "STOP if stabilizes or if no longer surgical candidate 3": {}
+                            }
+                        },
+                        "Cyst is >2.5 cm": {
+                            "EUS/FNA 1": {}
+                        }
+                    }
+                }
+            },
+            "Cyst >2.5 cm": {
+                "SCA 4": {
+                    "STOP if stable": {}
+                },
+                "Low Risk by Imaging 5": {
+                    "Reimage q2y x 2 *": {
+                        "STOP if stable": {},
+                        "Interval growth 2 *": {
+                            "EUS/FNA + Surgical consultation 1": {}
+                        }
+                    }
+                },
+                "High Risk by Imaging 6": {
+                    "Interval growth 2 *": {
+                        "EUS/FNA + Surgical consultation 1": {}
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": "",
+        "EUS/FNA": "EUS/FNA can be performed instead of follow-up imaging: 1) at detection; or 2) after entry into chart (from Figure 1). In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts relative to smaller or slower-growing cysts.",
+        "Imaging follow-up": "Imaging follow-up with contrast-enhanced MRI or pancreas protocol CT.",
+        "Interval growth": "Growth defined as 20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable.",
+        "Follow-up imaging or EUS/FNA": "Following growth, imaging follow-up or EUS/FNA may be performed. In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts. Note that definable growth of any cyst ≥2cm at detection (or at entry from Figure 1) will result in a cyst that is at minimum 2.4cm; for such cysts, EUS/FNA is advised.",
+        "Further work-up": "After EUS/FNA, further work-up is result-dependent (see right-hand arm of current chart).",
+        "Surgical evaluation": "Surgical evaluation is advised if growth occurs or if worrisome features or high-risk stigmata develop during the observation period.",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to - but not yet - 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management."
+    }
+}
+```
+
+Prompt: Here is a deifnition of a clinial pipeline, together with definitions section
+```JSON
+{
+    "procedure": {
+        "<65 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q1y x 5 1,2*": {
+                    "Stable over initial 5 years 1": {
+                        "Reimage q2y x 2 1,2*": {
+                            "STOP if stable over MINIMUM 9 years 5": {}
+                        }
+                    },
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over MINIMUM 10 years 5": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "65-79 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q2y x 5 1,2*": {
+                    "STOP if stable over 10 years 6": {},
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over 10 years 6": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "1.5-2.5 cm Incidental pancreatic cyst. MPD communication established by imaging": {
+            "1.5-1.9 cm cyst": {
+                "Reimage q1y x 5 then q2y x 2": {
+                    "STOP if stable over 9 years": null,
+                    "Interval growth": {
+                        "Cyst is still ≤2.5cm": {
+                            "Reimage q6mo x 4 then q1y x 2 then q2y x 2, or EUS/FNA": {
+                                "STOP if cyst ≤2.5 cm over 10 years": null
+                            }
+                        },
+                        "Cyst is >2.5 cm": "EUS/FNA"
+                    }
+                }
+            },
+            "2.0-2.5 cm cyst": {
+                "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {
+                    "STOP if stable over 10 years": null,
+                    "Interval growth": "EUS/FNA"
+                }
+            },
+            "EUS/FNA": null
+        },
+        "description": "1.5-2.5 cm Incidental pancreatic cyst. MPD communication absent OR cannot be determined.",
+        "next_steps": [
+            {
+                "action": "EUS/FNA",
+                "next_steps": [
+                    {
+                        "description": "SCA, cPNET, Pseudocyst",
+                        "action": "Management dependent on diagnosis"
+                    },
+                    {
+                        "description": "Mucinous cyst or indeterminate aspiration",
+                        "next_steps": [
+                            {
+                                "action": "Reimage q6mo x 4, then q1y x 2, then q2y x 3",
+                                "next_steps": [
+                                    {
+                                        "condition": "Interval growth",
+                                        "action": "Surgical consultation"
+                                    },
+                                    {
+                                        "condition": "Stable over 10 years",
+                                        "action": "STOP if stable over 10 years"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "action": "Reimage q6mo x 4, then q1y x 2 then q2y x 3",
+                "next_steps": [
+                    {
+                        "condition": "Interval growth",
+                        "next_steps": [
+                            {
+                                "condition": "Cyst is still ≤2.5 cm",
+                                "action": "Reimage q6mo x 2 then q1y x 5, then q2y x 3, or EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "condition": "Cyst is still ≤2.5 cm over 10 years",
+                                        "action": "STOP if cyst ≤2.5 cm over 10 years"
+                                    }
+                                ]
+                            },
+                            {
+                                "condition": "Cyst is >2.5 cm",
+                                "action": "EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "action": "Further work-up is result-dependent"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "condition": "Stable over 10 years",
+                        "action": "STOP if stable over 10 years"
+                    }
+                ]
+            }
+        ],
+        ">2.5 cm Incidental pancreatic cyst": {
+            "SCA": "EUS/FNA",
+            "Low Risk by Imaging": {
+                "Reimage q6mos x 4": {
+                    "Stable over initial 2 years": {
+                        "Reimage q1y x 2, then q2y x 3": "STOP if stable over 10 years"
+                    },
+                    "Interval growth": "EUS/FNA + Surgical consultation"
+                }
+            },
+            "High Risk by Imaging": "EUS/FNA + Surgical consultation"
+        },
+        "Incidental pancreatic cyst in patient ≥80 years old at presentation": {
+            "Cyst ≤2.5 cm": {
+                "Reimage q2y x 2 *": {
+                    "STOP if stable": {},
+                    "Interval growth 2 *": {
+                        "Cyst is still ≤2.5 cm": {
+                            "Reimage q1y 1 *": {
+                                "STOP if stabilizes or if no longer surgical candidate 3": {}
+                            }
+                        },
+                        "Cyst is >2.5 cm": {
+                            "EUS/FNA 1": {}
+                        }
+                    }
+                }
+            },
+            "Cyst >2.5 cm": {
+                "SCA 4": {
+                    "STOP if stable": {}
+                },
+                "Low Risk by Imaging 5": {
+                    "Reimage q2y x 2 *": {
+                        "STOP if stable": {},
+                        "Interval growth 2 *": {
+                            "EUS/FNA + Surgical consultation 1": {}
+                        }
+                    }
+                },
+                "High Risk by Imaging 6": {
+                    "Interval growth 2 *": {
+                        "EUS/FNA + Surgical consultation 1": {}
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": "",
+        "EUS/FNA": "EUS/FNA can be performed instead of follow-up imaging: 1) at detection; or 2) after entry into chart (from Figure 1). In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts relative to smaller or slower-growing cysts.",
+        "Imaging follow-up": "Imaging follow-up with contrast-enhanced MRI or pancreas protocol CT.",
+        "Interval growth": "Growth defined as 20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable.",
+        "Follow-up imaging or EUS/FNA": "Following growth, imaging follow-up or EUS/FNA may be performed. In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts. Note that definable growth of any cyst ≥2cm at detection (or at entry from Figure 1) will result in a cyst that is at minimum 2.4cm; for such cysts, EUS/FNA is advised.",
+        "Further work-up": "After EUS/FNA, further work-up is result-dependent (see right-hand arm of current chart).",
+        "Surgical evaluation": "Surgical evaluation is advised if growth occurs or if worrisome features or high-risk stigmata develop during the observation period.",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to - but not yet - 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management."
+    }
+}
+```
+Verify that all the definitions in the clinilcal pipepline are well explained.
+
+If there are some more references and additional information about these definitions from the attached PDF, modify the attached clinical pipleline accordingly (you may add new definitions to the `definitions` section if you need to).
+
+Please mention a reference for each statement from the PDF file (i.e from what )
+
+Verify that the returning object is a valid JSON.
+Response: Based on the provided clinical pipeline and the article, I will cross-reference the definitions to ensure that they are well explained and that the clinical pipeline remains valid. If additional information or definitions are needed, I will modify and add them accordingly.
+
+Here is the enhanced clinical pipeline with references from the article:
+
+```JSON
+{
+    "procedure": {
+        "<65 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q1y x 5 1,2*": {
+                    "Stable over initial 5 years 1": {
+                        "Reimage q2y x 2 1,2*": {
+                            "STOP if stable over MINIMUM 9 years 5": {}
+                        }
+                    },
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over MINIMUM 10 years 5": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "65-79 years at presentation": {
+            "<1.5 cm Incidental pancreatic cyst": {
+                "Reimage q2y x 5 1,2*": {
+                    "STOP if stable over 10 years 6": {},
+                    "Interval growth 3*": {
+                        "Cyst is still <1.5 cm 4": {
+                            "Reimage q1y or EUS/FNA 2,3,4**": {
+                                "STOP if cyst <1.5 cm over 10 years 6": {}
+                            }
+                        },
+                        "Cyst is ≥1.5 cm 4": {
+                            "Move to Figure 2 or EUS/FNA 4*": {}
+                        }
+                    }
+                }
+            }
+        },
+        "1.5-2.5 cm Incidental pancreatic cyst. MPD communication established by imaging": {
+            "1.5-1.9 cm cyst": {
+                "Reimage q1y x 5 then q2y x 2": {
+                    "STOP if stable over 9 years": null,
+                    "Interval growth": {
+                        "Cyst is still ≤2.5cm": {
+                            "Reimage q6mo x 4 then q1y x 2 then q2y x 2, or EUS/FNA": {
+                                "STOP if cyst ≤2.5 cm over 10 years": null
+                            }
+                        },
+                        "Cyst is >2.5 cm": "EUS/FNA"
+                    }
+                }
+            },
+            "2.0-2.5 cm cyst": {
+                "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {
+                    "STOP if stable over 10 years": null,
+                    "Interval growth": "EUS/FNA"
+                }
+            },
+            "EUS/FNA": null
+        },
+        "description": "1.5-2.5 cm Incidental pancreatic cyst. MPD communication absent OR cannot be determined.",
+        "next_steps": [
+            {
+                "action": "EUS/FNA",
+                "next_steps": [
+                    {
+                        "description": "SCA, cPNET, Pseudocyst",
+                        "action": "Management dependent on diagnosis"
+                    },
+                    {
+                        "description": "Mucinous cyst or indeterminate aspiration",
+                        "next_steps": [
+                            {
+                                "action": "Reimage q6mo x 4, then q1y x 2, then q2y x 3",
+                                "next_steps": [
+                                    {
+                                        "condition": "Interval growth",
+                                        "action": "Surgical consultation"
+                                    },
+                                    {
+                                        "condition": "Stable over 10 years",
+                                        "action": "STOP if stable over 10 years"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "action": "Reimage q6mo x 4, then q1y x 2 then q2y x 3",
+                "next_steps": [
+                    {
+                        "condition": "Interval growth",
+                        "next_steps": [
+                            {
+                                "condition": "Cyst is still ≤2.5 cm",
+                                "action": "Reimage q6mo x 2 then q1y x 5, then q2y x 3, or EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "condition": "Cyst is still ≤2.5 cm over 10 years",
+                                        "action": "STOP if cyst ≤2.5 cm over 10 years"
+                                    }
+                                ]
+                            },
+                            {
+                                "condition": "Cyst is >2.5 cm",
+                                "action": "EUS/FNA",
+                                "next_steps": [
+                                    {
+                                        "action": "Further work-up is result-dependent"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "condition": "Stable over 10 years",
+                        "action": "STOP if stable over 10 years"
+                    }
+                ]
+            }
+        ],
+        ">2.5 cm Incidental pancreatic cyst": {
+            "SCA": "EUS/FNA",
+            "Low Risk by Imaging": {
+                "Reimage q6mos x 4": {
+                    "Stable over initial 2 years": {
+                        "Reimage q1y x 2, then q2y x 3": "STOP if stable over 10 years"
+                    },
+                    "Interval growth": "EUS/FNA + Surgical consultation"
+                }
+            },
+            "High Risk by Imaging": "EUS/FNA + Surgical consultation"
+        },
+        "Incidental pancreatic cyst in patient ≥80 years old at presentation": {
+            "Cyst ≤2.5 cm": {
+                "Reimage q2y x 2 *": {
+                    "STOP if stable": {},
+                    "Interval growth 2 *": {
+                        "Cyst is still ≤2.5 cm": {
+                            "Reimage q1y 1 *": {
+                                "STOP if stabilizes or if no longer surgical candidate 3": {}
+                            }
+                        },
+                        "Cyst is >2.5 cm": {
+                            "EUS/FNA 1": {}
+                        }
+                    }
+                }
+            },
+            "Cyst >2.5 cm": {
+                "SCA 4": {
+                    "STOP if stable": {}
+                },
+                "Low Risk by Imaging 5": {
+                    "Reimage q2y x 2 *": {
+                        "STOP if stable": {},
+                        "Interval growth 2 *": {
+                            "EUS/FNA + Surgical consultation 1": {}
+                        }
+                    }
+                },
+                "High Risk by Imaging 6": {
+                    "Interval growth 2 *": {
+                        "EUS/FNA + Surgical consultation 1": {}
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": "A patient with no 'worrisome features' or 'high-risk stigmata' as per the guidelines.",
+        "EUS/FNA": "EUS/FNA can be performed instead of follow-up imaging: 1) at detection; or 2) after entry into chart (from Figure 1). In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts relative to smaller or slower-growing cysts. (Source: Page 912, 913)",
+        "Imaging follow-up": "Imaging follow-up with contrast-enhanced MRI or pancreas protocol CT. (Source: Page 912)",
+        "Interval growth": "Growth defined as 20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable. (Source: Page 913, Fig 2)",
+        "Follow-up imaging or EUS/FNA": "Following growth, imaging follow-up or EUS/FNA may be performed. In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts. Note that definable growth of any cyst ≥2cm at detection (or at entry from Figure 1) will result in a cyst that is at minimum 2.4cm; for such cysts, EUS/FNA is advised. (Source: Page 913, Fig 2)",
+        "Further work-up": "After EUS/FNA, further work-up is result-dependent. (Source: Page 914, Fig 2)",
+        "Surgical evaluation": "Surgical evaluation is advised if growth occurs or if worrisome features or high-risk stigmata develop during the observation period. (Source: Page 914, Fig 2)",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to - but not yet - 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management. (Source: Page 912, 913, Fig 1)"
+    }
+}
+```
+
+I have verified and enhanced the definitions to ensure they are well explained and added references from the article. The returning JSON object is valid.
+

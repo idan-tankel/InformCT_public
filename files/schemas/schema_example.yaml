@@ -1,0 +1,62 @@
+# that is an output scheme example
+schema:
+  type: object
+  properties:
+    risk_factors:
+      type: object
+      allow_multiple: true
+      description: "Patient risk factors affecting outcome, with supporting evidence. Here the focus is on patient background risk factors, not lesion-specific factors. List only factors which are explicitly mentioned in the report. do not invent or guess."
+      properties: &risk_factor_properties
+        factor_name: 
+          type: List[str]
+          description: "High risk factor name. If one of the allowed_values factors is mentioned in the report, include it here."
+          allow_multiple: True
+          allowed_values: *liver_high_risk_factors
+        factor_explanation:
+          type: str
+          description: "Evidence from report supporting this risk factor."
+    recommendation:
+      required: !!bool True
+      type: str
+      description: "Final recommendation for patient. (e.g., followup test, MRI, biopsy, track, no further followup)."
+      allowed_values: *allowed_recommendations
+
+    decision_tree_path:
+      required: !!bool True
+      type: str
+      description: "Path in decision guideline tree leading to recommendation. Notice that this value supposed to include also the 'Decision:...'"
+      allowed_values: *allowed_decision_paths
+    # organ:
+    explanation:
+      type: str
+      description: "Reason for the recommendation."
+    
+    # .......
+    patient_high_risk_factors:
+      type: object
+      allow_multiple: true
+      description: "High-risk patient factors with evidence."
+      properties: *risk_factor_properties
+    patient_low_risk_factors:
+      type: object
+      allow_multiple: true
+      description: "Low-risk patient factors with evidence."
+      properties: *risk_factor_properties
+
+    patient_lesions:
+      type: object
+      allow_multiple: true
+      description: "List of lesions with supporting evidence."
+      properties:
+        # subproperties defined for each lesion
+        # that is sample, additional ones aer availabe in YAML example
+        
+        size:
+          type: float
+          required: !!bool True
+          description: "Lesion size (numeric, no units; 0 if not mentioned).Notice that sometimes the size is mentioned as square (a x b mm), in that case, use the formula sqrt(a^2 + b^2) to calculate the length of the diagonal, and use that as size."
+          default: 0.0
+        units:
+          type: str
+          description: "Units for lesion size ('cm' or 'mm'; 'mm' if none)."
+          allowed_values: ["cm", "mm"]

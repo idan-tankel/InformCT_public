@@ -1,0 +1,138 @@
+liver_decision_paths: &allowed_decision_paths
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; Low-risk patient; Decision: Benign, no further follow-up"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; High-risk patient; Decision: Follow-up MRI in 3-6 months"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Benign imaging features; Decision: Benign, no further follow-up"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Suspicious imaging features; Decision: Hepatic MRI now"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Flash-filling imaging feature; Low-risk patient; Decision: Benign, no further follow-up"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Flash-filling imaging feature; High-risk patient; Decision: Hepatic MRI now"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Benign imaging features; Decision: Benign, no further follow-up"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or Flash-filling imaging features; Low-risk patient; Decision: Hepatic MRI now"
+-  "INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or Flash-filling imaging features; High-risk patient; Decision: Hepatic MRI now or biopsy"
+-  "Findings: NO LIVER MASS DETECTED ON CT; Decision: No further follow-up required"
+
+allowed_recommendations: &allowed_recommendations
+- "Benign, no further follow-up"
+- "Follow-up MRI in 3-6 months"
+- "Hepatic MRI now"
+- "Hepatic MRI now or biopsy"
+- "No further follow-up required"
+
+
+
+
+liver_high_risk_factors: &liver_high_risk_factors
+  - "hepatitis"
+  - "diabetes"
+  - "smoking"
+  - "family history of cancer"
+  - "obesity"
+  - "hypertension"
+
+
+
+
+schema:
+  type: object
+  properties:
+    risk_factors:
+      type: object
+      allow_multiple: true
+      description: "Patient risk factors affecting outcome, with supporting evidence. Here the focus is on patient background risk factors, not lesion-specific factors. List only factors which are explicitly mentioned in the report. do not invent or guess."
+      properties: &risk_factor_properties
+        factor_name: 
+          type: List[str]
+          description: "High risk factor name. If one of the allowed_values factors is mentioned in the report, include it here."
+          allow_multiple: True
+          allowed_values: *liver_high_risk_factors
+        factor_explanation:
+          type: str
+          description: "Evidence from report supporting this risk factor."
+    recommendation:
+      required: !!bool True
+      type: str
+      description: "Final recommendation for patient. (e.g., followup test, MRI, biopsy, track, no further followup)."
+      allowed_values: *allowed_recommendations
+
+    decision_tree_path:
+      required: !!bool True
+      type: str
+      description: "Path in decision guideline tree leading to recommendation. Notice that this value supposed to include also the 'Decision:...'"
+      allowed_values: *allowed_decision_paths
+    # organ:
+    explanation:
+      type: str
+      description: "Reason for the recommendation."
+    
+    #   required: !!bool True
+    #   type: str
+    #   description: "Organ the outcome focuses on."
+    is_patient_information_required:
+      required: !!bool True
+      type: bool
+      description: "Is more patient info needed for recommendation?"
+      allowed_values: [True, False]
+    patient_high_risk_factors:
+      type: object
+      allow_multiple: true
+      description: "High-risk patient factors with evidence."
+      properties: *risk_factor_properties
+    patient_low_risk_factors:
+      type: object
+      allow_multiple: true
+      description: "Low-risk patient factors with evidence."
+      properties: *risk_factor_properties
+
+    patient_lesions:
+      type: object
+      allow_multiple: true
+      description: "List of lesions with supporting evidence."
+      properties:
+        patient_lesion_organ:
+          type: str
+          description: "Organ of lesion."
+          allowed_values: ["liver", "kidney", "spleen", "pancreas", "adrenal gland", "gallbladder", "stomach", "intestine", "other"]
+        patient_lesion_location:
+          type: str
+          description: "Location of lesion, if available. If not, place 'none'"
+        patient_lesion_imaging_features:
+          required: !!bool True
+          type: str
+          description: "Imaging features of lesion. If there is no clear evidence of which featire this should be, keep it as none"
+          default: "none"
+          allowed_values: ["none","suspicious", "flash-filling", "benign"]
+        patient_lesion_explanation:
+          type: str
+          description: "Evidence from report supporting lesion description, should be directly quoted from the report"
+          required: !!bool True
+        patient_lesion_border:
+          type: str
+          description: "Border description."
+        patient_lesion_contents:
+          type: str
+          description: "Contents of lesion."
+        patient_lesion_enhancement:
+          type: str
+          description: "Enhancement pattern."
+        patient_lesion_growth:
+          type: str
+          description: "Growth pattern."
+        # patient_lesion_type:
+        #   description: "Type of lesion."
+        #   allowed_values: ['cyst', 'tumor']
+        
+        # mainly causes validation errors, since some of the data contains uncategorized masses, or lesions
+        patient_lesion_size:
+          type: float
+          required: !!bool True
+          description: "Lesion size (numeric, no units; 0 if not mentioned).Notice that sometimes the size is mentioned as square (a x b mm), in that case, use the formula sqrt(a^2 + b^2) to calculate the length of the diagonal, and use that as size."
+          default: 0.0
+        patient_lesion_units:
+          type: str
+          description: "Units for lesion size ('cm' or 'mm'; 'mm' if none)."
+          allowed_values: ["cm", "mm"]
+        patient_lesion_size_category:
+          description: "Size category per decision tree; most severe if multiple."
+    patient_risk:
+      type: str
+      description: "Overall patient risk (high/low), based on risk factors."
+      allowed_values: ["low", "high"]

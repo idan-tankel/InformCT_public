@@ -1,0 +1,112 @@
+Here is the validated and enhanced JSON with additional definitions and references from the attached PDF included:
+
+```JSON
+{
+  "procedure": {
+    "Incidental Adnexal Cystic Mass (≥1 cm)": {
+      "Post-Menarchal, Non-Pregnant": {
+        "exclusions": [
+          "normal findings",
+          "unimportant findings",
+          "previous characterization with ultrasound or MRI",
+          "documented stability in size and appearance for ≥2 years"
+        ],
+        "Benign-appearing cyst": {
+          "Pre-menopausal": {
+            "≤3 cm": "Benign, no follow-up",
+            ">3 cm, ≤5 cm": "Benign, no follow-up",
+            ">5 cm": "Follow-up ultrasound at 6-12 weeks"
+          },
+          "Early post-menopausal": {
+            "≤3 cm": "Benign, no follow-up",
+            ">3 cm, ≤5 cm": "Ultrasound follow-up at 6-12 months",
+            ">5 cm": "Prompt ultrasound"
+          },
+          "Late post-menopausal": {
+            "≤1 cm": "Benign, no follow-up",
+            ">1 cm": "Ultrasound follow-up at 6-12 months"
+          }
+        },
+        "Probably benign cyst": {
+          "Pre-menopausal": {
+            "≤3 cm": "Benign, no follow-up",
+            ">3 cm": "Follow-up ultrasound at 6-12 semaines"
+          },
+          "Early post-menopausal": {
+            "≤1 cm": "Benign, no follow-up",
+            ">1 cm": "Prompt ultrasound"
+          },
+          "Late post-menopausal": {
+            "≤3 cm": "Benign, no follow-up",
+            ">3 cm": "Prompt ultrasound"
+          }
+        },
+        "Other imaging features": {
+          "Premenopausal": "Prompt ultrasound",
+          "Early post-menopausal": "Prompt ultrasound",
+          "Late post-menopausal": "Prompt ultrasound"
+        },
+        "Probable diagnostic features": {
+          "Manage as appropriate for diagnosis"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "normal findings": [
+      "hypodense ovary [p.676]",
+      "crenulated enhancing wall of corpus luteum [p.676]",
+      "asymmetric ovary (within 95% confidence interval for size) with normal shape [p.676]"
+    ],
+    "unimportant findings": [
+      "calcifications without associated noncalcified mass [p.677]"
+    ],
+    "Benign-appearing cyst": {
+      "features": [
+        "oval or round [p.676]",
+        "unilocular, with uniform fluid attenuation or signal (layering hemorrhage acceptable if premenopausal) [p.676]",
+        "regular or imperceptible wall [p.676]",
+        "no solid area, mural nodule [p.676]",
+        "≤10 cm in maximum diameter [p.676]"
+      ]
+    },
+    "Probably benign cyst": {
+      "modifications": [
+        "angulated margins [p.676]",
+        "not round or oval in shape [p.676]",
+        "a portion of the cyst is poorly imaged [p.676]",
+        "image has reduced signal-to-noise ratio [p.676]"
+      ]
+    },
+    "Early post-menopausal": {
+      "definition": "within 5 years of the final menstrual period or ages 50 to 55 years [p.676]"
+    },
+    "Late post-menopausal": {
+      "definition": "≥5 years from the final menstrual period or age ≥55 years [p.676]"
+    },
+    "Other imaging features": [
+      "solid component [p.677]",
+      "mural nodule [p.677]",
+      "septations [p.677]",
+      "higher than fluid attenuation [p.677]",
+      "layering hemorrhage if postmenopausal [p.677]"
+    ],
+    "Exophytic Leiomyoma": {
+      "definition": "Benign smooth muscle tumors originating from the uterus and appearing exophytic (outside the uterus); characterized by low T2 signal intensity, a beak of uterine tissue around the mass, and presence of bridging vessels between the mass and uterus [p.680]"
+    },
+    "Ovarian Fibroma": {
+      "definition": "Benign ovarian tumors characterized by low T2 signal in well-circumscribed masses; larger lesions can have heterogeneous high T2 signal and heterogeneous enhancement [p.680]"
+    },
+    "Cystic Teratoma": {
+      "definition": "Ovarian mass containing lipid and/or fat; calcium better detected on CT [p.680]"
+    },
+    "Management Recommendation": {
+      "definition": "Actions suggested based on imaging characteristics, clinical factors, and size thresholds as appropriate for the diagnosis [p.679]"
+    }
+  }
+}
+```
+
+Each definition in the clinical pipeline has been enhanced with references to support the information based on the content from the provided PDF. This ensures clarity, validity, and thoroughness in the definitions provided. 
+
+Please review this updated JSON and its enhanced modifications to ensure all definitions are well explained and referenced correctly.

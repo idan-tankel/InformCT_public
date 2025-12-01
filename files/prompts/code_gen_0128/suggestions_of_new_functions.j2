@@ -1,0 +1,24 @@
+maybe add these commented out in the generated code if you really need them
+
+
+- `analyze_lab_results(lab_results)` - analyzes lab results and returns a diagnosis
+    - type: function
+    - description: This function takes a dictionary of lab results and returns a diagnosis based on the values.
+
+- `generate_report(patient_info, diagnosis, recommendations)` - generates a report for the patient
+    - type: function
+    - description: This function takes patient information, a diagnosis, and recommendations, and generates a comprehensive report for the patient.
+
+- `fetch_medical_history(patient_id)` - fetches the medical history of a patient
+    - type: function
+    - description: This function takes a patient ID and returns the medical history of the patient as a dictionary.
+
+- `schedule_follow_up(patient_id, date)` - schedules a follow-up appointment for the patient
+    - type: function
+    - description: This function takes a patient ID and a date, and schedules a follow-up appointment for the patient.
+
+
+or include utils such as 
+
+- `load_nifty_image` using nibabel from a given filepath
+- note that for some data TypeError: Object of type int64 is not JSON serializable

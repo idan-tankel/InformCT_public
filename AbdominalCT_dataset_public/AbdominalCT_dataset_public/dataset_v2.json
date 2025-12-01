@@ -1,0 +1,223 @@
+{
+    "adrenal gland left": [
+        "adrenal_gland_left_atrophy",
+        "adrenal_gland_left_hyperplasia",
+        "adrenal_gland_left_thickening",
+        "adrenal_gland_left_nodules",
+        "adrenal_gland_left_adenomas"
+    ],
+    "adrenal_gland_right": [
+        "adrenal_gland_right_mass",
+        "adrenal_gland_right_hyperplasia",
+        "adrenal_gland_right_nodules",
+        "adrenal_gland_right_thickening",
+        "adrenal_gland_right_adenomas"
+    ],
+    "appendix": [
+        "acute_appendicitis",
+        "appendiceal_thickening",
+        "appendiceal_dilation",
+        "appendiceal_hyperenhancement",
+        "appendicoliths"
+    ],
+    "biliary tract": [
+        "bile_duct_dilation"
+    ],
+    "bladder": [
+        "bladder_free_fluid",
+        "bladder_obstruction",
+        "bladder_mass",
+        "bladder_calcifications",
+        "bladder_thickening",
+        "bladder_diverticulum",
+        "bladder_arboriform_images",
+        "bladder_catheter",
+        "bladder_hyperuptake_lesion"
+    ],
+    "bones": [
+        "lytic_lesions",
+        "hyperdensity",
+        "metastatic_involvement",
+        "sclerosis",
+        "fracture",
+        "spondyloarthrosis",
+        "arteriosclerosis"
+    ],
+    "colon": [
+        "fluid_accumulation",
+        "inflammatory_changes",
+        "wall_thickening",
+        "collections",
+        "neoplastic_process",
+        "diverticular_disease",
+        "bowel_dilatation",
+        "perforation",
+        "hernia",
+        "infarction",
+        "edema",
+        "involvement_of_adjacent_fat"
+    ],
+    "gallbladder": [
+        "gallbladder_distension",
+        "gallstones",
+        "cholecystitis",
+        "gallbladder_wall_thickening",
+        "perivesicular_fluid",
+        "gallbladder_absent",
+        "gallbladder_stenosis",
+        "cholelithiasis",
+        "cholecystectomy",
+        "gas_in_gallbladder"
+    ],
+    "kidney_left": [
+        "kidney_left_mass",
+        "kidney_left_cysts",
+        "kidney_left_calcifications",
+        "kidney_left_inflammation",
+        "kidney_left_surgical_changes",
+        "kidney_left_atrophy",
+        "kidney_left_thickening",
+        "kidney_left_collections",
+        "kidney_left_diverticulum",
+        "kidney_left_engorgement",
+        "kidney_left_retraction",
+        "kidney_left_dilation",
+        "kidney_left_double_excretory_system",
+        "kidney_left_circumcaortic_vein",
+        "kidney_left_nephrogram",
+        "kidney_left_non_dilated_excretory_tract"
+    ],
+    "kidney_right": [
+        "renal_cysts",
+        "renal_lithiasis",
+        "renal_mass",
+        "renal_inflammation",
+        "renal_scarring",
+        "renal_size",
+        "renal_hypoperfusion",
+        "renal_fat_infiltration",
+        "renal_gas_bubble",
+        "renal_cortical_thinning",
+        "renal_heterogeneous_uptake",
+        "renal_globular_appearance",
+        "renal_focality",
+        "renal_hypodense_image",
+        "renal_nephrogram"
+    ],
+    "liver": [
+        "hepatic_cysts",
+        "hepatic_steatosis",
+        "hepatic_hypodensity",
+        "hepatic_solid_lesions",
+        "hepatic_metastasis",
+        "hepatic_calcifications",
+        "hepatic_inflammation",
+        "hepatic_enlargement",
+        "hepatic_vascular_changes",
+        "hepatic_fluid",
+        "hepatic_bile_duct_dilation",
+        "hepatic_shape_changes"
+    ],
+    "lung": [
+        "fibrotic_changes",
+        "adenopathy",
+        "nodular_lesions",
+        "calcifications",
+        "atelectasis",
+        "cysts",
+        "hyperplasia",
+        "consolidation",
+        "effusion",
+        "granulomas",
+        "emphysema",
+        "masses",
+        "PTE",
+        "infiltrates",
+        "bronchiectasis",
+        "septal_thickening",
+        "ground_glass_opacities",
+        "cobblestone_pattern",
+        "decompensated_CHF",
+        "infection",
+        "bronchial_wall_thickening",
+        "massive_reduction",
+        "centered_mediastinum"
+    ],
+    "lymph nodes": [
+        "reactive_lymph_nodes",
+        "lymphadenopathy",
+        "calcified_lymph_nodes",
+        "nonspecific_lymph_nodes"
+    ],
+    "pancreas": [
+        "pancreatic_solid_lesions",
+        "pancreatic_inflammation",
+        "pancreatic_edema",
+        "pancreatic_cysts",
+        "pancreatic_calcifications",
+        "pancreatic_dilation",
+        "pancreatic_fat_infiltration",
+        "pancreatic_heterogeneity",
+        "pancreatic_thickening",
+        "pancreatic_size_increase",
+        "pancreatic_fluid_collections",
+        "pancreatic_postoperative_changes",
+        "pancreatic_venous_collaterality"
+    ],
+    "portal vein": [
+        "portal_vein_patency"
+    ],
+    "prostate": [
+        "prostate_enlargement",
+        "prostate_heterogeneity",
+        "prostate_post_surgical_changes"
+    ],
+    "small intestine": [
+        "small_intestine_distension",
+        "small_intestine_perforation",
+        "small_intestine_free_fluid",
+        "small_intestine_hernia",
+        "small_intestine_diverticulum",
+        "small_intestine_thickening",
+        "small_intestine_stenosis",
+        "small_intestine_eventration",
+        "small_intestine_ischemia",
+        "small_intestine_inflammation"
+    ],
+    "spleen": [
+        "post_surgical_changes",
+        "portal_hypertension",
+        "splenomegaly",
+        "splenic_infarction",
+        "splenic_fluid_collection",
+        "splenic_calcifications",
+        "accessory_spleen",
+        "splenic_lesions",
+        "splenic_laceration",
+        "splenic_perfusion_alteration"
+    ],
+    "stomach": [
+        "stomach_hernia",
+        "stomach_thickening",
+        "stomach_neoplasm",
+        "stomach_diverticulum",
+        "stomach_edema",
+        "stomach_trabeculation",
+        "stomach_collaterals",
+        "stomach_post_surgery_changes"
+    ],
+    "uterus": [
+        "uterine_surgical_changes",
+        "uterine_inflammation",
+        "uterine_masses",
+        "uterine_dilation",
+        "intrauterine_device",
+        "uterine_fluid"
+    ],
+    "vascular": [
+        "vascular_calcification",
+        "venous_collaterals",
+        "vascular_stenosis",
+        "normal_vascular_structure"
+    ]
+}

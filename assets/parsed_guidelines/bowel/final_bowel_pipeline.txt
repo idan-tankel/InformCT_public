@@ -1,0 +1,94 @@
+```JSON
+{
+    "procedure": {
+        "incidental_bowel_findings_on_CT": {
+            "finding_type": {
+                "benign": {
+                    "examples": ["diverticulosis", "intramural fat", "asymptomatic pneumatosis", "nonobstructive bowel dilatation", "transient intussusception"],
+                    "action": "no_further_workup"
+                },
+                "clinically_relevant_or_indeterminate": {
+                    "examples": ["malignant_tumors_of_the_GI_tract"],
+                    "action": "further_patient_management",
+                    "requires": "additional_imaging_and_interventions"
+                }
+            },
+            "specific_findings": {
+                "bowel_wall_thickening": {
+                    "types": ["focal", "regional"],
+                    "possible_etiologies": ["inflammatory", "infectious", "ischemic", "neoplastic"],
+                    "further_assessment": {
+                        "degree_of_thickening": "analyze",
+                        "symmetry": "analyze",
+                        "length_of_affected_segment": "analyze",
+                        "mural_attenuation": "analyze",
+                        "associated_perienteric_abnormalities": "analyze"
+                    },
+                    "additional_testing": "endoscopic_examination"
+                },
+                "pneumatosis_intestinalis": {
+                    "morphology": {
+                        "benign": {
+                            "features": ["cystic_or_bubble-like_gas_collections"],
+                            "location": "right_colon",
+                            "action": "supportive_care"
+                        },
+                        "worrisome": {
+                            "features": ["linear_or_circumferential_gas", "bowel_dilatation", "wall_thickening", "mesenteric_stranding", "hemorrhagic_ascites", "small_bowel_involvement", "obstruction", "ischemia", "visceral_infarction", "portomesenteric_venous_gas", "perforation"],
+                            "action": "urgent_intervention"
+                        }
+                    }
+                },
+                "diverticula": {
+                    "locations": ["colon", "duodenum", "esophagus", "stomach", "jejunum", "ileum"],
+                    "action": "include_in_report_if_incidental",
+                    "complications": ["infection", "perforation", "abscess", "obstruction", "hemorrhage"]
+                },
+                "non_obstructive_bowel_dilatation": {
+                    "causes": ["acute", "chronic"],
+                    "acute_causes": ["recent_laparotomy", "intraperitoneal_infection", "ischemia", "electrolyte_imbalance", "colonic_pseudo-obstruction"],
+                    "chronic_causes": ["medications", "endocrine_disorders", "scleroderma", "celiac_disease", "amyloidosis", "lymphangiectasia", "Parkinson_disease", "Chagas_disease"],
+                    "action": "differentiate_from_mechanical_obstruction"
+                },
+                "intussusception": {
+                    "location": ["entero-enteric", "colocolic", "ileocolic"],
+                    "types": {
+                        "pathologic": {
+                            "cause": "neoplasm",
+                            "action": "surgical_intervention"
+                        },
+                        "transient": {
+                            "features": ["no_visible_lead_point", "absent_obstruction", "proximal_small_bowel_location", "length_less_than_3.5_cm"],
+                            "action": "conservative_management"
+                        }
+                    }
+                },
+                "submucosal_fat_deposition": {
+                    "also_known_as": "fat_halo_sign",
+                    "common_causes": ["chronic_IBD", "obesity", "chronic_steroid_use"],
+                    "action": "treat_as_incidental_if_no_GI_symptoms"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "focal": "Localized to a specific area",
+        "regional": "Spread over a region",
+        "benign_disease": "Disease that is not harmful in effect",
+        "malignant_tumors_of_the_GI_tract": "Cancerous growths in the gastrointestinal tract",
+        "endoscopic_examination": "A procedure to look inside the digestive tract using an endoscope",
+        "pneumatosis_intestinalis": "Presence of gas within the wall of the intestines",
+        "supportive_care": "Treatment to relieve symptoms and improve quality of life",
+        "urgent_intervention": "Immediate medical treatment",
+        "non_obstructive_bowel_dilatation": "Expansion of the bowel not caused by a blockage",
+        "mechanical_obstruction": "Blockage in the bowel",
+        "intussusception": "Condition where part of the intestine folds into another section",
+        "submucosal_fat_deposition": "Accumulation of fat within the submucosal layer of the bowel",
+        "diverticulosis": "The presence of diverticula in the intestine, typically benign (source: Spectrum and Relevance of Incidental Bowel Findings on Computed Tomography, p.650)",
+        "intramural_fat": "Fat deposition within the wall of the intestine, also known as the fat halo sign (source: Spectrum and Relevance of Incidental Bowel Findings on Computed Tomography, p.657)",
+        "asymptomatic_pneumatosis": "Pneumatosis intestinalis without symptoms, often benign when cystic or bubble-like (source: Spectrum and Relevance of Incidental Bowel Findings on Computed Tomography, p.651)",
+        "nonobstructive_bowel_dilatation": "Dilation of the bowel not caused by a blockage, can be acute or chronic (source: Spectrum and Relevance of Incidental Bowel Findings on Computed Tomography, p.654)",
+        "transient_intussusception": "A temporary invagination of a segment of the intestine into an adjacent segment, often without a lead point and self-resolving (source: Spectrum and Relevance of Incidental Bowel Findings on Computed Tomography, p.656)"
+    }
+}
+```

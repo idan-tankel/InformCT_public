@@ -1,0 +1,16 @@
+And here is a bad exmaple of usage in the api which will cause a failed import
+
+```
+from core.integrations.visual_question_answering.CTAbdomenVLM import image_features_vlm, get_patient_info_vlm
+```
+
+will cause an error
+
+```
+ File "/home/idan/IncidentalFindings-RAG-VLM/assets/parsed_guidelines_scripts/renal_masses_v6.py", line 14, in <module>
+ImportError: cannot import name 'image_features_vlm' from 'core.integrations.visual_question_answering.CTAbdomenVLM' (/home/idan/IncidentalFindings-RAG-VLM/core/integrations/visual_question_answering/CTAbdomenVLM.py)
+```
+
+Since the function does not exist in the API as it was described
+
+

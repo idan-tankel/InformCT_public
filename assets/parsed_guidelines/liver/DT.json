@@ -1,0 +1,91 @@
+{
+  "node": "Known Malignancy",
+  "yes": {
+    "node": "Propensity to Metastasize to Liver",
+    "yes": {
+      "risk": "High Risk"
+    },
+    "no": {
+      "node": "Presence of Other Hepatic Risk Factors",
+      "yes": {
+        "risk": "High Risk"
+      },
+      "no": {
+        "risk": "Moderate Risk (due to known malignancy but no liver-specific risk)"
+      }
+    }
+  },
+  "no": {
+    "node": "Cirrhosis or Advanced Liver Disease",
+    "yes": {
+      "risk": "High Risk"
+    },
+    "no": {
+      "node": "Specific Hepatic Risk Factors",
+      "details": {
+        "hepatitis": "any form of viral hepatitis, chronic or acute",
+        "alcoholism": "history of alcohol-related liver disease",
+        "nonalcoholic steatohepatitis": "NASH or fatty liver disease",
+        "primary biliary cirrhosis": "autoimmune liver disease",
+        "sclerosing cholangitis": "chronic liver disease affecting bile ducts",
+        "choledochal cysts": "cysts in the bile ducts",
+        "hemochromatosis": "iron overload in liver",
+        "anabolic steroid use": "current or past use of anabolic steroids"
+      },
+      "node": "Any Present",
+      "yes": {
+        "risk": "High Risk"
+      },
+      "no": {
+        "node": "Age > 40",
+        "yes": {
+          "node": "Known Risk Factors for Benign Lesions",
+          "details": {
+            "hepatic cyst": "low attenuation, generally benign",
+            "perfusional changes": "characteristic locations of fat sparing or deposit",
+            "hemangiomas": "characteristic enhancement patterns",
+            "focal nodular hyperplasia (FNH)": "common benign lesion type"
+          },
+          "node": "Incidental Lesion Detected",
+          "yes": {
+            "node": "Size of Incidental Lesion",
+            "node_1": "Lesion Size < 1 cm",
+            "yes": {
+              "risk": "Low Risk (likely benign)"
+            },
+            "no": {
+              "node": "Lesion Size 1-1.5 cm",
+              "yes": {
+                "node": "Distinctly Benign Features",
+                "yes": {
+                  "risk": "Low Risk (likely benign, no follow-up needed)"
+                },
+                "no": {
+                  "risk": "Moderate Risk (suggest follow-up)"
+                }
+              },
+              "no": {
+                "node": "Lesion Size > 1.5 cm",
+                "yes": {
+                  "node": "Suspicious Features (e.g., irregular margins, nodules, thick septa)",
+                  "yes": {
+                    "risk": "High Risk (suggest MRI or biopsy)"
+                  },
+                  "no": {
+                    "risk": "Moderate Risk (suggest follow-up)"
+                  }
+                }
+              }
+            }
+          },
+          "no": {
+            "risk": "Low Risk"
+          }
+        },
+        "no": {
+          "risk": "Low Risk"
+        }
+      }
+    }
+  }
+}

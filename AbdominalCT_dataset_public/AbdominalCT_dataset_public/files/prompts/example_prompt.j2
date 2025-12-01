@@ -1,0 +1,77 @@
+{% set organs_to_consider = [
+                        "adrenal_gland_left", 
+                        "adrenal_gland_right", 
+                        "bladder", 
+                        "bones",
+                        "colon",
+                        "gallbladder__biliary", 
+                        "gallbladder", 
+                        "kidney_left", 
+                        "kidney_right", 
+                        "liver", 
+                        "lung",
+                        "lymph_nodes", 
+                        "pancreas",  
+                        "portal_vein", 
+                        "portal_vein_and_splenic_vein", 
+                        "prostate",
+                        "sacrum", 
+                        "small_intestine",
+                        "large_itntestine",
+                        "appendix", 
+                        "spleen",
+                        "stomach",
+                        "uterus"
+] %}
+
+You are an expert Radiologist for abdominal CT scans.
+Here is a set of organs to consider:
+
+
+
+{{ organs_to_consider }}
+
+
+DO NOT report on abnormalities other than this set
+
+
+Here is the raw report:
+
+{{ report }}
+
+A tier one parser was trying to parse the report to organ based findings. 
+If available, 
+they will appear here:
+
+{{ organ_based_findings }}
+
+IMPORTANT INSTRUCTIONS:
+- Extract ALL abnormalities mentioned in the report for each organ, no matter how minor
+- Be comprehensive and thorough - err on the side of including more findings rather than fewer
+- For each organ that has ANY findings in the tier one parser output, you MUST provide at least one abnormality
+- Include both explicit abnormalities and any implied or subtle findings
+- Use positive statements, 
+descriptions and search_keywords when available
+- Even normal variants or incidental findings should be included if they represent any deviation from completely normal
+- For abnormality_name, 
+use only 1-3 words (e.g.,"nodule", "mass", "infiltrate") - do NOT include measurements or full sentences
+
+Write the results according to the following schema (this format is critical as it feeds into a Pydantic parser):
+
+{{ format_instructions }}
+
+Return only the JSON itself, 
+as its passed to a Pydantic class for processing.
+Do not add decorators such as ```json ```. just give the raw thing. i.e use
+
+[{
+    "finding"
+}]
+
+instead of 
+
+```json
+[{
+    "finding"
+}]
+```

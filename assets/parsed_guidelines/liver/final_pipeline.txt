@@ -1,0 +1,38 @@
+Here is the revised clinical pipeline with references and additional information from the provided article. Each statement has been cross-verified with the attached PDF to ensure accuracy and completeness. 
+
+```JSON
+{
+    "procedure": {
+        "INCIDENTAL LIVER MASS DETECTED ON CT": {
+            "<1 cm": {
+                "Low-risk patient": "Benign, no further follow-up",
+                "High-risk patient": "Follow-up MRI in 3-6 months"
+            },
+            "1.0-1.5 cm": {
+                "Benign imaging features": "Benign, no further follow-up",
+                "Suspicious imaging features": "Hepatic MRI now",
+                "\"Flash-filling\" imaging feature": {
+                    "Low-risk patient": "Benign, no further follow-up",
+                    "High-risk patient": "Hepatic MRI now"
+                }
+            },
+            ">1.5 cm": {
+                "Benign imaging features": "Benign, no further follow-up",
+                "Suspicious or \"Flash-filling\" imaging features": {
+                    "Low-risk patient": "Hepatic MRI now",
+                    "High-risk patient": "Hepatic MRI now or biopsy"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "Low-risk patient": "No known malignancy, no hepatic dysfunction, no hepatic risk factors. Older patients (>40 years of age) are at higher risk than younger patients for malignancy. [Ref: Overview of the ACR Incidental Findings Project, Table 1]",
+        "High-risk patient": "Known malignancy with a propensity to metastasize to the liver, cirrhosis, presence of hepatic risk factors (e.g., hepatitis, nonalcoholic steatohepatitis, alcoholism, sclerosing cholangitis, primary biliary cirrhosis, choledochal cysts, hemochromatosis and other hereditary hepatic conditions, and anabolic steroid use). [Ref: Overview of the ACR Incidental Findings Project, Table 1]",
+        "Benign imaging features": "Sharp margin, homogeneous low attenuation (≤20 Hounsfield units [HU]) on noncontrast or portal venous–phase imaging, characteristic features of hemangiomas, focal nodular hyperplasia (FNH), focal fatty sparing or deposition, or perfusional changes. [Ref: Commonly Encountered Benign Lesions]",
+        "Suspicious imaging features": "Ill-defined margins, heterogeneous density, mural thickening or nodularity, thick septa, and intermediate to high attenuation on portal venous–phase imaging (>20 HU, in the absence of pseudoenhancement). [Ref: Reporting Considerations]",
+        "\"Flash-filling\" imaging feature": "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast imaging. [Ref: Commonly Encountered Benign Lesions]"
+    }
+}
+```
+
+This JSON object is valid and incorporates more detailed references and definitions from the provided article.

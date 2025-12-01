@@ -1,0 +1,16 @@
+The image is a scientific protocol described by the ACR (American Collage of Radiology). Can you build up a decision tree for this protocol? (could be a JSON or any other format you would find suitable for this).
+The json scheme should exactly match the one described in the figure. For exmaple, if the first step is to describe the size of the liver mass, that sould be the primary key in the JSON.
+The procedure should be under "procedure" section
+All external definitions (e.g. what is a "low risk patient") should appear in the scheme in a certain way, under "definitions" section. 
+Note: it could be that the definitions are not in the figure. In that case leave a blank for later
+Return only the JSON and nothing else.
+For instance:
+```JSON
+{
+    "procedure": ... // the decision tree
+    "definitions":
+        "low risk patient": // definition from the pdf. If that is not defined leave blank
+
+}
+```
+If the image does not seems to be a scientific protocol, return None

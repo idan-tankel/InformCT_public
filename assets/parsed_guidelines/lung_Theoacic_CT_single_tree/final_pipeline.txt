@@ -1,0 +1,51 @@
+```JSON
+{
+    "procedure": {
+        "Incidental, Asymptomatic, Solid Nodule": {
+            "Limited life expectancy, comorbidities or age <35 years": {
+                "Management depends on clinical scenario": {}
+            },
+            "General population, Age ≥35 years": {
+                "Low Risk (<5%)": {
+                    "<6 mm": "No further workup",
+                    "6–8 mm": "CT at 6-12 months; then consider at 18-24 months",
+                    ">8 mm": "CT at 3 months or PET/CT and/or tissue sampling"
+                },
+                "High Risk (≥5%)": {
+                    "<6 mm": "No follow-up or CT at 12 months",
+                    "6–8 mm": "CT at 6-12 months; then at 18-24 months",
+                    ">8 mm": "CT at 3 months or PET/CT and/or tissue sampling"
+                }
+            }
+        }
+        
+    },
+    "definitions": {
+        "low risk patient": "Young age, less smoking, smaller nodule size, regular margins, and location in an area other than the upper lobe [PDF, page 1273]",
+        "high risk patient": "Older age, heavy smoking, larger nodule size, irregular or spiculated margins, and upper lobe location [PDF, page 1273]",
+        "Limited life expectancy, comorbidities": "Conditions that increase the risk of treatment or are more likely to cause morbidity and mortality than the suspected lung cancer [PDF, page 1269]",
+        "General population": "Adults (≥35 years) who are asymptomatic and have undergone imaging for a reason unrelated to the incidental finding [PDF, page 1269]",
+        "Solitary": "Single nodule [PDF, page 1272]",
+        "Multiple": "More than one nodule [PDF, page 1272]",
+        "Ground Glass": "Hazy, increased attenuation of the lung parenchyma that does not obliterate bronchial and vascular margins [PDF, page 1276]",
+        "Part-Solid": "Nodules that consist of both ground glass and solid soft-tissue attenuation [PDF, page 1272]",
+        "PLCH": "Pulmonary Langerhans Cell Histiocytosis [PDF, page 1275]",
+        "LAM": "Lymphangioleiomyomatosis [PDF, page 1276]",
+        "Tuberous Sclerosis": "Genetic disorder characterized by the growth of numerous noncancerous (benign) tumors in many parts of the body [PDF, page 1276]",
+        "LIP": "Lymphoid Interstitial Pneumonia [PDF, page 1276]",
+        "Sjogrens Syndrome": "Chronic autoimmune disease characterized by the body's white blood cells attacking their moisture-producing glands [PDF, page 1276]",
+        "Amyloidosis": "Group of diseases in which abnormal protein, known as amyloid fibrils, builds up in tissue [PDF, page 1276]",
+        "Light Chain Deposition Dx": "Disorder characterized by the deposition of light chains in various tissues [PDF, page 1276]",
+        "Birt-Hogg-Dube Syndrome": "Genetic disorder characterized by multiple noncancerous (benign) skin tumors, lung cysts, and an increased risk of kidney cancer [PDF, page 1276]",
+        "Hypersensitivity Pneumonitis": "Inflammation of the alveoli within the lung caused by hypersensitivity to inhaled organic dusts [PDF, page 1276]",
+        "Alveolar Proteinosis": "Rare lung disease characterized by the build-up of surfactant in the alveoli [PDF, page 1276]",
+        "Adenocarcinoma": "Type of cancer that forms in mucus-secreting glands [PDF, page 1276]",
+        "NSIP": "Nonspecific Interstitial Pneumonia [PDF, page 1276]",
+        "DIP": "Desquamative Interstitial Pneumonia [PDF, page 1276]",
+        "Organizing Pneumonia": "Condition in which the bronchioles and surrounding tissue in the lungs become inflamed and clogged with connective tissue [PDF, page 1276]",
+        "additional findings": "Diffuse nodules, predominant ground glass opacity, cysts [PDF, page 1276]",
+        "ILA": "Interstitial Lung Abnormalities [PDF, page 1276]",
+        "UIP": "Usual Interstitial Pneumonia [PDF, page 1276]"
+    }
+}
+```

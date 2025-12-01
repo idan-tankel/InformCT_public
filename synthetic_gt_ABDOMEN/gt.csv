@@ -1,0 +1,4 @@
+file_path,NormalizedPatientAgeYears,raw_response,ground_truth
+data/sample.nii,52.0,"```json
+{
+    ""organ"": ""liver"",

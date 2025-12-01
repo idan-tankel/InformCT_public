@@ -1,0 +1,845 @@
+# Schema for a Pydantic model with decision and explanation fields
+schema:
+    type: object
+    properties:
+
+        # pancreas
+        # pancreatic_cancer:
+        # aggregation of pancreatic cancer and pancreatic solid lesions
+        # pancreatic_solid_lesions:
+        pancreatic_neoplasms:
+            organ: "pancreas"
+            # positive_sentence:
+            # - Pancreatic Adenocarcinoma
+            # - Pancreatic Malignancy
+            # - Pancreatic Neoplasm 
+            # - "pancreatic solid lesions"
+            # - "pancreas: solid lesion"
+            # - "pancreatic mass"
+            # - "pancreatic head mass"
+            # - "pancreatic body mass"
+            # - "pancreatic tail mass"
+            # - "hypodense pancreatic lesion"
+            # negative_sentence: 
+            # - "pancreas: normal"
+            description: "Non-fluid filled growths or masses in the pancreas"
+            type: "bool"
+        
+        pancreatic_atrophy:
+            organ: "pancreas"
+            description: "Shrinkage or wasting of pancreatic tissue"
+            search_keywords:
+            - Pancreatic Volume Loss
+            - Pancreatic Shrinkage
+            type: "bool"
+
+        pancreatitis:
+            positive_sentence: 
+            - "pancreatitis"
+            - "pancreas: pancreatitis"
+            - "acute pancreatitis"
+            - "chronic pancreatitis"
+            - "mild pancreatitis" 
+            - "moderate pancreatitis"
+            - "severe pancreatitis"
+            - "necrotizing pancreatitis"
+            - "changes consistent with pancreatitis"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Inflammation of the pancreas"
+            search_keywords:
+                - Acute Pancreatitis
+                - Chronic Pancreatitis
+                - Pancreatic Inflammation
+            type: "bool"
+
+        pancreatic_duct_dilatation:
+            positive_sentence:
+            - "pancreatic duct dilatation"
+            - "pancreas: dilated duct"
+            - "dilated pancreatic duct"
+            - "mild pancreatic duct dilatation"
+            - "moderate pancreatic duct dilatation"
+            - "severe pancreatic duct dilatation"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Enlargement of pancreatic ducts"
+            search_keywords:
+                - Main Pancreatic Duct Enlargement
+                - Pancreatic Duct Ectasia
+                - Pancreatic Duct Dilation
+            type: "bool"
+
+        pancreatic_steatosis:
+            positive_sentence: 
+            - "pancreatic steatosis"
+            - "pancreas: steatosis"
+            - "fatty pancreas"
+            - "pancreas: fatty infiltration"
+            - "mild pancreatic steatosis"
+            - "moderate pancreatic steatosis"
+            - "diffuse pancreatic steatosis"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Fatty infiltration of the pancreas"
+            search_keywords:
+                - Fatty Pancreas
+                - Lipomatous Pancreatic Infiltration
+            type: "bool"
+
+        pancreatic_calcifications:
+            positive_sentence: 
+            - "pancreatic calcifications"
+            - "pancreas: calcifications"
+            - "calcifications in the pancreas"
+            - "multiple pancreatic calcifications"
+            - "scattered pancreatic calcifications"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Calcium deposits in pancreatic tissue"
+            type: "bool"
+
+        pancreatic_cystic_lesions:
+            positive_sentence: 
+            - "pancreatic cystic lesions"
+            - "pancreas: cyst"
+            - "pancreatic cyst"
+            - "pancreatic pseudocyst"
+            - "multiple pancreatic cysts"
+            - "small pancreatic cyst"
+            - "large pancreatic cystic lesion"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Fluid-filled sacs or cavities in the pancreas"
+            type: "bool"
+
+        pancreatic_solid_lesions:
+            positive_sentence: 
+            - "pancreatic solid lesions"
+            - "pancreas: solid lesion"
+            - "pancreatic mass"
+            - "pancreatic head mass"
+            - "pancreatic body mass"
+            - "pancreatic tail mass"
+            - "hypodense pancreatic lesion"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Non-fluid filled growths or masses in the pancreas"
+            type: "bool"
+
+        pancreatic_enlargement:
+            positive_sentence: 
+            - "pancreatic enlargement"
+            - "pancreas: enlarged"
+            - "bulky pancreas"
+            - "mild pancreatic enlargement"
+            - "diffuse pancreatic enlargement" 
+            - "focal pancreatic enlargement"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Increase in pancreatic size beyond normal limits"
+            type: "bool"
+
+        pancreatic_fluid_collections:
+            positive_sentence: 
+            - "pancreatic fluid collections"
+            - "pancreas: fluid collections"
+            - "peripancreatic fluid"
+            - "peripancreatic fluid collection"
+            - "multiple pancreatic fluid collections"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Accumulation of fluid around or within the pancreas"
+            type: "bool"
+
+        post_surgical_pancreatic_changes:
+            positive_sentence: 
+            - "post-surgical pancreatic changes"
+            - "pancreas: post-surgical changes"
+            - "status post pancreatic resection"
+            - "partial pancreatectomy changes"
+            - "whipple procedure changes"
+            negative_sentence: 
+            - "pancreas: normal"
+            organ: "pancreas"
+            description: "Alterations in pancreatic anatomy due to surgical interventions"
+            type: "bool"
+
+        # kidney, renal
+
+        kidney_atrophy:
+            positive_sentence:
+                - "parenchymal atrophy"
+                - "renal atrophy"
+                - "pancreatic atrophy"
+                - "atrophy of the kidney"
+                - "kidney: severe atrophy"
+                - "kidney: diffuse atrophy"
+                - "kidney: fatty atrophy"
+                - "kidney: mild fatty atrophy"
+                - "kidney: diffuse fatty atrophy"
+            negative_sentence:
+            - "kidneys: normal"
+            - "kidneys and ureters: normal"
+            organ: "renal"
+            description: "Reduction in kidney size"
+            search_keywords:
+                - Renal Atrophy
+                - Atrophic Kidney
+                - Small Kidney
+            type: "bool"  
+        
+        kidney_cyst:
+            positive_sentence:
+                - "renal cyst"
+                - "bilateral renal cysts"
+                - "simple renal cyst"
+                - "multiple renal cysts"
+                - "left renal cyst"
+                - "right renal cyst"
+                - "represent renal cyst"
+                - "representing renal cyst"
+                - "reflect renal cyst"
+            negative_sentence:
+                - "kidneys: normal"
+                - "kidneys and ureters: normal"
+
+            organ: "renal"
+            description: "Fluid-filled sac in the kidney"
+            search_keywords:
+                - Renal Cyst
+                - Kidney Cystic Disease
+                - Benign Kidney Cyst
+            type: "bool"
+
+        kidney_hydronephrosis:
+            positive_sentence:
+                - "kidney hydronephrosis"
+                - "Renal Hydronephrosis"
+                - "Urinary Obstruction"
+                - "Dilated Renal Pelvis"
+                - "Kidney collecting system dilatation"
+            negative_sentence:
+                - "kidneys: normal"
+                - "kidneys and ureters: normal"
+            organ: "renal"
+            description: "Swelling of kidney due to urine buildup"
+            search_keywords:
+                - Renal Hydronephrosis
+                - Urinary Obstruction
+                - Dilated Renal Pelvis
+            type: "bool"
+
+        kidney_calculi:
+            positive_sentence:
+                - "kidney calculi"
+                - "Renal Stones"
+                - "Nephrolithiasis"
+                - "Kidney Stones"
+                - "Renal calcification"
+            negative_sentence:
+                - "no kidney calculi"
+                - "No renal stones"
+                - "No nephrolithiasis"
+                - "No kidney stones"
+                - "No calcifications in the kidneys"
+            organ: "renal"
+            description: "Kidney stones"
+            search_keywords:
+                - Renal Stones
+                - Nephrolithiasis
+                - Kidney Stones
+            type: "bool"
+
+        # renal_tumors_masses:
+        renal_neoplasms:
+            # positive_sentence:
+            #     - "renal tumors or masses"
+            #     - "Kidney Mass"
+            #     - "Renal Neoplasm"
+            #     - "Kidney Tumor"
+            #     - "Mass lesion in kidney"
+            # negative_sentence:
+            #     - "no renal tumors or masses"
+            #     - "No kidney mass"
+            #     - "No renal neoplasm"
+            #     - "No kidney tumor"
+            #     - "No mass lesions identified in kidneys"
+            organ: "renal"
+            description: "Abnormal growth in the kidney"
+            # search_keywords:
+            #     - Kidney Mass
+            #     - Renal Neoplasm
+            #     - Kidney Tumor
+            type: "bool"
+
+        post_surgical_renal_changes:
+            positive_sentence:
+                - "post-surgical renal changes"
+                - "Post-operative Kidney"
+                - "Renal Surgical Changes"
+                - "Nephrectomy Changes"
+                - "Post-surgical kidney appearance"
+            negative_sentence:
+                - "no post-surgical renal changes"
+                - "No post-operative kidney changes"
+                - "No renal surgical changes"
+                - "No nephrectomy changes"
+                - "No evidence of prior renal surgery"
+            organ: "renal"
+            description: "Changes in kidney after surgery"
+            search_keywords:
+                - Post-operative Kidney
+                - Renal Surgical Changes
+                - Nephrectomy Changes
+            type: "bool"
+
+        # nodular_renal_lesions:
+        # neoplasms
+        #     positive_sentence:
+        #         - "nodular renal lesions"
+        #         - "Renal Nodules"
+        #         - "Kidney Nodular Disease"
+        #         - "Nodular Kidney Lesions"
+        #         - "Focal nodular lesions in kidney"
+        #     negative_sentence:
+        #         - "no nodular renal lesions"
+        #         - "No renal nodules"
+        #         - "No kidney nodular disease"
+        #         - "No nodular kidney lesions"
+        #         - "No evidence of nodular renal disease"
+        #     organ: "renal"
+        #     description: "Nodular growths in kidney tissue"
+        #     search_keywords:
+        #         - Renal Nodules
+        #         - Kidney Nodular Disease
+        #         - Nodular Kidney Lesions
+        #     type: "bool"
+
+        # cystic_benign_renal_lesions:
+        renal_cystic_lesions:
+            positive_sentence:
+                - "cystic or benign renal lesions"
+                - "Benign Kidney Lesions"
+                - "Renal Cystic Disease"
+                - "Non-malignant Kidney Growths"
+                - "Benign renal masses"
+            negative_sentence:
+                - "no cystic or benign renal lesions"
+                - "No benign kidney lesions"
+                - "No renal cystic disease"
+                - "No non-malignant kidney growths"
+                - "No benign renal masses"
+            organ: "renal"
+            description: "Non-cancerous cystic changes in kidney"
+            search_keywords:
+                - Benign Kidney Lesions
+                - Renal Cystic Disease
+                - Non-malignant Kidney Growths
+            type: "bool"
+
+        vascular_structural_renal_abnormalities:
+            positive_sentence:
+                - "vascular or structural renal abnormalities"
+                - "Renal Vascular Disease"
+                - "Kidney Structural Anomalies"
+                - "Renal Artery Abnormalities"
+                - "Abnormal kidney architecture"
+            negative_sentence:
+                - "no vascular or structural renal abnormalities"
+                - "No renal vascular disease"
+                - "No kidney structural anomalies"
+                - "No renal artery abnormalities"
+                - "Normal kidney architecture"
+            organ: "renal"
+            description: "Abnormalities in kidney blood vessels or structure"
+            search_keywords:
+                - Renal Vascular Disease
+                - Kidney Structural Anomalies
+                - Renal Artery Abnormalities
+            type: "bool"
+
+        inflammatory_infectious_renal_conditions:
+            positive_sentence:
+                - "inflammatory or infectious renal conditions"
+                - "Pyelonephritis"
+                - "Kidney Infection"
+                - "Renal Inflammation"
+                - "Infectious process in kidney"
+            negative_sentence:
+                - "no inflammatory or infectious renal conditions"
+                - "No pyelonephritis"
+                - "No kidney infection"
+                - "No renal inflammation"
+                - "No evidence of infectious kidney disease"
+            organ: "renal"
+            description: "Infection or inflammation of the kidney"
+            search_keywords:
+                - Pyelonephritis
+                - Kidney Infection
+                - Renal Inflammation
+            type: "bool"
+
+        congenital_anatomical_renal_variations:
+            positive_sentence:
+                - "congenital or anatomical renal variations"
+                - "Horseshoe Kidney"
+                - "Renal Agenesis"
+                - "Congenital Kidney Anomalies"
+                - "Anatomical kidney variant"
+            negative_sentence:
+                - "no congenital or anatomical renal variations"
+                - "No horseshoe kidney"
+                - "No renal agenesis"
+                - "No congenital kidney anomalies"
+                - "Normal kidney anatomy"
+            organ: "renal"
+            description: "Birth defects or variations in kidney anatomy"
+            search_keywords:
+                - Horseshoe Kidney
+                - Renal Agenesis
+                - Congenital Kidney Anomalies
+            type: "bool"
+
+
+        # liver
+
+        liver_steatosis:
+            positive_sentence: 
+            - "mild hepatic steatosis"
+            - "moderate hepatic steatosis"
+            - "severe hepatic steatosis"
+            - "diffuse hepatic steatosis"
+            - "with hepatic steatosis"
+            - "liver and biliary tree : hepatic steatosis"
+            - "hepatic steatosis is noted"
+            negative_sentence:
+            - "no hepatic steatosis"
+            - "without hepatic steatosis"
+            - "no evidence of hepatic steatosis"
+            - "liver : normal"
+            - "liver and biliary tree : normal"
+            organ: "liver"
+            description: "Fatty infiltration of the liver"
+            type: "bool"
+
+        liver_glissons_capsule_effusion:
+            positive_sentence: 
+            - "evidence of perihepatic fluid collection"
+            - "perihepatic fluid present"
+            - "fluid surrounding the liver capsule"
+            - "concerning for Glisson's capsule effusion"
+            - "compatible with perihepatic fluid"
+            negative_sentence:
+            - "no perihepatic fluid collection"
+            - "no evidence of capsular effusion"
+            - "negative for perihepatic fluid"
+            - "without Glisson's capsule effusion"
+            - "liver : normal"
+            organ: "liver"
+            description: "Fluid collection around the Glisson's capsule"
+            type: "bool"
+        
+        liver_metastase:
+            positive_sentence: 
+            - "compatible with hepatic metastases"
+            - "concerning for metastatic lesions in the liver"
+            - "evidence of secondary hepatic tumors"
+            - "consistent with metastatic disease affecting the liver"
+            - "multiple hepatic metastatic lesions"
+            negative_sentence:
+            - "no metastatic disease in the liver"
+            - "no evidence of secondary hepatic lesions"
+            - "negative for liver metastases"
+            - "without evidence of metastatic disease"
+            - "liver : normal"
+            organ: "liver"
+            description: "Secondary malignant tumor in the liver. Consider also the following list of terms that usually falls within this category: Metastases, Metastatic Lesion, Metastatic Dissemination, Metastatic Nodular Infiltration, Hepatic Meta, Metastatic Spread, Liver Metastasis, Metastatic Infiltration, M1-Hepatic Dissemination, M1-Hepatic Spread, M1-Hepatic Lesions, M1-Hepatic Involvement, M1 Dissemination, M1 Lesions, Bilobar Metastatic Lesions"
+            type: "bool"
+        
+        liver_intrahepatic_bile_duct_dilatation:
+            positive_sentence: 
+            - "mild intrahepatic biliary ductal dilation"
+            - "moderate intrahepatic biliary ductal dilation"
+            - "severe intrahepatic biliary ductal dilation"
+            - "evidence of intrahepatic bile duct dilatation"
+            - "concerning for bile duct dilatation"
+            negative_sentence:
+            - "no intrahepatic biliary ductal dilation"
+            - "no evidence of bile duct dilatation"
+            - "negative for intrahepatic ductal dilatation"
+            - "without bile duct dilatation"
+            - "liver : normal"
+            organ: "liver"
+            description: "Enlargement of bile ducts within the liver"
+            type: "bool"
+        
+        liver_cancer:
+            positive_sentence: 
+            - "consistent with hepatocellular carcinoma"
+            - "compatible with primary liver cancer"
+            - "concerning for hepatic malignancy"
+            - "evidence of liver cancer"
+            - "primary hepatic malignancy identified"
+            negative_sentence:
+            - "no evidence of liver cancer"
+            - "no hepatocellular carcinoma"
+            - "negative for primary hepatic malignancy"
+            - "without evidence of liver cancer"
+            - "liver : normal"
+            organ: "liver"
+            description: "Primary malignant tumor of the liver"
+            type: "bool"
+
+        liver_cyst:
+            positive_sentence:
+            - "hepatic cyst identified"
+            - "simple liver cyst present"
+            - "evidence of hepatic cyst"
+            - "multiple liver cysts"
+            - "small hepatic cyst noted"
+            negative_sentence:
+            - "no hepatic cyst"
+            - "no evidence of liver cysts"
+            - "without liver cysts"
+            - "negative for hepatic cysts"
+            - "liver : normal"
+            organ: "liver"
+            description: "Fluid-filled sac in the liver"
+            type: "bool"
+
+        liver_abscess:
+            positive_sentence: 
+            - "concerning for liver abscess"
+            - "compatible with hepatic abscess"
+            - "evidence of liver pus collection"
+            - "abscess formation in the liver"
+            - "hepatic abscess identified"
+            negative_sentence:
+            - "no evidence of liver abscess"
+            - "negative for hepatic abscess"
+            - "liver without abscess formation"
+            - "no hepatic pus collection"
+            - "liver : normal"
+            organ: "liver"
+            description: "Collection of pus in the liver"
+            type: "bool"
+
+        # liver_cirrhosis:
+        liver_chronic_parenchymal_disease:
+            positive_sentence: 
+            - "compatible with liver cirrhosis"
+            - "evidence of hepatic cirrhosis"
+            - "concerning for cirrhotic changes"
+            - "liver fibrosis with nodular regeneration"
+            negative_sentence:
+            - "no evidence of cirrhosis"
+            - "no cirrhotic changes"
+            - "negative for liver cirrhosis"
+            - "without cirrhotic appearance"
+            - "liver : normal"
+            organ: "liver"
+            description: "Late-stage scarring of the liver"
+            type: "bool"
+
+        liver_lesions:
+            positive_sentence: 
+            - "focal liver lesions identified"
+            - "compatible with hepatic lesions"
+            - "evidence of lesions within the liver parenchyma"
+            - "concerning for liver lesions"
+            negative_sentence:
+            - "no focal liver lesions"
+            - "no hepatic lesions identified"
+            - "negative for liver lesions"
+            - "without focal liver abnormalities"
+            - "liver : normal"
+            organ: "liver"
+            description: "Abnormal tissue in the liver"
+            type: "bool"
+
+        liver_perfusion_abnormalities:
+            positive_sentence: 
+            - "abnormal liver perfusion patterns"
+            - "evidence of hepatic perfusion abnormalities"
+            - "concerning for liver perfusion defects"
+            - "heterogeneous liver enhancement"
+            negative_sentence:
+            - "normal hepatic perfusion"
+            - "no perfusion defects"
+            - "negative for liver perfusion abnormalities"
+            - "without evidence of perfusion defects"
+            - "liver : normal"
+            organ: "liver"
+            description: "Abnormal blood flow through the liver"
+            type: "bool"
+
+        liver_enlargement:
+            positive_sentence: 
+            - "evidence of liver enlargement"
+            - "compatible with hepatomegaly"
+            - "concerning for enlarged liver size"
+            - "liver hypertrophy noted"
+            negative_sentence:
+            - "no hepatomegaly"
+            - "normal liver size"
+            - "no evidence of liver enlargement"
+            - "without liver enlargement"
+            - "liver : normal"
+            organ: "liver"
+            description: "Hepatomegaly or enlarged liver"
+            type: "bool"
+
+        lymph_node_enlargement:
+            positive_sentence: 
+            - "enlarged lymph nodes near the liver"
+            - "evidence of lymphadenopathy"
+            - "concerning for lymph node enlargement"
+            - "swollen lymph nodes adjacent to the liver"
+            negative_sentence:
+            - "no lymphadenopathy"
+            - "normal lymph nodes"
+            - "no evidence of lymph node enlargement"
+            - "without lymph node enlargement"
+            - "liver : normal"
+            organ: "liver"
+            description: "Enlarged lymph nodes near the liver"
+            type: "bool"
+
+        liver_chronic_disease:
+            positive_sentence: 
+            - "chronic liver disease changes"
+            - "evidence of long-standing liver condition"
+            - "persistent liver abnormalities noted"
+            - "compatible with chronic hepatic dysfunction"
+            negative_sentence:
+            - "no evidence of chronic liver disease"
+            - "normal liver function"
+            - "no persistent liver abnormalities"
+            - "without signs of chronic liver disease"
+            - "liver : normal"
+            organ: "liver"
+            description: "Long-term liver condition"
+            type: "bool"
+
+        # vascular_liver_conditions:
+        "liver vascular/perfusion abnormalities":
+            positive_sentence: 
+            - "abnormalities in liver blood vessels"
+            - "evidence of hepatic vascular abnormalities"
+            - "concerning for blood vessel disorders in the liver"
+            - "alterations in liver vasculature"
+            negative_sentence:
+            - "normal liver vasculature"
+            - "no vascular abnormalities"
+            - "negative for hepatic blood vessel disorders"
+            - "without evidence of vascular liver conditions"
+            - "liver : normal"
+            organ: "liver"
+            description: "Abnormalities in liver blood vessels"
+            type: "bool"
+
+        structural_liver_changes:
+            positive_sentence: 
+            - "structural liver changes identified"
+            - "evidence of alterations in liver architecture"
+            - "concerning for liver structural abnormalities"
+            - "changes in liver morphology noted"
+            negative_sentence:
+            - "no structural liver abnormalities"
+            - "normal liver architecture"
+            - "no evidence of liver structural changes"
+            - "without structural liver changes"
+            - "liver : normal"
+            organ: "liver"
+            description: "Alterations in liver architecture"
+            type: "bool"
+
+        liver_fibrotic_changes:
+            positive_sentence: 
+            - "evidence of liver fibrotic changes"
+            - "compatible with hepatic fibrosis"
+            - "concerning for liver scarring"
+            - "fibrotic tissue in the liver noted"
+            negative_sentence:
+            - "no evidence of hepatic fibrosis"
+            - "liver without fibrotic tissue"
+            - "no signs of liver scarring"
+            - "negative for liver fibrotic changes"
+            - "liver : normal"
+            organ: "liver"
+            description: "Development of excess fibrous connective tissue in the liver"
+            type: "bool"
+
+        liver_calcifications:
+            positive_sentence: 
+            - "evidence of liver calcifications"
+            - "compatible with hepatic calcifications"
+            - "concerning for calcium deposits in the liver"
+            - "calcified liver lesions noted"
+            negative_sentence:
+            - "no evidence of hepatic calcifications"
+            - "liver without calcium deposits"
+            - "no calcified liver lesions"
+            - "negative for liver calcifications"
+            - "liver : normal"
+            organ: "liver"
+            description: "Calcium deposits in liver tissue"
+            type: "bool"
+
+
+        # gallbladder
+
+
+        gallbladder_cholecystitis:
+            positive_sentence:
+                - "consistent with cholecystitis"
+                - "compatible with cholecystitis"
+                - "concerning for cholecystitis"
+                - "evidence of gallbladder inflammation"
+                - "acute cholecystitis"
+            negative_sentence:
+                - "no evidence of cholecystitis"
+                - "no cholecystitis"
+                - "negative for cholecystitis"
+                - "gallbladder : normal"
+            organ: "gallbladder"
+            description: "Inflammation of the gallbladder"
+            search_keywords:
+                - Cholecystitis
+                - Gallbladder inflammation
+                - GB inflammation
+            type: "bool"
+        gallbladder_gallstone:
+            positive_sentence:
+                - "gallstones present"
+                - "gallstones without ct findings of cholecystitis"
+                - "gallstones are seen"
+                - "gallstones are present"
+                - "gallstones demonstrated"
+                - "gallstones evident"
+                - "large gallstones"
+                - "small gallstones"
+                - "multiple gallstones"
+                - "multiple hyperdense gallstones"
+                - "multiple calcified gallstones"
+                - "multiple radiopaque gallstones"
+                - "multiple layering gallstones"
+                - "gallstones are again noted"
+                - "gallstones are noted"
+            negative_sentence:
+                - "no gallstones"
+                - "no radiopaque gallstones"
+                - "no gallstones identified"
+                - "without evidence of radiopaque gallstones"
+                - "no evidence of radiopaque gallstones"
+                - "without ct evidence of gallstones"
+                - "no ct evidence of gallstones"
+                - "no radiodense gallstones"
+                - "without gallstones"
+                - "without radiopaque gallstones"
+                - "no calcified gallstones"
+                - "no radiolucent gallstones"
+                - "no sludge or gallstones"
+            organ: "gallbladder"
+            description: "Presence of stones in the gallbladder"
+            search_keywords:
+                - Cholelithiasis
+                - Gallstones
+                - Biliary calculi
+            type: "bool"
+        gallbladder_adenomyomatosis:
+            positive_sentence:
+                - "adenomyomatosis present"
+                - "evidence of gallbladder adenomyomatosis"
+                - "compatible with adenomyomatosis"
+                - "gallbladder wall hyperplasia"
+            negative_sentence:
+                - "no adenomyomatosis"
+                - "no evidence of gallbladder adenomyomatosis"
+                - "gallbladder : normal"
+            organ: "gallbladder"
+            description: "Benign condition characterized by hyperplastic changes in the gallbladder wall"
+            search_keywords:
+                - Adenomyomatosis
+                - Gallbladder wall hyperplasia
+                - Hyperplastic cholecystosis
+            type: "bool"
+        gallbladder_post_surgical_changes:
+            positive_sentence:
+                - "post-cholecystectomy changes"
+                - "evidence of surgical changes in gallbladder region"
+                - "compatible with post-surgical gallbladder changes"
+                - "post-operative gallbladder appearance"
+            negative_sentence:
+                - "no post-surgical changes"
+                - "no evidence of surgical intervention"
+                - "gallbladder : normal"
+            organ: "gallbladder"
+            description: "Changes in the gallbladder area following surgical intervention"
+            search_keywords:
+                - Post-cholecystectomy
+                - Surgical changes
+                - Post-operative gallbladder
+            type: "bool"
+        gallbladder_wall_structural_changes:
+            positive_sentence:
+                - "gallbladder wall thickening"
+                - "evidence of gallbladder wall abnormality"
+                - "gallbladder deformity"
+                - "structural abnormality of gallbladder"
+            negative_sentence:
+                - "no gallbladder wall thickening"
+                - "no structural abnormality"
+                - "gallbladder : normal"
+            organ: "gallbladder"
+            description: "Abnormalities in the structure or wall of the gallbladder"
+            search_keywords:
+                - Wall thickening
+                - Gallbladder deformity
+                - Structural abnormality
+            type: "bool"
+        # gallbladder_biliary_duct_abnormalities:
+        gallbladder_structural_abnormalities:
+            positive_sentence:
+                - "biliary duct dilatation"
+                - "evidence of biliary obstruction"
+                - "biliary duct abnormality"
+                - "compatible with duct stenosis"
+            negative_sentence:
+                - "no biliary duct dilatation"
+                - "no biliary obstruction"
+                - "no duct stenosis"
+                - "gallbladder : normal"
+            organ: "gallbladder"
+            description: "Abnormalities affecting the biliary ducts"
+            search_keywords:
+                - Bile duct dilatation
+                - Biliary obstruction
+                - Duct stenosis
+            type: "bool"
+        gallbladder_fluid_collections:
+            positive_sentence:
+                - "pericholecystic fluid collection"
+                - "peribiliary fluid present"
+                - "evidence of fluid collection around gallbladder"
+                - "compatible with pericholecystic fluid"
+            negative_sentence:
+                - "no pericholecystic fluid"
+                - "no peribiliary fluid"
+                - "no fluid collection around gallbladder"
+                - "gallbladder : normal"
+            organ: "gallbladder"
+            type: "bool"
+            description: "Fluid collections around the gallbladder"
+            search_keywords:
+                - Pericholecystic fluid
+                - Peribiliary fluid

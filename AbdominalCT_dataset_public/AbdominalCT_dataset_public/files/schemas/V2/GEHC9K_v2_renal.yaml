@@ -1,0 +1,137 @@
+# Schema for a Pydantic model with decision and explanation fields
+schema:
+    type: object
+    required:
+        - renal_cyst
+        - renal_lithiasis
+        - cortical_scarring
+        - renal_size_reduction
+        - renal_mass_or_neoplasm
+        - renal_inflammation
+        - renal_perfusion_abnormality
+        - fat_infiltration
+        - gas_in_kidney
+        - calcification
+        - hypodense_lesion
+        - globular_appearance
+        - focal_renal_lesion
+    properties:
+        renal_cyst:
+            organ: "kidney"
+            description: "All refer to fluid-filled sacs in or around the kidney, including simple, complex, and location-specific cysts"
+            search_keywords:
+                - "renal cysts"
+                - "cysts"
+                - "cyst"
+                - "Right kidney cysts"
+                - "simple cortical cysts"
+                - "parapylic cyst"
+                - "corticosinus cysts"
+                - "Bosniak II cyst"
+                - "complicated cyst"
+                - "punctate microcyst"
+            type: "bool"
+        renal_lithiasis:
+            organ: "kidney"
+            description: "kidney stones or calcified deposits, regardless of size or composition"
+            search_keywords:
+                - "lithiasis"
+                - "renal lithiasis"
+                - "calcium lithiasis"
+                - "microstone"
+                - "microlithiasis"
+            type: "bool"
+        cortical_scarring:
+            organ: "kidney"
+            description: "Refers to fibrotic changes in the renal cortex, often due to chronic inflammation or infection"
+            search_keywords:
+                - "cortical scars"
+                - "right renal cortical scar"
+                - "cortical scarring"
+            type: "bool"
+
+        renal_size_reduction:
+            organ: "kidney"
+            description: Indicates reduced renal volume or cortical thickness, often due to chronic disease
+            search_keywords:
+                - "decreased size"
+                - "slightly decreased size"
+                - "cortical thinning"
+            type: "bool"
+
+        renal_mass_or_neoplasm:
+            organ: "kidney"
+            description: " Encompasses solid renal lesions, both benign and malignant."
+            search_keywords:
+                - "mass"
+                - "neoplasm"
+                - "angiomyolipoma"
+                - "nodular lesion"
+                - "nodule"
+            type: "bool"
+        
+        renal_inflammation:
+            organ: "kidney"
+            description: "Refers to infectious or inflammatory processes affecting the renal parenchyma"
+            search_keywords:
+                - "pyelonephritis"
+                - "inflammatory changes"
+                - "inflammatory involvement"
+            type: "bool"
+        
+        renal_perfusion_abnormality:
+            organ: "kidney"
+            description: Describes abnormal renal blood flow or contrast enhancement patterns
+            search_keywords:
+                - "hypoperfusion"
+                - "heterogeneous uptake"
+                - "nephrogram"
+            type: "bool"
+        
+        fat_infiltration:
+            organ: "kidney"
+            description: "Presence of fat within or around the kidney, often incidental or related to systemic conditions."
+            search_keywords:
+                - "fat infiltration"
+            type: "bool"
+        
+        gas_in_kidney:
+            organ: "kidney"
+            description: "Suggests gas-forming infection or fistula, a rare but serious finding."
+            search_keywords:
+                - "renal gas"
+                - "pneumatosis kidney"
+                - "air in kidney"
+            type: "bool"
+        
+        calcification:
+            organ: "kidney"
+            description: "Non-stone calcified deposits, possibly vascular or parenchymal"
+            search_keywords:
+                - "renal calcification"
+                - "kidney calcification"
+                - "calcification"
+            type: "bool"
+
+        hypodense_lesion:
+            organ: "kidney"
+            description: "Non-specific low-density area, could represent cyst, infarct, or other pathology"
+            search_keywords:
+                - "hypodense image"
+            type: "bool"
+        
+        globular_appearance:
+            organ: "kidney"
+            description: "Describes a rounded or swollen morphology, often non-specific."
+            search_keywords:
+                - "globular appearance"
+            type: "bool"
+
+        focal_renal_lesion:
+            organ: "kidney"
+            description: "Indicates a localized abnormality without specifying nature (e.g., mass, scar, cyst)."
+            search_keywords:
+                - "focal kidney lesion"
+                - "localized renal abnormality"
+                - "focal renal mass"
+            type: "bool"

@@ -1,0 +1,19 @@
+theme: jekyll-theme-cayman
+title: InformCT
+description: Integrating LLMs and VLMs for Incidental Findings Management in Abdomen CT
+show_downloads: true
+google_analytics: 
+# logo: /assets/images/logo.png
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+
+relative_links:
+  enabled: true
+  collections: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge

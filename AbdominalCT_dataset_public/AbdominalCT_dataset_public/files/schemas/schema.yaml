@@ -1,0 +1,13 @@
+# Schema for a Pydantic model with decision and explanation fields
+schema:
+    type: object
+    properties:
+        decision:
+            type: string
+            description: The decision text
+        explanation:
+            type: string
+            description: The explanation text
+    required:
+        - decision
+        - explanation

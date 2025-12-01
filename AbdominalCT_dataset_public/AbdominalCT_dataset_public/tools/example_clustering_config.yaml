@@ -1,0 +1,53 @@
+findings:
+  liver:
+    - "hepatic steatosis"
+    - "liver fatty infiltration"
+    - "fatty liver disease"
+    - "hepatic cyst"
+    - "liver cyst"
+    - "simple hepatic cyst"
+    - "hepatic hemangioma"
+    - "liver hemangioma" 
+    - "cavernous hemangioma"
+    - "hepatic metastases"
+    - "liver metastases"
+    - "metastatic liver disease"
+    - "hepatocellular carcinoma"
+    - "HCC"
+    - "liver cirrhosis"
+    - "hepatic cirrhosis"
+    - "portal hypertension"
+
+  pancreas:
+    - "pancreatic cyst"
+    - "pancreatic pseudocyst"
+    - "pancreatic ductal adenocarcinoma"
+    - "PDAC"
+    - "pancreatic mass"
+    - "pancreatic head mass"
+    - "pancreatic body mass"
+    - "pancreatic tail mass"
+    - "chronic pancreatitis"
+    - "acute pancreatitis"
+    - "pancreatic calcifications"
+    - "dilated pancreatic duct"
+    - "pancreatic atrophy"
+
+  kidney:
+    - "renal cyst"
+    - "kidney cyst"
+    - "simple renal cyst"
+    - "complex renal cyst"
+    - "renal cell carcinoma"
+    - "RCC"
+    - "kidney stones"
+    - "nephrolithiasis"
+    - "renal calculi"
+    - "hydronephrosis"
+    - "renal atrophy"
+    - "chronic kidney disease"
+    - "renal scarring"
+
+# Additional template variables can be added here
+max_categories: 10
+merge_threshold: 0.8

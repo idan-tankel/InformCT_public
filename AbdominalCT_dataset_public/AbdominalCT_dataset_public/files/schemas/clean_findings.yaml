@@ -1,0 +1,19 @@
+# Schema for cleaning findings data using LLM
+schema:
+    type: object
+    properties:
+        cleaned_findings:
+            type: array
+            items:
+                type: string
+            description: "List of valid medical findings after filtering out generic responses, non-findings, and artifacts. Only include actual medical abnormalities or pathological findings."
+        is_valid:
+            type: boolean
+            description: "True if the original findings list contains valid medical findings, False if it only contains generic responses or non-findings"
+        reasoning:
+            type: string
+            description: "Brief explanation of what was filtered out and why"
+    required:
+        - cleaned_findings
+        - is_valid
+        - reasoning

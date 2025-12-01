@@ -1,0 +1,45 @@
+.md
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.1.0] - 2024-03-XX
+
+### Added
+- Initial project structure
+- Azure OpenAI integraion for langchain
+- Ground truth synthesis pipeline:
+  - Baseline path generation from guidelines
+  - Report-to-path matching system
+  - Automatic ground truth labeling for liver findings
+- Basic CLI tools:
+  - `generate_baseline_paths.py` for guideline parsing
+  - `synthesize_ground_truth.py` for automated labeling
+- Configuration templates for prompts and decision paths
+- Dataset support for GE-ANEURYSM
+
+### Infrastructure
+- Azure OpenAI service integration
+- Rate-limited API calls
+- Retry mechanisms for API failures
+- JSON validation for LLM outputs
+- Langchain
+
+### Documentation
+- Basic README with usage instructions
+- Command-line examples for key tools
+
+
+## [0.1.1] - 2025-02-06
+
+### Added
+- Additional lung script (lung_v6)
+
+### Changed
+- Updated prompts for the ocde generaion
+
+### Fixed
+- Minor bug in the orchestration agent regarding the organ name argument for the segmentation that was not mentioned

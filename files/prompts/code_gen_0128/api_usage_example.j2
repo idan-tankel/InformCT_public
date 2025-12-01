@@ -1,0 +1,44 @@
+A usage of the api to get lesion size
+
+
+```python
+# that is an exmaple for generated code
+# you should use the API supplied similarly
+# import the label function 
+
+from scipy.ndimage import label
+
+def split_masks(mass_segmentation: np.ndarray):
+    individual_masks = []
+    
+    # Iterate over each slice in the mass segmentation
+    # the slice segmentation is a Nifti Image,
+    image_data = mass_segmentation
+    
+    labeled_array, num_features = label(image_data)
+    print(f"Number of tumors detected: {num_features}")
+    individual_masks = [(labeled_array == tumor_label) for tumor_label in range(1, num_features + 1)]
+    return individual_masks
+
+
+
+segmentation_results = core.integrations.mass_segmentation.get_mass_segmentations(nii_file,output=os.path.join(output_folder,f"segmentation_output/{example_name}"),organ="liver")
+individual_masks = split_masks(segmentation_results.get("volume"))
+voxel_spacing = segmentation_results.get("segmentation").header.get_zooms()
+    origin = segmentation_results.get("segmentation").affine[:3, 3]
+    for mask in individual_masks:
+        mass_size = core.integrations.mass_segmentation.calculate_mass_size_cm(mask, voxel_spacing, unit="cm")
+        mass_sizes.append(mass_size)
+```
+
+
+And here is an example of feature extraction:
+
+```
+model = MerlinCTAbdomenVLM()
+# note that the model have to be initalized before using the image_text_matching method
+imaging_similarities = model.image_text_matching(nifti_image_paths=[nii_file],questions=[BENIGN_IMAGING_FEATURES[0],SUSPICIOUS_IMAGING_FEATURES[0],FLASH_FILLING_IMAGING_FEATURES[0]])
+similarities = list(map(lambda x:x.get("similarity"), imaging_similarities))
+max_index = np.argmax(similarities)
+imaging_features_type = imaging_feature_names[max_index]
+```

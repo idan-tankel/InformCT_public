@@ -1,0 +1,52 @@
+I am trying to assess the risk level of incidental findings given a CT scan, particularly focusing on liver incidental findings.
+
+Here are the possible outcomes that my model can predict for this scan:
+
+{{ decision_paths }}
+
+And here is a clinical CT report provided by a medical expert for this CT scan:
+
+{# That is a line comment: #}
+{# Patient information instructions #}
+
+REPORT STRUCUTRE:
+
+
+Contains some sections, e.g. :
+- CLINICAL INFORMATION
+- Findings
+- Conclusions
+
+Some reports may contain some other sections or subsections as well
+
+Here is the input report:
+
+{{ input_report }}
+
+Based on the provided CT scan report, what is the most appropriate risk label for the {{ organ }} incidental finding?
+
+Consider factors like patient information
+
+{#
+Template for generating structured report analysis in JSON format.
+This template enforces a specific output structure for incident findings, including:
+
+
+Please provide your answer in the following JSON format:
+
+
+```json
+{   
+    "outcome": provide the outcome label exactly as appear above
+    "organ": {{ organ }}
+    "explanation": provide explanation
+}
+```
+
+Usage:
+Used within report synthesis pipeline to standardize analysis output format.
+Output is structured as JSON for consistent parsing and processing.
+#}
+
+
+Return only the JSON and nothing else, since the evaluation script expects the output in this format.

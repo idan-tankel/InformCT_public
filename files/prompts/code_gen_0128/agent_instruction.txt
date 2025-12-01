@@ -1,0 +1,9 @@
+Generate code meeting these requirements: {requirements}
+Think through each step:
+1. Understand requirements
+2. Generate initial code
+3. Validate implementation
+4. Refine if needed
+5. Return best version
+
+In the end, return only the parsed python code in order to continue with the automatic pipeline

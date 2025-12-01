@@ -1,0 +1,90 @@
+The provided clinical pipeline JSON is generally well-explained but can be enhanced with additional references and information from the PDF. Below is the updated JSON with added definitions and references:
+
+```JSON
+{
+    "procedure": {
+        "AAA Detection": {
+            "Diameter": {
+                "2.5-2.9 cm": {
+                    "Follow-up": "5 years"
+                },
+                "3.0-3.4 cm": {
+                    "Follow-up": "3 years"
+                },
+                "3.5-3.9 cm": {
+                    "Follow-up": "2 years"
+                },
+                "4.0-4.4 cm": {
+                    "Follow-up": "1 year"
+                },
+                "4.5-4.9 cm": {
+                    "Follow-up": {
+                        "interval": "6 months",
+                        "consideration": "Surgical or endovascular referral"
+                    }
+                },
+                "5.0-5.5 cm": {
+                    "Follow-up": {
+                        "interval": "3-6 months",
+                        "consideration": "Surgical or endovascular referral"
+                    }
+                }
+            }
+        },
+        "Iliac Artery Aneurysm Detection": {
+            "Diameter": {
+                "3.0-3.5 cm": {
+                    "Follow-up": "6 months"
+                },
+                "≥ 3.5 cm": {
+                    "Consideration": "Close follow-up or treatment"
+                }
+            }
+        },
+        "Splenic Artery Aneurysm Detection": {
+            "Diameter": {
+                "≥ 2 cm": {
+                    "Consideration": "Endovascular therapy"
+                },
+                "< 2 cm": {
+                    "Follow-up": "Yearly surveillance"
+                }
+            }
+        },
+        "Renal Artery Aneurysm Detection": {
+            "Diameter": {
+                "1.0-1.5 cm": {
+                    "Follow-up": "1-2 years"
+                },
+                "≥ 1.5-2.0 cm": {
+                    "Consideration": "Surgical or endovascular repair"
+                }
+            }
+        },
+        "Other Visceral Artery Aneurysm Detection": {
+            "Diameter": {
+                "≥ 2 cm": {
+                    "Consideration": "Surgical or endovascular treatment"
+                },
+                "< 2 cm": {
+                    "Follow-up": "Annual surveillance"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "AAA": "Abdominal Aortic Aneurysm, defined as a progressive increase in aortic luminal diameter. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Iliac Artery Aneurysm": "Aneurysm defined as a vessel diameter ≥ 1.5 times the normal iliac artery diameter or ≥ 2.5 cm. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Splenic Artery Aneurysm": "Most common visceral aneurysm, with recommendations for therapy at ≥ 2 cm. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Renal Artery Aneurysm": "Uncommon aneurysm occurring in about 0.09% of the population. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Other Visceral Artery Aneurysms": "Aneurysms affecting the celiac, hepatic, gastroduodenal, pancreaticoduodenal, gastric, or mesenteric arteries. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "PAU": "Penetrating Aortic Ulcer, representing disruption of atherosclerotic plaque with penetration of luminal blood for variable distances into or through the aortic wall. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Systemic Venous Anomalies": "Congenital anomalies and pathologic conditions affecting the inferior vena cava (IVC) and branch vessels. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Compression Syndromes": "Conditions such as May-Thurner syndrome and nutcracker syndrome involving compression of veins. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "VT": "Venous Thrombosis, caused by hypercoagulable states, vessel wall damage, cancer, etc. Reference: J Am Coll Radiol 2013;10:789-794.",
+        "Gonadal and Pelvic Venous Conditions": "Conditions involving incompetence and dilation of ovarian and pelvic veins, often seen incidentally in asymptomatic patients. Reference: J Am Coll Radiol 2013;10:789-794."
+    }
+}
+```
+
+This JSON object is valid and includes detailed definitions with references to the PDF for each statement.

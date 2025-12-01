@@ -1,0 +1,92 @@
+Sure, I will verify the definitions section in the provided JSON and modify it accordingly based on the references and additional information from the attached PDF.
+
+**References from the PDF:**
+1. Gallstones With No Mass on CT (Page 954)
+2. Gallbladder Wall Calcification With No Mass on CT (Page 954)
+3. Dense Gallbladder Contents of 20 to 100 Hounsfield Unit Attenuation on CT (Page 954)
+4. Diffuse Gallbladder Wall Thickening >3 mm Without a Mass on CT or MRI (Page 954)
+5. Focal Gallbladder Wall Thickening of >3 mm, Polyp, or Mass on CT or MRI (Page 955)
+6. Pericholecystic Fluid (Outside the Wall) on CT or MRI (Page 955)
+7. Distended Gallbladder (>4 cm Transversely and >9 cm Longitudinally) on CT or MRI (Page 955)
+8. Biliary Ductal Dilation (Page 956)
+
+Here is the modified JSON object:
+
+```JSON
+{
+    "procedure": {
+        "gallbladder_findings": {
+            "gallstones_no_mass_ct": {
+                "visible_gallstones": {
+                    "associated_symptoms": {
+                        "no_symptoms": "no_additional_workup",
+                        "symptoms": "gallbladder_ultrasound"
+                    }
+                }
+            },
+            "gallbladder_wall_calcification_no_mass_ct": {
+                "diffuse_wall_calcification": {
+                    "recommendation": "no_followup",
+                    "if_followup_needed": "use_postcontrast_ct"
+                }
+            },
+            "dense_gallbladder_contents_20_100_hu_ct": {
+                "recommendation": "no_evaluation_followup"
+            },
+            "diffuse_wall_thickening_no_mass_ct_mri": {
+                "thickening_greater_than_3mm": {
+                    "clinical_history": {
+                        "secondary_causes_absent": "no_followup",
+                        "secondary_causes_present": "no_followup"
+                    }
+                }
+            },
+            "focal_wall_thickening_or_mass_ct_mri": {
+                "thickening_greater_than_3mm": {
+                    "polyp_size": {
+                        "less_than_6mm": "no_followup",
+                        "7_to_9mm": "yearly_ultrasound",
+                        "greater_than_10mm": "surgical_consult"
+                    }
+                }
+            },
+            "pericholecystic_fluid_ct_mri": {
+                "recommendation": "individual_assessment"
+            },
+            "distended_gallbladder_ct_mri": {
+                "recommendation": {
+                    "asymptomatic": "no_evaluation",
+                    "symptomatic": "prompt_further_evaluation"
+                }
+            },
+            "ductal_dilation": {
+                "duct_size": {
+                    "less_than_6mm_or_10mm_post_cholecystectomy": {
+                        "liver_function_tests": {
+                            "normal": "no_evaluation",
+                            "abnormal": "further_evaluation"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low_risk_patient": "",
+        "secondary_causes": {
+            "hepatitis": "Inflammation of the liver.",
+            "congestive_heart_failure": "A condition in which the heart's function as a pump is inadequate.",
+            "acute_liver_disease": "Sudden onset of liver dysfunction.",
+            "chronic_liver_disease": "Long-term liver damage.",
+            "pancreatitis": "Inflammation of the pancreas.",
+            "hypoproteinemia": "Abnormally low levels of protein in the blood."
+        },
+        "porcelain_gallbladder": "Gallbladder wall calcification with an associated risk of gallbladder carcinoma, with an estimated risk of about 5% to 7%. (Page 954)",
+        "adenomyomatosis": "A condition with multiple small polyps or segmental thickening of the gallbladder wall, often with characteristic 'comet-tail' reverberation artifacts on ultrasound. (Page 955)",
+        "cholecystectomy": "Surgical removal of the gallbladder. (Page 956)",
+        "hyperdense_gallbladder_contents": "Gallbladder contents with attenuation of 20 to 100 Hounsfield units, which can represent sludge, biliary excretion of contrast, hyperconcentrated bile, hemorrhage, or noncalcified gallstones. (Page 954)"
+    }
+}
+```
+
+This JSON object is valid and includes definitions and references from the provided PDF where necessary.

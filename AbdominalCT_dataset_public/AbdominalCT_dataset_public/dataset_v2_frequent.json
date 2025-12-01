@@ -1,0 +1,111 @@
+{
+    "adrenal gland left": [
+        "adrenal_gland_left_atrophy",
+        "adrenal_gland_left_hyperplasia",
+        "adrenal_gland_left_thickening",
+        "adrenal_gland_left_nodules",
+        "adrenal_gland_left_adenomas"
+    ],
+    "adrenal_gland_right": [
+        "adrenal_gland_right_mass",
+        "adrenal_gland_right_hyperplasia",
+        "adrenal_gland_right_nodules",
+        "adrenal_gland_right_thickening",
+        "adrenal_gland_right_adenomas"
+    ],
+    "biliary tract": [
+        "bile_duct_dilation"
+    ],
+    "gallbladder": [
+        "gallbladder_distension",
+        "gallstones",
+        "cholecystitis",
+        "gallbladder_wall_thickening",
+        "perivesicular_fluid",
+        "gallbladder_absent",
+        "gallbladder_stenosis",
+        "cholelithiasis",
+        "cholecystectomy",
+        "gas_in_gallbladder"
+    ],
+    "kidney_left": [
+        "kidney_left_mass",
+        "kidney_left_cysts",
+        "kidney_left_calcifications",
+        "kidney_left_inflammation",
+        "kidney_left_surgical_changes",
+        "kidney_left_atrophy",
+        "kidney_left_thickening",
+        "kidney_left_collections",
+        "kidney_left_diverticulum",
+        "kidney_left_engorgement",
+        "kidney_left_retraction",
+        "kidney_left_dilation",
+        "kidney_left_double_excretory_system",
+        "kidney_left_circumcaortic_vein",
+        "kidney_left_nephrogram",
+        "kidney_left_non_dilated_excretory_tract"
+    ],
+    "kidney_right": [
+        "renal_cysts",
+        "renal_lithiasis",
+        "renal_mass",
+        "renal_inflammation",
+        "renal_scarring",
+        "renal_size",
+        "renal_hypoperfusion",
+        "renal_fat_infiltration",
+        "renal_gas_bubble",
+        "renal_cortical_thinning",
+        "renal_heterogeneous_uptake",
+        "renal_globular_appearance",
+        "renal_focality",
+        "renal_hypodense_image",
+        "renal_nephrogram"
+    ],
+    "liver": [
+        "hepatic_cysts",
+        "hepatic_steatosis",
+        "hepatic_hypodensity",
+        "hepatic_solid_lesions",
+        "hepatic_metastasis",
+        "hepatic_calcifications",
+        "hepatic_inflammation",
+        "hepatic_enlargement",
+        "hepatic_vascular_changes",
+        "hepatic_fluid",
+        "hepatic_bile_duct_dilation",
+        "hepatic_shape_changes"
+    ],
+    "lymph nodes": [
+        "reactive_lymph_nodes",
+        "lymphadenopathy",
+        "calcified_lymph_nodes",
+        "nonspecific_lymph_nodes"
+    ],
+    "pancreas": [
+        "pancreatic_solid_lesions",
+        "pancreatic_inflammation",
+        "pancreatic_edema",
+        "pancreatic_cysts",
+        "pancreatic_calcifications",
+        "pancreatic_dilation",
+        "pancreatic_fat_infiltration",
+        "pancreatic_heterogeneity",
+        "pancreatic_thickening",
+        "pancreatic_size_increase",
+        "pancreatic_fluid_collections",
+        "pancreatic_postoperative_changes",
+        "pancreatic_venous_collaterality"
+    ],
+    "stomach": [
+        "stomach_hernia",
+        "stomach_thickening",
+        "stomach_neoplasm",
+        "stomach_diverticulum",
+        "stomach_edema",
+        "stomach_trabeculation",
+        "stomach_collaterals",
+        "stomach_post_surgery_changes"
+    ]
+}

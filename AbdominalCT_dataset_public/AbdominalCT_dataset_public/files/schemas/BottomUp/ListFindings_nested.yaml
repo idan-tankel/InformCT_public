@@ -1,0 +1,42 @@
+# Schema for a Pydantic model with decision and explanation fields
+schema:
+    type: object
+    properties:
+        finding:
+            type: object
+            allow_multiple: True
+            properties:
+                abnormality_name:
+                    description: "Name of the abnormality mentioned for the organ using only 1-3 words (e.g., 'calcification', 'mass', 'bile duct dilation'). Do not include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+                    type: "str"
+                organ:
+                    type: "str"
+                    description: "The organ for which the abnormality is mentioned."
+                    allowed_values: [
+                        "adrenal_gland_left", 
+                        "adrenal_gland_right", 
+                        "bladder", 
+                        "bones",
+                        "colon",
+                        "gallbladder__biliary", 
+                        "gallbladder", 
+                        "kidney_left", 
+                        "kidney_right", 
+                        "liver", 
+                        "lung",
+                        "lymph_nodes", 
+                        "pancreas",  
+                        "portal_vein", 
+                        "portal_vein_and_splenic_vein", 
+                        "prostate",
+                        "sacrum", 
+                        "small_intestine",
+                        "appendix",
+                        "large_intestine",
+                        "spleen",
+                        "stomach",
+                        "uterus"
+                    ]
+                quote:
+                    description: "Extract the key medical finding phrase (2-5 words max) exactly as written in the report. Use only the essential abnormality term, not full sentences or measurements. This enables precise text-based searches for identical findings across reports."
+                    type: "str"

@@ -1,0 +1,79 @@
+## Available functions
+
+- `core.integrations.mass_segmentation.get_mass_segmentations(nifti_file, output,reuse_existing_segmentation, organ)` - returns segmentation masks of masses in the slices, as a NIfTI image
+    - type: function
+    - description:
+        Segment the specified organ from a DICOM file and calculate its volume and radius.
+    Parameters:
+        nifti_file (str): Path to the DICOM file or a loaded NIfTI image.
+        output (str): Directory to save the segmentation output.
+        reuse_existing_segmentation (bool): whenever to reuse existing nii.gz segmentation files that exist in the output folder
+        organ (Literal["liver", "lung", "kidney", "renal","pancreas"]): The organ to segment.
+    Returns:
+        dict: A dictionary containing:
+            - "segmentation": The segmented NIfTI image.
+            - "fdata": The 3D volume of the segmented organ, like "segmentation".get_fdata()
+            - "voxel_spacing": The voxel_spacing parameters of the scan
+
+
+- `core.utils.mass_size_calculator.MassSizeCalculator.calculate(mask: np.ndarray, 
+                 voxel_spacing: tuple,
+                 method: Literal["3d", "2d", "bounding_circle"],
+                 unit: Literal["mm", "cm"] = "mm") -> float:)`
+    # this one would replace the calculate_mass_size above
+    - type: classmethod
+    - Available
+
+        3D Volume-Based ("3d")
+
+        Uses the total volume to calculate an equivalent spherical diameter
+        Best for roughly spherical masses
+        method="3d"
+
+
+        2D Largest Slice ("2d")
+
+        Finds the largest slice and calculates equivalent circular diameter
+        Best for measuring in a single plane
+        method="2d"
+
+
+        Bounding Circle ("bounding_circle")
+
+        Finds the minimum enclosing circle of the largest slice
+        Best for irregular shapes where you need the maximum span
+        method="bounding_circle"
+
+- `core.integrations.visual_question_answering.CTAbdomenVLM.MerlinCTAbdomenVLM` 
+    Note: the MerlinCTAbdomenVLM is general purpose abdomincal CT VLM, and has less knowledge about abdominal CT than the segmentations.
+
+    The `MerlinModel` is intended for visual zero-shot classification tasks (with similarity scores; CLIP lile model), which involve interpreting visual data and answering related questions.
+    This template can be used as part of an API to facilitate the integration of visual question answering capabilities within a project. 
+    You should supply a few prompts for the image_text_matching head; see also the method `image_text_matching`
+    
+
+    - type: class
+- `core.integrations.visual_question_answering.CTAbdomenVLM.MerlinCTAbdomenVLM.image_text_matching()`
+    - type: method
+    image_text_matching(self, nifti_image_paths: List[str], questions: List[str]):
+        Expected input:
+        nifti_image_paths: List[str]
+        questions: List[str]
+    Notice:
+        Notice that the questions supopsed to be a list of strings, and not a list of lists or any nested notion (since the model would iterate over it internally)
+
+
+
+- `core.utils.logging.write_results_to_a_file(results: List[Dict],file_path)`
+    - type: function
+    - description: write the results of all the execution into `file_path`. 
+    Assuming that the resuls is a list of dicts which are all from the same schema
+    
+
+- `core.utils.hu_calibration.calculate_hu_of_a_tumor(mask: np.ndarray, scan: np.ndarray)`
+    """Calculate the mean Hounsfield Unit (HU) value of a tumor region in a CT scan.
+
+        mask (np.ndarray): Binary mask array indicating tumor region (values > 0 represent tumor)
+        scan (np.ndarray): CT scan array containing HU values. Must have same dimensions as mask.
+    Returns:
+        float: Mean HU value of the tumor region defined by the mask

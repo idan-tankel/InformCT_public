@@ -1,0 +1,101 @@
+schema:
+  type: object
+  properties:
+    risk_factors:
+      type: object
+      allow_multiple: True
+      description: "List of patient risk factors that may influence the outcome decision, with supporting evidence. Refer to the patient risk factors in the guidelines"
+      properties: &risk_factor_properties
+        # Define the structure for each risk factor
+        factor_name: 
+          type: "str" 
+          description: "Name of the risk factor (e.g., hepatitis, diabetes, smoking)"
+          allowed_values: ["hepatitis", "diabetes", "smoking", "family history of cancer", "obesity", "hypertension"]
+        factor_explanation: 
+          type: "str" 
+          description: "Evidence in the medical report that supports this risk factor"
+    recommendation:
+      type: "str"
+      description: "Final recommendation for that patient regarding what to do next. (e.g followup test, MRI, biopsy, track,no further followup, ...). Notice that is only the LAST leaf of the decision_tree_path"
+      allowed_values: ["followup test", "MRI", "biopsy", "track", "no further followup"]
+    explanation:
+      type: str
+      description: "Free text explanation why the recommendation is as such"
+    decision_tree_path:
+      type: "str" 
+      description: "The path in the decision guideline tree leading to that recommendation. Supposed to give explanation and make the process interptable. Out of closed list of decision paths. use semicolon ; to represent hirarchy"
+      allowed_values: decision_paths
+    organ:
+      type: str
+      description: "the organ the outcome is focused about"  # should come as an hard coded argumnt and not from the LLM
+    is_patient_information_required: 
+      type: bool
+      description: "Whether additional patient risk factors are required to determine the recommendation. More as an indicator for the process"
+      allowed_values: ["True", "False"]
+    patient_high_risk_factors:
+      type: object
+      allow_multiple: True
+      description: "List of patient background factors that may influence the outcome decision, with supporting evidence"
+      properties:
+        # Define the structure for each risk factor
+        # use anchor to the one above
+        *risk_factor_properties
+        
+    patient_low_risk_factors:
+      type: object
+      allow_multiple: True
+      description: "List of patient background factors that may influence the outcome decision, with supporting evidence. Refer to the patient high risk factors in the guidelines"
+      properties:
+        *risk_factor_properties
+
+    patient_lesion_number:
+      type: int
+      description: "Number of lesions mentioned in the report that may influence the outcome decision. If no lesion is mentioned, return 0"
+
+    patient_lesions:
+      type: object
+      allow_multiple: True
+      description: "List of lesions mentioned in the report that may influence the outcome decision, with supporting evidence"
+      properties:
+        # Define the structure for each lesion
+        # use anchor to the one above
+        patient_lesion_explanation:
+            type: "str"
+            description: "For each lesion mentioned in the report: Bring the exact citation from the report that supports the answer. If there are multiple citations, return a list. If no citation is mentioned, leave this field blank."
+        patient_lesion_location:
+          type: "str"
+          description: "location of the lesion found. Should be a string"
+        
+        patient_lesion_characteristics:
+          type: "str"
+          description: "For each lesion mentioned in the report: characteristics of the lesion found. i.e flash filling imaging features, benign imaging features, suspicious imaging features, indeterminate imaging features. Should be a string"
+        patient_lesion_border:
+          type: "str"
+          description: "For each lesion mentioned in the report: border of the lesion found. Should be a string"
+        patient_lesion_contents:
+          type: "str"
+          description: "For each lesion mentioned in the report: contents of the lesion found. Should be a string"
+        patient_lesion_enhancement:
+          type: "str"
+          description: "For each lesion mentioned in the report: enhancement pattern of the lesion found. Should be a string"
+        patient_lesion_growth:
+          type: "str"
+          description: "For each lesion mentioned in the report: growth pattern of the lesion found. Should be a string"
+      patient_lesion_type:
+        description: "For each lesion mentioned in the report: type of the lesion found."
+        allowed_values: ['cyst', 'tumor']
+      patient_lesion_size:
+        type: "float"
+        description: "Size of the lesion found in the patient, if it is mentioned in the report. Should not include the units, e.g for 68mm would be 68 and for 6.8 cm would be 6.8. If there is no lesions mentioned, return 0"
+        default: 0.0
+      patient_lesion_units:
+        type: "str"
+        description: "Units of the lesion size, either 'cm' or 'mm'. If there is no lesion, return 'mm'"
+        allowed_values: ["cm", "mm"]
+      
+      patient_lesion_size_category:
+        description: "The range in the decision_paths which in that lesion size falls. Should match the `decision_tree_path`. For instance, if the decision has a step of 0.5 < lesion_size < 1.5, and the lesion size is 1.2, the category should be 0.5-1.5. In case of multiple lesions, take the most severe"
+    patient_risk:
+      type: str
+      description: "Is the patient considered as a high or low risk patient. Supposed to be correlated with the patient_high_risk_factors and patient_low_risk_factors fields above (see also the guidelines)"
+      allowed_values: ["low", "high"]

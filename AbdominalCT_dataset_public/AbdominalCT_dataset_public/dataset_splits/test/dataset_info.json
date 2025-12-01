@@ -1,0 +1,222 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "csv",
+  "dataset_size": 70729279,
+  "description": "",
+  "download_checksums": {
+    "/home/idan/AbdominalCT_dataset/files/metadata/latest_cleaned_v2.csv": {
+      "num_bytes": 67569607,
+      "checksum": null
+    }
+  },
+  "download_size": 67569607,
+  "features": {
+    "accession_number": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "age_group": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "batch_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "batch_name": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "body_region": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "cpt _code": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "ctp _code": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "manufacturer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "modality": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "normalized_patient_age_years": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "patient_age": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "patient_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "patient_sex": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "report": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "series_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "study_date": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "study_description": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "study_descrition": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "study_instance_uid": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "study_uid": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "adrenal_gland_left_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "adrenal_gland_right_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "bladder_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "bones_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "colon_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "kidney_left_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "kidney_right_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "liver_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "lung_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "lymph_nodes_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "nii_exists": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "nii_file": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "pancreas_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "parsed_reports_location": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "portal vein_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "portal_vein_and_splenic_vein_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "prostate_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "renal_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "report_phrased_path": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "sacrum_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "small intestine_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "spleen_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "stomach_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "uterus_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "gallbladder__biliary_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "gallbladder_findings": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 138298886,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 70729279,
+      "num_examples": 27799,
+      "dataset_name": "csv"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

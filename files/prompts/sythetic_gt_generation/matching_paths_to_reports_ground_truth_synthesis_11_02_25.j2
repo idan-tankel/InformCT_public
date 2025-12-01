@@ -1,0 +1,30 @@
+I am trying to assess the recommendation regarding an incidental findings given a CT scan, particularly focusing on {{ organ }} incidental findings.
+
+Here are the possible risk lavel tags that my model can predict for this scan:
+
+{{ decision_paths }}
+
+And here is a clinical CT report provided by a medical expert for this CT scan:
+
+{{ input_report }}
+
+Based on the provided CT scan report, what is the most appropriate risk tag for the {{ organ }} incidental finding?
+
+## Guidelines:
+-- Consider the context of the report
+-- Consider patient information, such as age. If the patient's age is not provided, guess it based on the report and mentioned it below in your reponse (e.g., "age": "25" or "age": "45"). Guess a sepciifc age if possible, and tend towards the lower end of the age range if the age is uncertain.
+
+Please provide your answer in the following JSON format:
+
+
+```json
+{   
+    "organ": {{ organ }}   
+    "outcome": provide the recommendation tag exactly as appear above
+    "explanation": provide explanation
+    "age": patient age
+    "other_patient_information": any other relevant patient information
+}
+```
+
+Return only the JSON and nothing else, since the evaluation script expects the output in this format.

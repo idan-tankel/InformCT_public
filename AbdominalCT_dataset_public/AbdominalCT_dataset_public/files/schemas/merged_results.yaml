@@ -1,0 +1,1722 @@
+schema:
+  type: object
+  properties:
+    adrenal_gland_left_atrophy:
+      positive_sentence:
+        - atrophy
+        - adrenal gland left atrophy
+      negative_sentence:
+        - "adrenal gland left: normal"
+        - normal adrenal gland left
+      organ: adrenal gland left
+      description: Reduction in size or wasting away of the left adrenal gland
+      type: "bool"
+    adrenal_gland_left_hyperplasia:
+      positive_sentence:
+        - hyperplasia
+        - adrenal gland left hyperplasia
+        - adrenal gland left thickening
+      negative_sentence:
+        - "adrenal gland left: normal"
+        - normal adrenal gland left
+      organ: adrenal gland left
+      description:
+        Increase in the number of cells in the left adrenal gland, leading
+        to its enlargement
+      type: "bool"
+    adrenal_gland_left_nodules:
+      positive_sentence:
+        - nodules
+        - adrenal gland left nodules
+        - adrenal gland left nodular lesion
+      negative_sentence:
+        - "adrenal gland left: normal"
+        - normal adrenal gland left
+      organ: adrenal gland left
+      description: Small, rounded masses or lumps in the left adrenal gland
+      type: "bool"
+    adrenal_gland_left_adenomas:
+      positive_sentence:
+        - adenomas
+        - adrenal gland left adenomas
+      negative_sentence:
+        - "adrenal gland left: normal"
+        - normal adrenal gland left
+      organ: adrenal gland left
+      description:
+        Benign tumors originating from the glandular tissue of the left
+        adrenal gland
+      type: bool
+    adrenal_gland_right_mass:
+      positive_sentence:
+        - mass
+        - nodular image
+        - hypodense nodular image
+        - nodule
+        - adenomas
+      negative_sentence:
+        - normal
+      organ: adrenal gland right
+      description:
+        Any abnormal growth or mass in the right adrenal gland, including
+        nodules and adenomas
+      type: bol
+    adrenal_gland_right_hyperplasia:
+      positive_sentence:
+        - hyperplasia
+        - thickening
+      negative_sentence:
+        - normal
+      organ: adrenal gland right
+      description: Abnormal enlargement or thickening of the right adrenal gland
+      type: bool
+    appendicitis:
+      positive_sentence:
+        - acute appendicitis
+        - inflammatory changes
+        - inflammatory involvement
+        - inflammation
+        - inflamed
+        - infiltration
+        - infiltrate
+        - microperforation
+        - hyperuptake
+        - increased enhancement
+        - trabeculation
+      negative_sentence:
+        - normal appendix
+        - "appendix: normal"
+      organ: appendix
+      description:
+        Inflammatory conditions affecting the appendix, including acute
+        appendicitis and related inflammatory changes
+      type: bool
+    appendiceal_thickening:
+      positive_sentence:
+        - thickened
+        - thickening
+        - thickened appendix
+        - thickened walls
+        - increased caliber
+        - dilated
+      negative_sentence:
+        - normal appendix
+        - "appendix: normal"
+      organ: appendix
+      description: Conditions where the appendix shows increased thickness or dilation
+      type: bool
+    appendicoliths:
+      positive_sentence:
+        - appendicoliths
+      negative_sentence:
+        - no appendicoliths
+        - absence of appendicoliths
+      organ: appendix
+      description: Presence of calcified deposits within the appendix
+      type: bool
+    bladder_free_fluid:
+      positive_sentence:
+        - free fluid
+        - perivesical fluid
+        - fluid collection around bladder
+      negative_sentence:
+        - no free fluid
+        - no perivesical fluid
+      organ: bladder
+      description: Presence of fluid around the bladder
+      type: bool
+    bladder_obstruction:
+      positive_sentence:
+        - ureterohydronephrosis
+        - hydronephrosis
+        - ureteral obstruction
+      negative_sentence:
+        - no ureterohydronephrosis
+        - no hydronephrosis
+      organ: bladder
+      description: Obstruction of the ureter causing swelling of the kidney
+      type: "bool"
+    bladder_mass:
+      positive_sentence:
+        - mass
+        - dense lesion
+        - dense pedicled lesion
+        - tumor infiltration
+        - neoplasia
+        - focal lesion
+        - lesion
+      negative_sentence:
+        - no mass
+        - no lesion
+      organ: bladder
+      description: Any abnormal growth or lesion in the bladder
+    bladder_calcifications:
+      positive_sentence:
+        - calcifications
+        - bladder stones
+        - bladder calcifications
+      negative_sentence:
+        - no calcifications
+        - no bladder stones
+      organ: bladder
+      description: Presence of calcified deposits in the bladder
+    bladder_thickening:
+      positive_sentence:
+        - mural thickening
+        - thickening
+        - bladder wall thickening
+      negative_sentence:
+        - no thickening
+        - normal bladder wall
+      organ: bladder
+      description: Thickening of the bladder wall
+    bladder_diverticulum:
+      positive_sentence:
+        - diverticulum
+        - bladder diverticulum
+      negative_sentence:
+        - no diverticulum
+        - no bladder diverticulum
+      organ: bladder
+      description: Outpouching of the bladder wall
+    bladder_arboriform_images:
+      positive_sentence:
+        - arboriform images
+        - arboriform pattern
+      negative_sentence:
+        - no arboriform images
+        - no arboriform pattern
+      organ: bladder
+      description: Tree-like pattern seen in imaging, often related to vascular structures
+    bladder_catheter:
+      positive_sentence:
+        - Foley catheter
+        - bladder catheter
+      negative_sentence:
+        - no Foley catheter
+        - no bladder catheter
+      organ: bladder
+      description: Presence of a Foley catheter in the bladder
+    bladder_hyperuptake_lesion:
+      positive_sentence:
+        - focal hyperuptake lesion
+        - hyperuptake lesion
+      negative_sentence:
+        - no hyperuptake lesion
+        - no focal hyperuptake lesion
+      organ: bladder
+      description: Lesion in the bladder showing increased uptake on imaging studies
+    lytic_lesions:
+      positive_sentence:
+        - lytic lesion
+        - osteolytic injury
+        - osteolytic lesion
+      negative_sentence:
+        - normal
+      organ: bones
+      description:
+        Areas of bone destruction or loss, often seen in metastatic disease
+        or certain bone disorders
+    hyperdensity:
+      positive_sentence:
+        - hyperdensity
+        - sclerosis
+        - blast predominance
+      negative_sentence:
+        - normal
+      organ: bones
+      description:
+        Increased bone density, which can be seen in conditions like osteosclerosis
+        or certain bone metastases
+    metastatic_involvement:
+      positive_sentence:
+        - metastatic involvement
+        - bone metastasis
+      negative_sentence:
+        - normal
+      organ: bones
+      description: Presence of metastatic disease within the bone
+    fracture:
+      positive_sentence:
+        - fracture
+        - bone fracture
+      negative_sentence:
+        - normal
+      organ: bones
+      description: Break or crack in the bone
+    spondyloarthrosis:
+      positive_sentence:
+        - spondyloarthrosis
+        - degenerative joint disease
+      negative_sentence:
+        - normal
+      organ: spine
+      description: Degenerative changes in the spine, often associated with arthritis
+    arteriosclerosis:
+      positive_sentence:
+        - arteriosclerosis
+        - vascular calcification
+      negative_sentence:
+        - normal
+      organ: bones
+      description:
+        Hardening or calcification of the arteries, often seen in vascular
+        disease
+    fluid_accumulation:
+      positive_sentence:
+        - free fluid
+        - increased fluid
+        - fluid
+        - liquid content
+        - liquid bands
+        - pericolic collections
+        - wall collection
+        - collection
+        - laminar collection
+        - increased attenuation
+      negative_sentence:
+        - no fluid accumulation
+      organ: colon
+      description: Presence of fluid in or around the colon
+    inflammatory_changes:
+      positive_sentence:
+        - inflammatory changes
+        - inflammatory appearance
+        - inflammatory
+        - inflammation
+        - inflammatory signs
+        - colitis
+        - enterocolitis
+        - pancolitis
+        - rectosigmoiditis
+        - peritonitis
+        - appendagitis
+        - epiploic appendagitis
+        - mesenteric panniculitis
+      negative_sentence:
+        - no inflammatory changes
+      organ: colon
+      description: Inflammatory conditions affecting the colon
+    wall_thickening:
+      positive_sentence:
+        - mural thickening
+        - thickening
+        - thickened
+        - thickened cecum
+        - parietal thickening
+        - mucosal thickening
+      negative_sentence:
+        - no wall thickening
+      organ: colon
+      description: Thickening of the colon wall
+    masses_and_neoplasms:
+      positive_sentence:
+        - mass
+        - neoplasm
+        - neoplastic process
+        - neoformation
+      negative_sentence:
+        - no masses
+      organ: colon
+      description: Presence of masses or neoplastic prlon
+    diverticular_disease:
+      positive_sentence:
+        - diverticulosis
+        - diverticulum
+        - diverticular perforation
+      negative_sentence:
+        - no diverticular disease
+      organ: colon
+      description: Conditions related to the presence of divolon
+    post_surgical_changes:
+      positive_sentence:
+        - post-surgical changes
+        - splenectomy
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Changes in the spleen following surgical intervention
+    perforation:
+      positive_sentence:
+             - diverticular perforation
+      negative_sentence:
+        - no perforation
+      organ: colon
+      description: Presence of perforation in the colon
+    distension_and_dilatation:
+      positive_sentence:
+        - distension
+            - dilation
+      negative_sentence:
+        - no distension
+      organ: colon
+      description: Distension or dilatation of the colon
+    abscess:
+      positive_sentence:
+        - abscess
+      negative_sentence:
+      organ: colon
+      description: Presence of abscess in the colon
+    hernia:
+      positive_sentence:
+        - hernia
+        - eventration
+      negative_sentence:
+        - no hernia
+      organ: colon
+      description: Presence of hernia involving the colon
+    spiculation:
+      positive_sentence:
+        - spiculation
+      negative_sentence:
+        - no spiculation
+      organ: colon
+      description: Presence of spiculated structures in the colon
+    trabeculation:
+      positive_sentence:
+        - trabeculation
+      negative_sentence:
+        - no trabeculation
+      organ: colon
+      description: Presence of trabeculated structures in the colon
+    loss_of_fatty_planes:
+      positive_sentence:
+        - loss of fatty planes
+      negative_sentence:
+        - no loss of fatty planes
+      organ: colon
+      description: Loss of normal fatty planes around the colon
+    involvement_of_adjacent_fat:
+      positive_sentence:
+        - involvement of adjacent fat
+      negative_sentence:
+        - no involvement of adjacent fat
+      organ: colon
+      description: Involvement of fat adjacent to the colon
+    reactive_lymph_nodes:
+      positive_sentence:
+        - reactive lymph nodes
+      negative_sentence:
+        - no reactive lymph nodes
+      organ: colon
+      description: Presence of reactive lymph nodes near the colon
+    infarction:
+      positive_sentence:
+        - infarction
+      negative_sentence:
+        - no infarction
+      organ: colon
+      description: Presence of infarction in the colon
+    edema:
+      positive_sentence:
+        - edema
+      negative_sentence:
+        - no edema
+      organ: colon
+      description: Presence of edema in the colon
+    preserved_caliber:
+      positive_sentence:
+        - preserved caliber
+        - loops of preserved caliber
+      negative_sentence:
+        - no preserved caliber
+      organ: colon
+      description: Normal caliber of the colon loops
+    abundant_fecal_material:
+      positive_sentence:
+        - abundant fecal material
+        - abundant stools
+      negative_sentence:
+        - no abundant fecal material
+      organ: colon
+      description: Presence of abundant fecal material in the colon
+    gallbladder_distension:
+      positive_sentence:
+        - distended
+      negative_sentence:
+        - not distended
+      organ: gallbladder
+      description: Abnormal enlargement or swelling of the gallbladder
+    gallbladder_lithiasis:
+      positive_sentence:
+        - lithiasis
+        - calcium lithiasis
+        - cholelithiasis
+        - microcalcifications
+        - microstones
+        - no stones
+      negative_sentence:
+        - normal
+        - not visualized
+        - absent
+      organ: gallbladder
+      description: Presence of stones or calcifications within the gallbladder
+    gallbladder_inflammation:
+      positive_sentence:
+        - cholecystitis
+        - inflammatory changes
+        - edema
+        - mural edema
+        - parietal enhancement
+      negative_sentence:
+        - normal
+        - not visualized
+        - absent
+      organ: gallbladder
+      description: Inflammatory conditions affecting the gallbladder
+    gallbladder_wall_thickening:
+      positive_sentence:
+        - thickened walls
+        - wall thickening
+        - thickening
+        - mural thickening
+      negative_sentence:
+        - normal
+    zed
+        - absent
+      organ: gallbladder
+      description: Abnormal thickening of the gallbladder wall
+    gallbladder_absent:
+      positive_sentence:
+        - cholecystectomy
+        - cholecystectomy clips
+        - absent
+        - not visualized
+      negative_sentence:
+        - normal
+      organ: gallbladder
+      description: Absence of thpically due to surgical removal
+    perivesicular_fluid:
+      positive_sentence:
+        - perivesicular fluid
+        - perihepatic fluid
+        - periventricular fluid
+      negative_sentence:
+        - normal
+        - not visualized
+        - absent
+      organ: gallbladder
+      description: Presence of fluid around the gllbladder_stenosis:
+      positive_sentence:
+        - stenosis
+      negative_sentence:
+        - normal
+        - not visualized
+        - absent
+      organ: gallbladder
+      description: Narrowing or constriction of the gallbladder or its ducts
+    gallbladder_stones:
+      positive_sentencelithiasis:
+        - lithiasis
+        - calcium lithiasis
+      negative_sentence:
+        - "gallbladder: normal"
+        - no stones
+      organ: gallbladder
+      description: Presence of stones or calculi in the gallbladder
+    gallbladder_removed:
+      positive_sentence:
+        - cholecystectomy
+        - gallbladder not visualized
+        - not visualized
+      negative_sentence:
+        - "gallbladder: normal"
+        - gallbladder present
+      organ: gallbladder
+      description: Surgical removal of the gallbladder
+    bile_duct_dilation:
+      positive_sentence:
+
+        - bile duct dilation
+      negative_sentence:
+        - undilated bile duct
+        - bile duct undilated
+        - non-dilated biliary tract
+        - undilated duct
+      organ: bile duct
+      description: Abnormal widening or enlargement of the bile duct
+    surgical_artifacts:entence:
+        - surgical clips
+        - staples
+        - surgical staples
+      negative_sentence:
+        - no surgical artifacts
+      organ: gallbladder
+      description: Presence of surgical materials such as clips or staples
+    gas_in_gallbladder:
+      positive_sentence:
+        - gas
+      :
+        - no gas
+      organ: gallbladder
+      description: Presence of gas within the gallbladder
+    renal_cysts:
+      positive_sentence:
+        - cysts
+        - renal cysts
+        - Bilateral renal cysts
+        - Left renal cyst
+        - simple cortical cysts
+        - complicated cyst
+        - sinus cysts
+        - cyst - parapylic cyst
+        - parapyelic cysts
+        - kidney cysts
+        - renal cortical cysts
+      negative_sentence:
+        - no cysts
+        - normal
+      organ: kidney
+      description: Fluid-filled sacs within the kidney
+    renal_lithiasis:
+      positive_sentence:
+        - lithiasis
+        - microlithiasis
+        - obstructive lithiasis
+        - non-obstructive lithiasis
+        - stone
+        - Right upper infundibulopelvic lithiasis
+      negative_sentence:
+        - no lithiasis
+      organ: kidney
+      description: Presence of stones or calculi in the kidney
+    renal_mass:
+      positive_sentence:
+        - mass
+        - nodular lesion
+        - nodule
+        - angiomyolipoma
+        - neoplasm
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description: Solid growths or tumors within the kidney
+    renal_inflammation:
+      positive_sentence:
+        - pyelonephritis
+        - inflammatory involvement
+      negati    - no inflammation
+      organ: kidney
+      description: Inflammatory conditions affecting the kidney
+    renal_scarring:
+      positive_sentence:
+        - right renal cortical scar
+        - cortical scarring
+      negative_sentence:
+        - no scarring
+      organ: kidney
+      description: Scarring of the renal cortex
+    renal_size_changes:
+  ence:
+        - decreased size
+        - slightly decreased size
+        - cortical thinning
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description:
+        Changes in the size of the kidney, often indicating atrophy or
+        other pathological conditions
+    renal_hypodensity:
+      positive_sentence:
+        - hypodense image
+        - hypoperfusion
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description:
+        Areas of reduced density within the kidney, often indicating reduced
+        blood flow or other pathology
+    renal_fat_infiltration:
+      positive_sentence:
+        - fat infiltration
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description: Presence of fat within the kidney tissue
+    renal_gas_bubble:
+      positive_sentence:
+        - gas bubble
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description:
+        Presence of gas within the kidney, which can be indicative of infection
+        or other pathology
+    renal_heterogeneous_uptake:
+      positive_sentence:
+       uptake
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description:
+        Uneven distribution of contrast or tracer uptake within the kidney,
+        indicating possible pathology
+    renal_globular_appearance:
+      positive_sentence:
+        - globular appearance
+     e:
+        - normal
+      organ: kidney_right
+      description:
+        A rounded or globular shape of the kidney, which can be indicative
+        of certain pathological conditions
+    renal_focality:
+     e:
+        - focality
+      negative_sentence:
+        - normal
+      organ: kidney_right
+      description: Presence of focal lesions or abnormalities within the kidney
+    hepatic_cysts:
+      positive_sentence:
+        - cysts
+        - Hepatic cysts
+            - subcapsular cyst
+        - cystic images
+        - cystic lesion
+        - small cyst
+        - cystic appearance
+      negative_sentence:
+        - no cysts
+        - no cystic lesions
+      organ: liver
+      description: Fluid-filled sacs within the liver
+    hepatic_steatosis:
+      positive_sentence:
+        - steatosis
+        - Minimal diffuse hepatic steatosis
+        - fat infiltration
+        - hepatic steatosis
+        - Mild diffuse hepatic steatosis
+        - fatty liver
+        - Diffuse hepatic steatosis
+        - Steatotic hepatic parenchyma
+        - steatotic
+       teatosis
+        - greater steatosis
+        - greater steatosis in segment IV
+        - mild diffuse steatosis
+        - respected area of steatosis
+      negative_sentence:
+        - no steatosis
+        - normma
+      organ: liver
+      description: Accumulation of fat in the liver
+    hepatic_hypodensity:
+      positive_sentence:
+        - decreased density
+        - hypodense
+        - low-density nodules
+        - hypodense center
+        - low density
+        - hypodense images
+        - hypodense nodular image
+        - hypodense nodules
+        - hypodense areas
+         image
+        - low-attenuation lesion
+        - decrease in hepatic attenuation
+        - decreased attenuation
+        - decrease in attenuation
+      negative_sentence:
+        - normal density
+        - no hypodense lesions
+      organ: liver
+      description: Areas of the liver that appear less dense on imaging
+    hepatic_lesions:
+      positive_sentence:
+        - lesions
+        - hepatic lesions
+        - hypovascular lesions
+        - nodular lesions
+        - hypodense lesions
+        - solid focal lesion
+      negative_sentence:
+        - no lesions
+        - no focal lesions
+      organ: liver
+      description: Abnormal tissue oliver
+    hepatic_tumors:
+      positive_sentence:
+        - solid tumors
+        - tumor
+        - metastasis
+        - metastatic hepatomegaly
+        - nodular lesions
+        - nodule
+        - low-density nodules
+        - hypodense nodules
+        - hypodense nodular image
+      negative_sentence:
+        - no tumors
+        - no nodules
+      organ: liver
+      description: Solid growths or masses in the liver, including metastases
+    hepatic_calcifications:
+      positive_sentence:
+        - calcified granuloma
+      negative_sentence:
+        - no calcifications
+      organ: liver
+      description: Calcium deposits within the liver
+    hepatic_inflammation:
+      positive_sentence:
+        - chronic liver disease
+        - chronic disease
+        - advanced chronic liver disease
+        - liver disease
+        - slight changes in liver disease
+        - changes in liver disease
+        - slight changes
+      negative_sentence:
+        - no liver disease
+        - normal liver
+      o description: Inflammatory conditions affecting the liver
+    hepatic_enlargement:
+      positive_sentence:
+        - enlarged
+        - hepatomegaly
+      negative_sentence:
+        - normal size
+        - no hepatomegaly
+      organ: liver
+      description: Enlargement of the liver
+    hepatic_vascular_changes:
+      positive_sentence:
+        - collateral circulation
+      negative_sentence:
+        - normal vascularity
+      orgescription: Changes in the liver's blood vessels
+    hepatic_fluid:
+      positive_sentence:
+        - free fluid
+        - ascites
+        - subhepatic fluid
+        - fluid
+        - scarce fluid
+      nega      - no fluid
+        - no ascites
+      organ: liver
+      description: Presence of fluid around the liver
+    hepatic_bile_duct_dilation:
+      positive_sentence:
+        - bile duct dilation
+        - dilation
+      negative_sentence:
+        - no bile duct dilation
+      organ: liver
+      description: Dilation of the bile ducts
+    hepatic_morphological_changes:
+      positive_sentence:
+        - capsular retraction
+     s
+        - nodular borders
+        - globular edges
+        - small size
+        - LHD hypertrophy
+      negative_sentence:
+        - normal morphology
+      organ: liver
+      description: Changes in the shape or structure of the liver
+    fibrotic_changes:
+      positive_sentence:
+        - fibrotic changes
+        - fibroscarring
+        - fibroscarring lesion
+        - scarring
+        - scar
+        - scar lesion
+      negative_sentence:
+        - no fibrotic changes
+        - no scarring
+      organ: lung
+      description: Fibrotic changes or scarring in the lung tissue
+    adenopathy:
+      positive_sentence:
+        - adenopathy
+        - adenopathic conglomerate
+        - lymphadenopathy
+      negative_sentence:
+        - no adenopathy
+        -hy
+      organ: lung
+      description: Enlargement of lymph nodes in the lung
+    nodular_lesions:
+      positive_sentence:
+        - nodular lesions
+        - nodules
+        - Right pulmonary nodules
+        - Right nodules
+odular image
+        - micronodules
+        - micronodular involvement
+        - cavitated nodule
+      negative_sentence:
+        - no nodular lesions
+        - no nodules
+      organ: lung
+      description: Presence of nodules or nodular lesions in the lung
+    calcifications:
+      positive_sentence:
+        - calcium deposit
+        - punctate lesion
+        - microgranuloma
+        - granulomas
+      negative_sentence:
+        - no calcifications
+      organ: lung
+      description: Presence of calcified deposits in the lung
+    atelectasis:
+      positive_sentence:
+        - atelectasis
+      negative_sentence:
+        - no atelectasis
+      organ: lung
+      description: Partial or complete collap  cysts:
+      positive_sentence:
+        - cysts
+        - bullae
+      negative_sentence:
+        - no cysts
+      organ: lung
+      description: Presence of cysts or bullae in the lung
+    hyperplasia:
+      positive_sentence:
+        - hyperplasia
+      negative_sentence:
+rplasia
+      organ: lung
+      description: Increased cell production in the lung tissue
+    consolidation:
+      positive_sentence:
+        - consolidation
+        - condensation
+      negative_sentence:
+        - no consolidation
+      organ: lung
+      description: Lung tissue filled with liquid instead of air
+    effusion:
+      positive_sentence:
+        - effusion
+        - pleural effusion
+        - slight bilateran
+        - loculated fluid
+        - fluid
+      negative_sentence:
+        - no effusion
+        - no pleural effusion
+      organ: lung
+      description: Accumulation of fluid in the pleural space
+    emphysema:
+      positive_sentence:
+        - emphysema
+      negative_sentence:
+        - no emphysema
+      organ: lung
+      description: Damage to the alveoli causing breathlessness
+    masses:
+      positive_sentence:
+        - mass
+        - masses
+        - neoplasm
+        - paratracheal masses
+        - parenchymal lesions
+        - parenchymal lesions reduction
+        - metastases
+      negative_sentence:
+        - no masses
+        - no lesions
+      organ: lung
+      description: Presence of masses or neoplastic growths in the lung
+    PTE:
+      positive_sentence:
+        - PTE
+      negative_sentence:
+        - no PTE
+      organ: lung
+      description: Pulmonary thromboembolism
+    infiltrates:
+      positive_sentence:
+        - infiltrates
+      negative_sentence:
+        - no infiltrates
+      organ: lung
+      description: Presence of substances in the lung parenchyma
+    bronchiectasis:
+      positive_sentence:
+        - bronchiectasis
+      negative_sentence:
+        - no bronchiectasis
+      organ: lung
+      description: Permanent enlargement of parts of the airways
+    septal_thickening:
+      positive_sentence:
+        - septal thickenings
+      negative_sentence:
+        - no septal thickening
+      organ: lung
+      description: Thickening ar septa
+    ground_glass_opacities:
+      positive_sentence:
+        - ground-glass opacities
+        - ground glass
+        - ground glass areas
+      negative_sentence:
+        - no groun
+      organ: lung
+      description: Hazy opacities that do not obscure the underlying structures
+    cobblestone_pattern:
+      positive_sentence:
+        - cobblestone pattern
+      negative_sentence:
+        - no cobblestone pattern
+      organ: lung
+      description: Appearance of the lung resembling cobblestones
+    decompensated_CHF:
+      positive_sentence:
+        - decompensated CHF
+      negative_sentence:
+        - no decompensated CHF
+      organ: lung
+      description: Decompensated congestive heart failure
+    infection:
+      positive_sentence:
+        - possible viral infection
+        - possible infection
+      negative_sentence:
+        - no infection
+      organ: lung
+      description: Possible infection in the lung
+    bronchial_wall_thickening:
+      positive_sentence:
+        - bronchial wall thickening
+      negative_sentence:
+        - no bronchial wall thickening
+      organ: lung
+      description: Thickening of the bronchial walls
+    massive_reduction:
+      positive_sentence:
+        - Massive reduction
+      negative_sentence:
+        - no massive reduction
+      organ: lung
+      description: Significant reduction in lung volume
+    centered_mediastinum:
+      positive_sentence:
+        - Centered mediastinum
+      negative_sentence:
+        - no centered mediastinum
+      organ: lung
+      description: Mediastinum is centered
+    lymphadenopathy:
+      positive_sentence:
+        - adenopathy
+        - lymphadenopathy
+        - enlarged nodes
+        - adenopathies
+        - paratracheal adenopathies
+        - adenopathic conglomerate
+        - adenopathic dissemination
+        - lymphadenopathies
+        - reactive lymph nodes
+        - doubtful pathological character
+        - doubtful
+        - small nodes
+      negative_sentence:
+        - normal
+        - No suspicious intra-abdominal lymphadenopathy
+        - no suspicious lymphadenopathy
+        - non-significant size
+      organ: lymph nodes
+      description:
+        Abnormal enlargement of lymph nodes, which may indicate infection,
+        inflammation, or malignancy.
+    calcified_lymph_nodes:
+      positive_sentence:
+        - Calcified nodes
+        - Calcified mesenteric nodes
+      negative_sentence:
+        - normal
+      organ: lymph nodes
+      description:
+        Lymph nodes that have undergone calcification, often indicating
+        a past infection or other chronic condition.
+    nonspecific_lymph_nodes:
+      positive_sentence:
+        - lymph nodes
+        - nodes
+        - nonspecific nodes
+        - lesions
+      negative_sentence:
+        - normal
+      organ: lymph nodes
+      description:
+        Lymph nodes that are mentioned without specific pathological significance
+        or detailed characterization.
+    pancreatic_solid_lesions:
+      positive_sentence:
+        - pancreatic solid lesions
+        - "pancreas: solid lesion"
+        - pancreatic mass
+        - pancreatic head mass
+        - pancreatic body mass
+        - pancreatic tail mass
+        - hypodense pancreatic lesion
+        - nodule
+        - neoformation
+        - hypodense image
+        - focal hypodensity
+        - pseudomass
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Non-fluid filled growths or masses in the pancreas
+    pancreatic_inflammation:
+      positive_sentence:
+        - pancreatitis
+        - acute pancreatitis
+        - chronic pancreatitis
+        - inflammatory changes
+        - inflammation
+        - inflammatory involvement
+        - acute edematous pancreatitis
+        - edematous pancreinterstitial pancreatitis
+        - edematous appearance
+        - inflammatory changes
+        - inflammatory involvement
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Inflammatory conditions affecting the pancreas
+    pancreatic_cysts:
+      positiv   - cyst
+        - cysts
+        - cystic image
+        - pseudocysts
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Fluid-filled sacs within the pancreas
+    pancreatic_edema:
+      positive_sentence:
+        - edema
+        - edematous appearance
+        - acute edems
+        - edematous pancreatitis
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Swelling due to fluid accumulation in the pancreas
+    pancreatic_fat_infiltration:
+      positive_sentence:
+        - fat infiltration
+        - lipomatous infiltration
+        - increased fat density
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Presence of excess fat within the pancreatic tissue
+    pancreatic_calcifications:
+      p
+        - calcifications
+        - microcalcifications
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Calcium deposits within the pancreas
+    pancreatic_dilation:
+      positive_sentence:
+        - dilation
+        - ectasia
+        - duct ectasia
+        - Wirsung's duct ectasia
+        - increased diameter
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Enlargement or widening of the pancreatic ducts
+    pancreatic_irregularity:
+      positive_ - irregularity
+        - heterogeneity
+        - blurring
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Irregular or uneven appearance of the pancreatic tissue
+    pancreatic_size_increase:
+      positive_s- increased volume
+        - increase in size
+        - size increase
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Enlargement of the pancreas
+    pancreatic_collections:
+      positive_sentence:
+        - peripancreatic collections
+        - collections
+       on
+        - free fluid
+        - ascites
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Accumulation of fluid around the pancreas
+    pancreatic_postoperative_changes:
+      positive_sentence:
+        - postoperative changes
+        - splenectomy
+  ctomy
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Changes in the pancreas following surgical procedures
+    pancreatic_venous_collaterality:
+      positive_sentence:
+        - venous collaterality
+        - circumcaortic vein
+      negative_sentence:
+        - "pancreas: normal"
+        - normal pancreas
+      organ: pancreas
+      description: Formation of collateral veins around the pancreas
+    portal_vein_patency:
+      positive_sentence:
+        - permeable splenoportal axis
+        - permeable splenoportal confluence
+        - permeable portal vein present
+      negative_sentence:
+        - normal
+      organ: portal vein
+      description: Indicates that the portal vein and its branches are open and unobstructed
+    portal_hypertension:
+      positive_sentence:
+        - portal HT
+        - collateral circulation
+      negative_ - normal
+      organ: spleen
+      description:
+        Increased blood pressure within the portal venous system, often
+        affecting the spleen
+    vascular_calcification:
+      positive_sentence:
+        - calcified aneurysm
+        - calcified vascular structure
+        - vtion
+      negative_sentence:
+        - normal
+        - no vascular calcification
+      organ: vascular system
+      description: Presence of calcified deposits within the vascular structures
+    venous_collaterals:
+      positive_sentence:
+        - venous collaterality
+        - collateral veins
+        - venous collateral formation
+   nce:
+        - normal
+        - no venous collaterals
+      organ: venous system
+      description:
+        Formation of alternative venous pathways due to obstruction or
+        increased pressure
+    vascular_stenosis:
+      positive_sentence:
+        - stenosis
+        - vascular narrowing
+        - venous stenos_sentence:
+        - normal
+        - no vascular stenosis
+      organ: vascular system
+      description: Narrowing of the blood vessels, leading to restricted blood flow
+    normal_vascular_structure:
+      positive_sentence:
+        - permeable splenoportal confluence
+        - normal
+        - normal vascular structure
+      negative_sentence:
+        - abnormal vascular structure
+        - vascular abnormality
+      organ: vascular system
+      description: Normal appearance and function of the vascular structures
+    prostate_enlargement:
+      positive_sentence:
+        - enlarged
+        - enlargement
+        - Slight enlargement
+        - hyp- BPH
+      negative_sentence:
+        - normal
+      organ: prostate
+      description:
+        Increase in size of the prostate gland, often due to benign prostatic
+        hyperplasia (BPH) or other causes.
+    prostate_heterogeneity:
+      positive_sentence:
+        - heterogeneousentence:
+        - normal
+      organ: prostate
+      description:
+        Variation in the texture or composition of the prostate gland,
+        which may indicate underlying pathology.
+    prostate_post_surgical_changes:
+      positive_sentence:
+        - prostatectomy changes
+      negative_sentence:
+        - normal
+      organ: prostaion:
+        Changes in the prostate gland following surgical removal or partial
+        removal (prostatectomy).
+    renal_masses:
+      positive_sentence:
+        - mass
+        - nodular images
+        - tumor recurrence
+        - hypodense image
+        - masses
+        - nodule
+      negative_sentence:
+        - no masses
+      organ: kidney
+      descriptodense growths or lesions in the kidney
+    renal_calcifications:
+      positive_sentence:
+        - calcification
+        - increased density
+        - hyperdensity
+      negative_sentence:
+        - no calcifications
+      organ: kidney
+      description: Presence of calcified deposits in the kidney
+    rnges:
+      positive_sentence:
+        - surgical clips
+        - nephrectomy
+        - Left nephrectomy
+      negative_sentence:
+        - no surgical changes
+      organ: kidney
+      description: Changes in the kidney due to surgical interventions
+    renal_angiomyolipomas:
+      positive_sentence:
+        - angiomyolipomas
+        - Small left ren
+        - Small angiomyolipoma
+      negative_sentence:
+        - no angiomyolipomas
+      organ: kidney
+      description: Benign tumors composed of fat, muscle, and blood vessels
+    renal_hydronephrosis:
+      positive_sentence:
+        - ureterohydronephrosis
+        - hydronephrosis
+      negative_sentence:
+        - no hydronephrosis
+      organ: kidneon: Swelling of a kidney due to a build-up of urine
+    renal_abscess:
+      positive_sentence:
+        - abscess
+      negative_sentence:
+        - no abscess
+      organ: kidney
+      description: Collection of pus in the kidney
+    renal_thickening:
+      positive_sentence:
+  g
+        - ureteral_meatus_thickening
+      negative_sentence:
+        - no thickening
+      organ: kidney
+      description: Thickening of the renal or ureteral tissue
+    renal_anomalies:
+      positive_sentence:
+        - horseshoe kidney
+        - left renal absence
+        - bifight pyelic bifidity
+        - pyeloureteral duplication
+        - extrarenal pelvis
+      negative_sentence:
+        - no anomalies
+      organ: kidney
+      description: Congenital or structural anomalies of the kidney
+    renal_ectasia:
+      positive_sentence:
+        - ectasia
+        - retrograde eclight ectasia of the upper calyxes
+        - uroectasia
+      negative_sentence:
+        - no ectasia
+      organ: kidney
+      description: Dilation or distension of the renal pelvis or calyces
+    renal_engorgement:
+      positive_sentence:
+        - engorgemensentence:
+        - no engorgement
+      organ: kidney
+      description: Swelling or congestion of the kidney
+    renal_collection:
+      positive_sentence:
+        - collection
+      negative_sentence:
+        - no collection
+      organ: kidney
+      description: Accumulation of fluid or other substances in the kidney
+    renal_retraction:
+      positive_sentence:
+        - retraction
+        - parenchymal retraction
+      negative_sentence:
+        - no retraction
+      organ: kidney
+      description: Retraction or pulling back of renal tissue
+    renal_function_delay:
+      positive_sentence:
+        - function delay
+      negative_sentence:
+        - no function delay
+      organ: kidney
+      description: Delay in the function of the kidney
+    renal_thinning:
+      positive_sentence:
+        - thinning
+        - focal thinning
+      negative_sentence:
+        - no thinning
+      organ: kidney
+      description: Thinning of the renal cortex or parenchyma
+    renal_arteriosclerosis:
+      positive_sentence:
+        - arteriosclerosis
+      negative_sentence:
+        - no arteriosclerosis
+      organ: kidney
+      description: Hardening or thickening of the renal arteries
+    renal_trabeculation:
+      positive_sentence:
+        - trabeculation
+      negative_sentence:
+        - no trabeculation
+      organ: kidney
+      description: Formation of trabeculae or small tissue partitions in the kidney
+    renal_catheter:
+      positive_sentence:
+        - catheter
+      negative_sentence:
+        - no catheter
+      organ: kidney
+      description: Presence of a catheter in the kidney
+    renal_nephrogram:
+      positive_sentence:
+        - nephtive_sentence:
+        - no nephrogram
+      organ: kidney
+      description: Radiographic image of the kidney
+    renal_undilated:
+      positive_sentence:
+        - undilated excretory tract
+        - undilated
+      negative_sentence:
+        - dilated
+      organ: kidney
+      description: Normal or undilated state of the renal excretory tract
+    sacral_irregularity:
+      positive_sentence:
+        - irregularity
+        - sacral irregularity
+        - irregular sacrum
+      negative_sentence:
+        - normal sacrum
+        - "sacrum: normal"
+      organ: sacrum
+      description: Any irregularity in the structure or appearance of the sacrum
+    sacral_subchondral_sclerosis:
+      positive_sentence:
+        - subchondral sclerosis
+        - sacral subchondral sclerosis
+        - subchondral sclerosis of the sacrum
+      negative_sentence:
+        - normal sacrum
+        - "sacrum: normal"
+      organ: sacrum
+      description:
+        Increased bone density or hardening beneath the cartilage of the
+        sacrum
+    small_intestine_distension:
+      positive_sentence:
+        - distension
+        - dilation
+        - caliber changes
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Abnormal enlargement or swelling of the small intestine
+    small_intestine_perforation:
+      positive_sentence:
+        - microperforation
+        - perforation
+        - intestinal perforation
+        - pneumoperitoneum
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Presence of a hole or tear in the small intestine
+    small_intestine_free_fluid:
+      positive_sentence:
+        - free fluid
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description:
+        Presence of fluid in the abdominal cavity not contained within
+        the small intestine
+    small_intestine_hernia:
+      positive_sentence:
+        - hernia
+        - parastomal herniation
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Protrusion of the small intestine through an abnormal opening
+    small_intestine_diverticulum:
+      positive_sentence:
+        - diverticulum
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Presence of small pouches or sacs in the small intestine wall
+    small_intestine_thickening:
+      positive_sentence:
+        - thickening
+        - nodular thickening
+        - mural thickening
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Abnormal thickening of the small intestine wall
+    small_intestine_stenosis:
+      positive_sentence:
+        - stenosis
+        - occlusion
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Narrowing or blockage of the small intestine
+    small_intestine_eventration:
+      positive_se eventration
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Protrusion of the small intestine through the abdominal wall
+    small_intestine_ischemia:
+      positive_sentence:
+        - ischemia
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Reduced blood flow to the small intestine
+    smallmation:
+      positive_sentence:
+        - inflammatory changes
+        - mucosal hyperemia
+        - increased enhancement
+        - trabeculation
+      negative_sentence:
+        - normal
+      organ: small intestine
+      description: Inflammatory conditions affectistine
+    splenomegaly:
+      positive_sentence:
+        - splenomegaly
+        - enlarged
+        - slightly enlarged
+        - increased size
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Abnormal enlargement of the spleen
+    splenic_infarction:
+      positive_sentencection
+        - hypodensities
+        - hypodense focal image
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Areas of tissue death due to loss of blood supply in the spleen
+    splenic_fluid_collection:
+      positive_sentence:
+            - fluid
+        - blood content
+        - collection
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Presence of abnormal fluid accumulation in or around the spleen
+    splenic_calcifications:
+      positive_sentencified aneurysm
+        - microcalcification
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Presence of calcified deposits within the spleen
+    accessory_spleen:
+      positive_sentence:
+        - ac    negative_sentence:
+        - normal
+      organ: spleen
+      description: Presence of additional splenic tissue separate from the main spleen
+    splenic_lesions:
+      positive_sentence:
+        - focal lesion
+        - lesion
+        - nodule
+        - angioma
+          - hypodense focal image
+        - cyst
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Abnormal growths or masses within the spleen
+    splenic_trauma:
+      positive_sentence:
+        - lac small discontinuity
+        - discontinuity
+        - splenic discontinuity
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Injury or damage to the spleen
+    splenic_perfusion_alteration:
+      po        - perfusion pattern alteration
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Changes in the blood flow pattern within the spleen
+    splenic_morphology_alteration:entence:
+        - morphology alteration
+      negative_sentence:
+        - normal
+      organ: spleen
+      description: Changes in the shape or structure of the spleen
+    stomach_hernia:
+      positive_sentence:
+        - hernia
+        - hiatal hernia
+      negative_sentence:
+        - normal
+      organ: stomachn:
+        Protrusion of the stomach through the diaphragm or other abnormal
+        openings
+    stomach_thickening:
+      positive_sentence:
+        - thickening
+        - nodular thickening
+      negative_sentence:
+        - normal
+      organ: stomacon: Abnormal thickening of the stomach wall
+    stomach_neoplasm:
+      positive_sentence:
+        - neoplasm
+        - nodule
+      negative_sentence:
+        - normal
+      organ: stomach
+      description: Abnormal growths or tumors in the stomach
+    stomach_diverticive_sentence:
+        - GASTRIC diverticulum
+        - diverticulum
+      negative_sentence:
+        - normal
+      organ: stomach
+      description: Outpouchings or sacs in the stomach wall
+    stomach_edema:
+      positive_sentence:
+        - edema
+      negative_sentence:
+        - normal
+      organ: stomach
+      description: Swelling due to fluid accumulation in the stomach wall
+    stomach_trabeculation:
+      positive_sentence:
+        - trabeculation
+      negative_sentence:
+        - normal
+      organ: stomach
+      description: Irregular ridges or folds in the stomach wall
+    stomach_collaterals:
+      positive_sentence:
+        - gastric collaterals
+        - collaterals
+      negative_sentence:
+        - normal
+      organ: stomach
+      description: Formation of collateral blood vessels in the stomach
+    stomach_post_surgery_changes:
+      positive_sentence:
+        - post-surgery changes
+      negative_sentence:
+        - normal
+      organ: stomach
+      description: Changes in the stomach structure following surgical procedures
+    uterine_postoperative_changes:
+      positive_sentence:
+        - hysterectomy changes
+        - Postoperative changes
+        - hysterectomy
+        - adnexectomy
+      negative_sentence:
+        - normal
+      organ: uterus
+      description:
+        Changes in the uterus due to surgical procedures such as hysterectomy
+        or adnexectomy
+    uterine_inflammation:
+      positive_sentence:
+        - inflammatory changes
+      negative_sentence:
+        - normal
+      organ: uterus
+      description: Inflammatory conditions affecting the uterus
+    uterine_mass:
+      positive_sentence:
+        - mass
+        - myomatous
+        - fibroid
+      negative_sentence:
+        - normal
+      organ: uterus
+      description:
+        Solid growths or masses in the uterus, including fibroids and myomatous
+        changes
+    uterine_dilation:
+      positive_sentence:
+        - dilation
+      negative_sentence:
+        - normal
+      organ: uterus
+      description: Dilation of the uterus
+    intrauterine_device:
+      positive_sentence:
+        - intrauterine device
+        ive_sentence:
+        - normal
+      organ: uterus
+      description: Presence of an intrauterine device (IUD) in the uterus
+    uterine_fluid:
+      positive_sentence:
+        - liquid
+        - fluid
+      negative_sentormal
+      organ: uterus
+      description: Presence of fluid or liquid in the uterus

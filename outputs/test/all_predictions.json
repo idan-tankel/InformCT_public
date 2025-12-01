@@ -1,0 +1,82 @@
+[
+    {
+        "final_recommendation": "INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; Low-risk patient; Decision: Benign, no further follow-up",
+        "file_path": "data/sample.nii",
+        "decision_path": "INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; Low-risk patient; Decision: Benign, no further follow-up",
+        "imaging_feature_type": "benign",
+        "lesion_size": 0.9573977141,
+        "lesion_hu_attenuation": 94.2336448598,
+        "age": null,
+        "other_patient_information": {
+            "risk_assessment": {
+                "has_imaging_risk_factors": false,
+                "age_related_risk": null,
+                "risk_factors": false,
+                "age": null
+            },
+            "number_of_masses": 1,
+            "all_mass_sizes": [
+                0.9573977141
+            ]
+        },
+        "imaging_features_similarities": 0.5141757131,
+        "background_risk": "low"
+    },
+    {
+        "final_recommendation": "INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or \"Flash-filling\" imaging features; High-risk patient; Decision: Hepatic MRI now or biopsy",
+        "file_path": "data/sample.nii",
+        "decision_path": "INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or \"Flash-filling\" imaging features; High-risk patient; Decision: Hepatic MRI now or biopsy",
+        "imaging_feature_type": "suspicious",
+        "lesion_size": 5.1019202103,
+        "lesion_hu_attenuation": 103.7147855325,
+        "age": null,
+        "other_patient_information": {
+            "risk_assessment": {
+                "has_imaging_risk_factors": false,
+                "age_related_risk": null,
+                "risk_factors": true,
+                "age": null
+            },
+            "number_of_masses": 12,
+            "all_mass_sizes": [
+                5.1019202103,
+                0.8450326121,
+                0.4941780694,
+                0.7711603065,
+                0.6965240964,
+                0.2293771409,
+                1.330132808,
+                0.5251425602,
+                2.107385896,
+                1.0855556453,
+                1.2580892453,
+                0.7643355211
+            ]
+        },
+        "imaging_features_similarities": 0.2652068138,
+        "background_risk": "high"
+    },
+    {
+        "final_recommendation": "INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Suspicious imaging features; Decision: Hepatic MRI now",
+        "file_path": "data/sample.nii",
+        "decision_path": "INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Suspicious imaging features; Decision: Hepatic MRI now",
+        "imaging_feature_type": "suspicious",
+        "lesion_size": 1.3819793625,
+        "lesion_hu_attenuation": 57.7301414581,
+        "age": null,
+        "other_patient_information": {
+            "risk_assessment": {
+                "has_imaging_risk_factors": false,
+                "age_related_risk": null,
+                "risk_factors": false,
+                "age": null
+            },
+            "number_of_masses": 1,
+            "all_mass_sizes": [
+                1.3819793625
+            ]
+        },
+        "imaging_features_similarities": 0.3226412535,
+        "background_risk": "low"
+    }
+]

@@ -1,0 +1,47 @@
+You are an expert Radiologist specializing in abdominal CT scan interpretation.
+
+TASK: Analyze the provided CT report and return out of the list of abnormalities the ones exists, returning results in the exact JSON format required.
+
+ORGANS TO ANALYZE:
+{{ organs_to_consider }}
+
+{# CT REPORT:
+{{ report }} #}
+
+{% if organ_based_findings %}
+PARSED FINDINGS (if available):
+{% for organ in organs_to_consider %}
+{{ organ }}_findings:
+{{ organ_based_findings.get(organ ~ '_findings', organ_based_findings) }}
+{% endfor %}
+{% endif %}
+
+ANALYSIS REQUIREMENTS:
+1. Review each organ in the list above
+2. Identify ALL abnormalities from the supported schema categories
+3. Mark each finding as present (true) or absent (false)
+4. Include explicit findings, implied conditions, and subtle abnormalities
+5. Document normal variants and incidental findings that deviate from normal
+6. Be comprehensive - favor inclusion over exclusion of potential findings
+
+
+
+
+OUTPUT FORMAT:
+- Use boolean values for presence/absence
+- Include descriptions and search keywords when available
+- Return ONLY raw JSON (no markdown formatting, no ```json blocks)
+- Follow this exact schema structure: 
+
+{{ format_instructions }}
+
+
+Example format:
+{
+    "kidney_atrophy": false,
+    "kidney_cyst": true,
+    "kidney_calculi": false,
+    ...
+}
+
+Analyze the report now and return the JSON

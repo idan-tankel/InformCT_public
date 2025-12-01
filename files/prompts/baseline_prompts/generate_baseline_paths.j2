@@ -1,0 +1,17 @@
+Consider the following example of clinical guideline decision tree:
+
+
+{{ ground_truth_tree }}
+
+
+Consider each fo the paths in the tree and return ONE sentence representing it, writtin in a medical report like format. Use the ; character to inform inheritance or walking along the path.
+
+The final output shoud be:
+Node 1;subnode1; subsubnode1;
+Node 1;subnode1; subnode2;
+...
+
+Add one additional path where there are no additional findings, e.g
+Findings: NO MASS DETECTED ON CT ; Decision: No further follow-up required.
+
+Return only the final text, without the ```plaintext``` tag or any other headers

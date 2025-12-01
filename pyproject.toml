@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "informct"
+version = "0.1.1"
+description = "Integrating LLMs and VLMs for Incidental Findings Management in Abdomen CT"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["medical imaging", "computer vision", "large language models", "vision-language models", "incidental findings", "CT scans", "radiology"]
+authors = [
+    {name = "InformCT Contributors"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.urls]
+Homepage = "https://github.com/idan-tankel/InformCT"
+Documentation = "https://idan-tankel.github.io/InformCT/"
+Repository = "https://github.com/idan-tankel/InformCT"
+"Bug Tracker" = "https://github.com/idan-tankel/InformCT/issues"
+
+[tool.setuptools.packages.find]
+exclude = ["tests*", "docs*", "experiments*", "outputs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --cov=. --cov-report=term-missing --cov-report=html"
+
+[tool.black]
+line-length = 100
+target-version = ['py39', 'py310', 'py311']
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.venv
+  | build
+  | dist
+  | third_party
+  | outputs
+  | experiments
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 100
+skip_gitignore = true
+
+[tool.flake8]
+max-line-length = 127
+max-complexity = 10
+exclude = [
+    ".git",
+    "__pycache__",
+    "build",
+    "dist",
+    "third_party",
+    "outputs",
+    "experiments",
+    "assets",
+]
+# E9: Runtime errors (syntax errors, etc.)
+# F63: Assert with tuple, etc.
+# F7: Syntax errors in type comments
+# F82: Undefined names
+select = ["E9", "F63", "F7", "F82"]

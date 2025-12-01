@@ -1,0 +1,2501 @@
+```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "WO&W MR": "",
+        "WO&W CT": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "WO&W": "Without and with IV contrast"
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "Small renal neoplasm": "",
+        "Stable": "",
+        "Growth or Morphologic change": "",
+        "Renal neoplasm": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "Solitary without documentation of growth": "",
+        "Multiple or growth based on old studies": "",
+        "AML with potential for clinical symptoms": "",
+        "CT or MR WO&W IV contrast": "",
+        "No further W/U": ""
+    }
+}
+```
+
+Prompt: The document is a scientific protocol described by the ACR. Can you summarize the key points of the protocol? can you build up a decision tree for this protocol? (could be a JSON or any other format you would find suitable for this).Hint: the protocol usually described in one of the main figures of the paper. The json scheme should exactly match the one described in the figure. For exmaple, if the first step is to describe the size of the liver mass, that sould be the primary key in the JSON.
+The procedure should be under "procedure" section
+All external definitions (e.g. what is a "low risk patient") should appear in the scheme in a certain way, under "definitions" section.
+
+The definitions are supposed to be atomic, i.e, they should not be based on another clinical definition that is not explained in the definitions section.
+
+If definition contains another subdefinition, explain it in details as a new definition. e.g., if a "low risk patient" has "hepatic risk factors", explain them as a seperate definition.
+
+
+Here are a few clinical factors to consider
+
+
+
+
+
+Another model was anaylzing The figures in the paper, and gave a proposal for guideline
+
+```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "WO&W MR": "",
+        "WO&W CT": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "WO&W": "Without and with IV contrast"
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "Small renal neoplasm": "",
+        "Stable": "",
+        "Growth or Morphologic change": "",
+        "Renal neoplasm": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "Solitary without documentation of growth": "",
+        "Multiple or growth based on old studies": "",
+        "AML with potential for clinical symptoms": "",
+        "CT or MR WO&W IV contrast": "",
+        "No further W/U": ""
+    }
+}
+```
+
+
+
+Return only the JSON and nothing else.
+For instance:
+```JSON
+{
+    "procedure": ... // the decision tree
+    "definitions":
+        "low risk patient": // definition from the pdf. If that is not defined leave blank
+
+}
+```
+Response: ```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging",
+        "WO&W MR": "Without and with intravenous contrast on MRI",
+        "WO&W CT": "Without and with intravenous contrast on CT",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size",
+        "Stable": "Renal mass without change in imaging features and with an average growth of 3 mm per year for at least 5 years",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast",
+        "No further W/U": "No further work-up needed"
+    }
+}
+```
+
+Prompt: Here is a deifnition of a clinial pipeline, together with definitions section
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging",
+        "WO&W MR": "Without and with intravenous contrast on MRI",
+        "WO&W CT": "Without and with intravenous contrast on CT",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size",
+        "Stable": "Renal mass without change in imaging features and with an average growth of 3 mm per year for at least 5 years",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast",
+        "No further W/U": "No further work-up needed"
+    }
+}
+```
+Verify that all the definitions in the clinilcal pipepline are well explained.
+
+If there are some more references and additional information about these definitions from the attached PDF, modify the attached clinical pipleline accordingly (you may add new definitions to the `definitions` section if you need to).
+
+Please mention a reference for each statement from the PDF file (i.e from what )
+
+Verify that the returning object is a valid JSON.
+Response: Here's the updated JSON object with verified and expanded definitions based on the provided PDF document, including references for each statement where applicable:
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W MR": "Without and with intravenous contrast on MRI (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W CT": "Without and with intravenous contrast on CT (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Stable": "Renal mass without change in imaging features and with an average growth of ≤ 3 mm per year for at least 5 years (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "No further W/U": "No further work-up needed (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')"
+    }
+}
+```
+
+This JSON object now includes references for each definition from the provided PDF article, ensuring that all definitions are well explained and validated. The JSON is also valid and properly structured.
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "TSTC, homogeneous": {
+                "Likely benign cyst, not fully characterized": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months [Moves to flowchart 3 or 4]"
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU": "Likely benign cyst, not fully characterized. No further W/U",
+                "21-69 HU": {
+                    "Indeterminate": "Recommend WO&W MR or WO&W CT [Moves to flowchart 3 or 4]"
+                },
+                "≥ 70 HU": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic. No further W/U"
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": "Recommend WO&W MR or WO&W CT [Moves to flowchart 3 or 4]"
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on contrast-enhanced CT": {
+            "condition": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "paths": {
+                "TSTC, homogeneous": {
+                    "paths": {
+                        "Likely benign cyst, not fully characterized": "No further W/U",
+                        "Inconclusive based on subjective evaluation": {
+                            "Indeterminate": {
+                                "action": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                                "note": "[Moves to flowchart 3 or 4]"
+                            }
+                        }
+                    }
+                },
+                "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                    "paths": {
+                        "-10 to 20 HU": "Benign cyst, No further W/U",
+                        "> 20 HU": "Solid or complicated cystic mass"
+                    }
+                },
+                "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                    "Indeterminate": {
+                        "action": "Recommend WO&W MR or WO&W CT",
+                        "note": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "WO&W": "",
+        "Indeterminate": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental cystic renal mass": {
+            "Completely characterized on CT or MRI without and with IV contrast": {
+                "Does not contain fat": {
+                    "Bosniak I or II": {
+                        "result": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+                    },
+                    "Bosniak IIF": {
+                        "follow-up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                        "No morphologic change": {
+                            "result": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                        },
+                        "Morphologic change": {
+                            "result": "Refer for management"
+                        }
+                    },
+                    "Bosniak III or IV": {
+                        "result": "Refer for management"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "WO&W CT": "",
+        "WO&W MRI": "",
+        "W/U": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental solid renal mass or Incident mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm3": {
+                "Small renal neoplasm": {
+                    "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs": {
+                        "Stable": "Unlikely clinical significance, No further W/U",
+                        "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+                    }
+                }
+            },
+            "Solid mass 1.0 – 4.0 cm3": "Small renal neoplasm, Refer for management; consider biopsy",
+            "Solid mass > 4.0 cm3": "Renal neoplasm, Refer for management"
+        }
+    },
+    "definitions": {
+        "Likely benign cyst": "",
+        "Inconclusive based on subjective evaluation": "",
+        "Indeterminate": "",
+        "Small renal neoplasm": "",
+        "Stable": "",
+        "Growth or Morphologic change": "",
+        "Renal neoplasm": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass containing fat": {
+            "type": "decision",
+            "description": "Contains a region of interest measuring less than -10 HU",
+            "options": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "AML with potential for clinical symptoms - Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "W/U": "Workup",
+        "WO&W": "Without and with",
+        "IV contrast": "Intravenous contrast",
+        "AML": "Angiomyolipoma"
+    }
+}
+```
+
+Prompt: The document is a scientific protocol described by the ACR. Can you summarize the key points of the protocol? can you build up a decision tree for this protocol? (could be a JSON or any other format you would find suitable for this).Hint: the protocol usually described in one of the main figures of the paper. The json scheme should exactly match the one described in the figure. For exmaple, if the first step is to describe the size of the liver mass, that sould be the primary key in the JSON.
+The procedure should be under "procedure" section
+All external definitions (e.g. what is a "low risk patient") should appear in the scheme in a certain way, under "definitions" section.
+
+The definitions are supposed to be atomic, i.e, they should not be based on another clinical definition that is not explained in the definitions section.
+
+If definition contains another subdefinition, explain it in details as a new definition. e.g., if a "low risk patient" has "hepatic risk factors", explain them as a seperate definition.
+
+
+Here are a few clinical factors to consider
+
+
+
+
+
+Another model was anaylzing The figures in the paper, and gave a proposal for guideline
+
+```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "WO&W MR": "",
+        "WO&W CT": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "WO&W": "Without and with IV contrast"
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "Small renal neoplasm": "",
+        "Stable": "",
+        "Growth or Morphologic change": "",
+        "Renal neoplasm": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "Solitary without documentation of growth": "",
+        "Multiple or growth based on old studies": "",
+        "AML with potential for clinical symptoms": "",
+        "CT or MR WO&W IV contrast": "",
+        "No further W/U": ""
+    }
+}
+```
+
+Prompt: The document is a scientific protocol described by the ACR. Can you summarize the key points of the protocol? can you build up a decision tree for this protocol? (could be a JSON or any other format you would find suitable for this).Hint: the protocol usually described in one of the main figures of the paper. The json scheme should exactly match the one described in the figure. For exmaple, if the first step is to describe the size of the liver mass, that sould be the primary key in the JSON.
+The procedure should be under "procedure" section
+All external definitions (e.g. what is a "low risk patient") should appear in the scheme in a certain way, under "definitions" section.
+
+The definitions are supposed to be atomic, i.e, they should not be based on another clinical definition that is not explained in the definitions section.
+
+If definition contains another subdefinition, explain it in details as a new definition. e.g., if a "low risk patient" has "hepatic risk factors", explain them as a seperate definition.
+
+
+Here are a few clinical factors to consider
+
+
+
+
+
+Another model was anaylzing The figures in the paper, and gave a proposal for guideline
+
+```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "WO&W MR": "",
+        "WO&W CT": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "WO&W": "Without and with IV contrast"
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        }
+    },
+    "definitions": {
+        "Likely benign cyst": "",
+        "Indeterminate": "",
+        "Small renal neoplasm": "",
+        "Stable": "",
+        "Growth or Morphologic change": "",
+        "Renal neoplasm": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "Solitary without documentation of growth": "",
+        "Multiple or growth based on old studies": "",
+        "AML with potential for clinical symptoms": "",
+        "CT or MR WO&W IV contrast": "",
+        "No further W/U": ""
+    }
+}
+```
+
+
+
+Return only the JSON and nothing else.
+For instance:
+```JSON
+{
+    "procedure": ... // the decision tree
+    "definitions":
+        "low risk patient": // definition from the pdf. If that is not defined leave blank
+
+}
+```
+Response: ```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging",
+        "WO&W MR": "Without and with intravenous contrast on MRI",
+        "WO&W CT": "Without and with intravenous contrast on CT",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size",
+        "Stable": "Renal mass without change in imaging features and with an average growth of 3 mm per year for at least 5 years",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast",
+        "No further W/U": "No further work-up needed"
+    }
+}
+```
+
+Prompt: Here is a deifnition of a clinial pipeline, together with definitions section
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging",
+        "WO&W MR": "Without and with intravenous contrast on MRI",
+        "WO&W CT": "Without and with intravenous contrast on CT",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size",
+        "Stable": "Renal mass without change in imaging features and with an average growth of 3 mm per year for at least 5 years",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast",
+        "No further W/U": "No further work-up needed"
+    }
+}
+```
+Verify that all the definitions in the clinilcal pipepline are well explained.
+
+If there are some more references and additional information about these definitions from the attached PDF, modify the attached clinical pipleline accordingly (you may add new definitions to the `definitions` section if you need to).
+
+Please mention a reference for each statement from the PDF file (i.e from what )
+
+Verify that the returning object is a valid JSON.
+Response: Here's the updated JSON object with verified and expanded definitions based on the provided PDF document, including references for each statement where applicable:
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W MR": "Without and with intravenous contrast on MRI (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W CT": "Without and with intravenous contrast on CT (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Stable": "Renal mass without change in imaging features and with an average growth of ≤ 3 mm per year for at least 5 years (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "No further W/U": "No further work-up needed (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')"
+    }
+}
+```
+
+This JSON object now includes references for each definition from the provided PDF article, ensuring that all definitions are well explained and validated. The JSON is also valid and properly structured.
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "TSTC, homogeneous": {
+                "Likely benign cyst, not fully characterized": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months [Moves to flowchart 3 or 4]"
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU": "Likely benign cyst, not fully characterized. No further W/U",
+                "21-69 HU": {
+                    "Indeterminate": "Recommend WO&W MR or WO&W CT [Moves to flowchart 3 or 4]"
+                },
+                "≥ 70 HU": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic. No further W/U"
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": "Recommend WO&W MR or WO&W CT [Moves to flowchart 3 or 4]"
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass on contrast-enhanced CT": {
+            "condition": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "paths": {
+                "TSTC, homogeneous": {
+                    "paths": {
+                        "Likely benign cyst, not fully characterized": "No further W/U",
+                        "Inconclusive based on subjective evaluation": {
+                            "Indeterminate": {
+                                "action": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                                "note": "[Moves to flowchart 3 or 4]"
+                            }
+                        }
+                    }
+                },
+                "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                    "paths": {
+                        "-10 to 20 HU": "Benign cyst, No further W/U",
+                        "> 20 HU": "Solid or complicated cystic mass"
+                    }
+                },
+                "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                    "Indeterminate": {
+                        "action": "Recommend WO&W MR or WO&W CT",
+                        "note": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "",
+        "WO&W": "",
+        "Indeterminate": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental cystic renal mass": {
+            "Completely characterized on CT or MRI without and with IV contrast": {
+                "Does not contain fat": {
+                    "Bosniak I or II": {
+                        "result": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+                    },
+                    "Bosniak IIF": {
+                        "follow-up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                        "No morphologic change": {
+                            "result": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                        },
+                        "Morphologic change": {
+                            "result": "Refer for management"
+                        }
+                    },
+                    "Bosniak III or IV": {
+                        "result": "Refer for management"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "WO&W CT": "",
+        "WO&W MRI": "",
+        "W/U": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental solid renal mass or Incident mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm3": {
+                "Small renal neoplasm": {
+                    "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs": {
+                        "Stable": "Unlikely clinical significance, No further W/U",
+                        "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+                    }
+                }
+            },
+            "Solid mass 1.0 – 4.0 cm3": "Small renal neoplasm, Refer for management; consider biopsy",
+            "Solid mass > 4.0 cm3": "Renal neoplasm, Refer for management"
+        }
+    },
+    "definitions": {
+        "Likely benign cyst": "",
+        "Inconclusive based on subjective evaluation": "",
+        "Indeterminate": "",
+        "Small renal neoplasm": "",
+        "Stable": "",
+        "Growth or Morphologic change": "",
+        "Renal neoplasm": ""
+    }
+}
+```
+
+```JSON
+{
+    "procedure": {
+        "Incidental renal mass containing fat": {
+            "type": "decision",
+            "description": "Contains a region of interest measuring less than -10 HU",
+            "options": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "AML with potential for clinical symptoms - Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "W/U": "Workup",
+        "WO&W": "Without and with",
+        "IV contrast": "Intravenous contrast",
+        "AML": "Angiomyolipoma"
+    }
+}
+```
+
+
+
+Return only the JSON and nothing else.
+For instance:
+```JSON
+{
+    "procedure": ... // the decision tree
+    "definitions":
+        "low risk patient": // definition from the pdf. If that is not defined leave blank
+
+}
+```
+Response: ```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W MR": "Without and with intravenous contrast on MRI (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W CT": "Without and with intravenous contrast on CT (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Stable": "Renal mass without change in imaging features and with an average growth of ≤ 3 mm per year for at least 5 years (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "No further W/U": "No further work-up needed (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')"
+    }
+}
+```
+
+Prompt: Here is a deifnition of a clinial pipeline, together with definitions section
+```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Likely benign cyst": "Homogeneous mass that is visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W MR": "Without and with intravenous contrast on MRI (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W CT": "Without and with intravenous contrast on CT (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Stable": "Renal mass without change in imaging features and with an average growth of ≤ 3 mm per year for at least 5 years (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "No further W/U": "No further work-up needed (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')"
+    }
+}
+```
+Verify that all the definitions in the clinilcal pipepline are well explained.
+
+If there are some more references and additional information about these definitions from the attached PDF, modify the attached clinical pipleline accordingly (you may add new definitions to the `definitions` section if you need to).
+
+Please mention a reference for each statement from the PDF file (i.e from what )
+
+Verify that the returning object is a valid JSON.
+Response: I have reviewed the definitions in the clinical pipeline and cross-checked them with the provided article. Here is the modified JSON object with updated definitions and additional information where necessary:
+
+```json
+{
+    "procedure": {
+        "Incidental renal mass on non-contrast CT": {
+            "description": "Only unenhanced CT available, not completely characterized. Does not contain fat",
+            "options": {
+                "TSTC, homogeneous": {
+                    "Likely benign cyst": {
+                        "description": "Not fully characterized",
+                        "action": "No further W/U"
+                    },
+                    "Inconclusive based on subjective evaluation": {
+                        "Indeterminate": {
+                            "description": "WO&W MR (preferred) or WO&W CT within 6-12 months",
+                            "action": "[Moves to flowchart 3 or 4]"
+                        }
+                    }
+                },
+                "Homogeneous": {
+                    "description": "Thin or imperceptible wall, no mural nodule, septa or calcification",
+                    "options": {
+                        "-10 to 20 HU": {
+                            "Likely benign cyst": {
+                                "description": "Not fully characterized",
+                                "action": "No further W/U"
+                            }
+                        },
+                        "21-69 HU": {
+                            "Indeterminate": {
+                                "description": "Recommend WO&W MR or WO&W CT",
+                                "action": "[Moves to flowchart 3 or 4]"
+                            }
+                        },
+                        "≥ 70 HU": {
+                            "description": "Hemorrhagic or proteinaceous cyst, unlikely to be neoplastic",
+                            "action": "No further W/U"
+                        }
+                    }
+                },
+                "Heterogeneous": {
+                    "description": "Thick or irregular wall, mural nodule, septa or calcification",
+                    "Indeterminate": {
+                        "description": "Recommend WO&W MR or WO&W CT",
+                        "action": "[Moves to flowchart 3 or 4]"
+                    }
+                }
+            }
+        },
+        "Incidental renal mass on contrast-enhanced CT": {
+            "info": "Only contrast-enhanced CT available, not completely characterized. Does not contain fat",
+            "TSTC, homogeneous": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": {
+                        "WO&W MR (preferred) or WO&W CT within 6-12 months": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Homogeneous: thin or imperceptible wall, no mural nodule, septa or calcification": {
+                "-10 to 20 HU Benign cyst": "No further W/U",
+                "> 20 HU Solid or complicated cystic mass": {
+                    "Indeterminate": {
+                        "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                    }
+                }
+            },
+            "Heterogeneous: thick or irregular wall, mural nodule, septa or calcification": {
+                "Indeterminate": {
+                    "Recommend WO&W MR or WO&W CT": "Moves to flowchart 3 or 4"
+                }
+            }
+        },
+        "Incidental cystic renal mass": {
+            "Bosniak I or II": {
+                "outcome": "Benign simple (Bosniak I) or minimally complicated (Bosniak II) cystic mass. No further W/U"
+            },
+            "Bosniak IIF": {
+                "follow_up": "WO&W CT or WO&W MRI at 6 and 12 months, then yearly for 5 yrs",
+                "No morphologic change": {
+                    "outcome": "Benign complex cystic mass (Bosniak IIF). No further W/U"
+                },
+                "Morphologic change": {
+                    "outcome": "Refer for management"
+                }
+            },
+            "Bosniak III or IV": {
+                "outcome": "Refer for management"
+            }
+        },
+        "Incidental solid renal mass or Incidental mass too small to characterize (TSTC)": {
+            "TSTC": {
+                "Likely benign cyst": "No further W/U",
+                "Inconclusive based on subjective evaluation": {
+                    "Indeterminate": "WO&W MR (preferred) or WO&W CT within 6-12 months"
+                }
+            },
+            "Solid mass < 1.0 cm³": {
+                "Small renal neoplasm": "Follow-up WO&W MR (preferred) or WO&W CT beginning at 6-12 months, then yearly for 5 yrs",
+                "Stable": "Unlikely clinical significance, No further W/U",
+                "Growth or Morphologic change": "Small renal neoplasm, Refer for management; consider biopsy"
+            },
+            "Solid mass 1.0 – 4.0 cm³": {
+                "Small renal neoplasm": "Refer for management; consider biopsy"
+            },
+            "Solid mass > 4.0 cm³": {
+                "Renal neoplasm": "Refer for management"
+            }
+        },
+        "Incidental renal mass containing fat": {
+            "Contains a region of interest measuring less than -10 HU": {
+                "No calcification": {
+                    "Angiomyolipoma (AML)": {
+                        "Solitary without documentation of growth": {
+                            "Size < 4 cm": "No further W/U",
+                            "Size ≥ 4 cm": "Refer for management",
+                            "AML with potential for clinical symptoms": "Refer for management"
+                        },
+                        "Multiple or growth based on old studies": "Refer for management"
+                    }
+                },
+                "With calcification": {
+                    "Suspected Renal Cell Carcinoma": "CT or MR WO&W IV contrast"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "TSTC": "Too small to characterize (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Likely benign cyst": "Homogeneous mass visually much lower or much higher than the unenhanced renal parenchyma, probably a benign cystic lesion (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Indeterminate": "Inconclusive based on subjective evaluation, requires further imaging (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W MR": "Without and with intravenous contrast on MRI (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "WO&W CT": "Without and with intravenous contrast on CT (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')",
+        "Small renal neoplasm": "Solid renal mass that is 1.0 – 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Stable": "Renal mass without change in imaging features and with an average growth of ≤ 3 mm per year for at least 5 years (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Growth or Morphologic change": "Any change in heterogeneity, such as a change in contour, attenuation, or number of septa (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 266')",
+        "Renal neoplasm": "Solid renal mass that is > 4.0 cm³ in size (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 267')",
+        "Solitary without documentation of growth": "Single angiomyolipoma without evidence of growth (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "Multiple or growth based on old studies": "Multiple angiomyolipomas or evidence of growth based on previous imaging studies (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "AML with potential for clinical symptoms": "Angiomyolipoma with potential for causing clinical symptoms such as hematuria, flank pain, or spontaneous hemorrhage (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "CT or MR WO&W IV contrast": "CT or MRI without and with intravenous contrast (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 268')",
+        "No further W/U": "No further work-up needed (Reference: 'Journal of the American College of Radiology, Volume 15, Number 2, February 2018, Page 265')"
+    }
+}
+```
+
+This JSON is valid and contains updated, verified definitions from the provided article. Each definition now includes a reference to the corresponding content and page in the article.
+

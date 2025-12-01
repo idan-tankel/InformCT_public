@@ -1,0 +1,25 @@
+include README.md
+include LICENSE
+include CONTRIBUTING.md
+include CODE_OF_CONDUCT.md
+include CITATION.cff
+include CHANGELOG
+include requirements.txt
+include .gitignore
+
+recursive-include files *.txt *.yaml *.yml *.j2 *.json
+recursive-include assets *.txt *.png *.jpg
+recursive-include docs *.md *.rst *.yml
+recursive-include tests *.py
+
+exclude .git*
+exclude .github*
+exclude *.pyc
+exclude *.pyo
+exclude __pycache__
+exclude .DS_Store
+
+prune outputs
+prune experiments
+prune third_party/AbdominalCT_dataset
+prune .github

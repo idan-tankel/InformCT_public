@@ -1,0 +1,61 @@
+{% set organ = "liver" %}
+{% set definitions = {
+        "Low-risk patient": "No known malignancy, no hepatic dysfunction, no hepatic risk factors. Older patients (>40 years of age) are at higher risk than younger patients for malignancy.",
+        "High-risk patient": "Known malignancy with a propensity to metastasize to the liver, cirrhosis, presence of hepatic risk factors (e.g., hepatitis, nonalcoholic steatohepatitis, alcoholism, sclerosing cholangitis, primary biliary cirrhosis, choledochal cysts, hemochromatosis and other hereditary hepatic conditions, and anabolic steroid use).",
+        "Benign imaging features": "Sharp margin, homogeneous low attenuation (≤20 Hounsfield units [HU]) on noncontrast or portal venous–phase imaging, characteristic features of hemangiomas, focal nodular hyperplasia (FNH), focal fatty sparing or deposition, or perfusional changes.",
+        "Suspicious imaging features": "Ill-defined margins, heterogeneous density, mural thickening or nodularity, thick septa, and intermediate to high attenuation on portal venous–phase imaging (>20 HU, in the absence of pseudoenhancement).",
+        "\"Flash-filling\" imaging feature": "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast imaging."
+    } %}
+
+
+
+I am trying to assess the analytsis and recommendation of incidental findings given a CT scan, particularly focusing on searching incidental findings in the {{ organ }}.
+
+Match for each scan a decision path and a final recommendation (see more information in the schema below).
+
+
+Here is a clinical CT report provided by a medical expert for this CT scan:
+
+{{ report }}
+
+And here is a parsed version of the report ( {{ organ }} only findings)
+
+{{ organ_based_findings.get(organ ~ '_findings', organ_based_findings) }}
+
+Patient age:
+
+{{ example.get("normalized_patient_age_years",example.get("patient_age","N/A")) }} years old
+
+Based on the provided CT scan report, what is the most appropriate recommendation for the {{ organ }} incidental finding?
+
+Also remember to annotate each finding or lesion mentioned in the report, including the imaging features (the field patient_lesions.patient_lesion_imaging_feature specifically is important) Use this context of definitions:
+
+
+{{ definitions }}
+
+
+
+## Guidelines:
+-- Consider the context of the report
+-- Consider patient information, such as age and risk factor, if available. 
+-- If age appears as e.g., 065Y, this means the patient is 65 years old. 
+-- Important: Make sure the recommendation is consistent with the risk factor and the patient's age.
+-- Important: Make sure your selected recommendation is exactly as provided in the list below. Use the exact same name, including "" and ''. I will match the two strings exactly.
+-- Provide a brief explanation for your recommendation.
+-- About the lesion imaging features, if there is no clear evidence of which feature this should be, keep it as "none", as this thing will be used to validating an imaging feature prediction model later on.
+
+
+
+
+Please analyze this patient case and provide your assessment based on clinical guidelines.
+
+Please provide your answer in the following JSON format:
+
+OUTPUT FORMAT:
+- Include descriptions
+- Return ONLY raw JSON (no markdown formatting, no ```json blocks)
+- Follow this exact schema structure: 
+
+{{ format_instructions }}
+
+Return only the JSON and nothing else, since the evaluation script expects the output in this format.

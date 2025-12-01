@@ -1,0 +1,112 @@
+{
+  "Incidental Liver Mass Detected on CT": {
+    "children": [
+      {
+        "node": "Mass Size < 1 cm",
+        "children": [
+          {
+            "node": "Low-risk patient",
+            "outcome": "Benign, no further follow-up"
+          },
+          {
+            "node": "High-risk patient",
+            "outcome": "Follow-up MRI in 3-6 months"
+          }
+        ]
+      },
+      {
+        "node": "Mass Size 1.0 - 1.5 cm",
+        "children": [
+          {
+            "node": "Benign imaging features",
+            "outcome": "Benign, no further follow-up"
+          },
+          {
+            "node": "Suspicious imaging features",
+            "Strengtheners":[
+              "ill-defined margins",
+              "heterogeneous density",
+              "mural thickening or nodularity",
+              "thick septa",
+              "intermediate to high attenuation on portal venous–phase imaging (>20 HU, in the absence of pseudoenhancement)".
+              "If pre- and postcontrast CT is available, enhancement >20 HU is a suspicious feature."
+            ],
+            "outcome": "Hepatic MRI now"
+          },
+          {
+            "node": "Flash-filling imaging feature",
+            "Strengtheners": [
+              "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast imaging."
+            ],
+            "children": [
+              {
+                "node": "Low-risk patient",
+                "outcome": "Benign, no further follow-up"
+              },
+              {
+                "node": "High-risk patient",
+                "outcome": "Hepatic MRI now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "node": "Mass Size > 1.5 cm",
+        "children": [
+          {
+            "node": "Benign imaging features",
+            "outcome": "Benign, no further follow-up"
+          },
+          {
+            "node": "Suspicious or Flash-filling imaging features",
+            "children": [
+              {
+                "node": "Low-risk patient",
+                "outcome": "Hepatic MRI now"
+              },
+              {
+                "node": "High-risk patient",
+                "outcome": "Hepatic MRI now or biopsy"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Definitions": {
+    "Specific Hepatic Risk Factors": {
+      "details": {
+        "hepatitis": "any form of viral hepatitis, chronic or acute",
+        "alcoholism": "history of alcohol-related liver disease",
+        "nonalcoholic steatohepatitis": "NASH or fatty liver disease",
+        "primary biliary cirrhosis": "autoimmune liver disease",
+        "sclerosing cholangitis": "chronic liver disease affecting bile ducts",
+        "choledochal cysts": "cysts in the bile ducts",
+        "hemochromatosis": "iron overload in liver",
+        "anabolic steroid use": "current or past use of anabolic steroids"
+      }
+    },
+    "Flash filling imaging features": {
+      "strengtheners": [
+        "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast imaging."
+      ],
+      "weakeners": {}
+    },
+    "Benign Imaging features": {
+      "Details": {
+        "Hepatic cysts": "-10 to þ20 Hounsfield units (HU), homogeneous, sharply marginated and without enhancement, mural thickening or nodularity, or septations",
+        "perfusional changes": ""
+      },
+      "strengtheners": [
+        "sharp margin",
+        "homogeneous low attenuation (less than 20 Hounsfield units [HU]) on noncontrast and/or portal venous–phase imaging",
+        "characteristic features of hemangiomas",
+        "focal nodular hyperplasia (FNH)",
+        "focal fatty sparing or deposition",
+        "perfusional change"
+      ]
+    }
+  }
+}

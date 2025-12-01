@@ -1,0 +1,4 @@
+ground_truth,final_recommendation,count
+Findings: NO LIVER MASS DETECTED ON CT; Decision: No further follow-up required.,INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Suspicious imaging features; Decision: Hepatic MRI now,4
+Findings: NO LIVER MASS DETECTED ON CT; Decision: No further follow-up required.,"INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; Low-risk patient; Decision: Benign, no further follow-up",4
+Findings: NO LIVER MASS DETECTED ON CT; Decision: No further follow-up required.,"INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Benign imaging features; Decision: Benign, no further follow-up",2

@@ -1,0 +1,114 @@
+# Schema for a Pydantic model with decision and explanation fields
+schema:
+    type: object
+    properties:
+        adrenal_gland_abnormality:
+            organ: "adrenal gland"
+            description: "Name of the abnormality mentioned for the adrenal gland using only 1-3 words (e.g., 'nodule', 'mass', 'infiltrate'). Do NOT include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+            
+        spleen_abnormality:
+            organ: "spleen"
+            description: "Name of the abnormality mentioned for the spleen using only 1-3 words (e.g., 'infarct', 'mass', 'enlargement'). Do NOT include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        spleen_abnormality_sizes:
+            description: "Size of the abnormality mentioned for the spleen as mentioned in the report. e.g (35x25mm) If multiple sizes exist, return a list. If no size is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        spleen_abnormality_location:
+            description: "Location of the abnormality mentioned for the spleen as mentioned in the report. e.g (*image 45*, *superior pole*, *hilum*) If multiple locations exist, return a list. If no location is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        spleen_explanation:
+            description: "Bring the exact citation from the report that supports the answer. If there are multiple citations, return a list. If no citation is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        portal_vein_abnormality:
+            organ: "portal vein"
+            description: "Name of the abnormality mentioned for the portal vein using only 1-3 words (e.g., 'thrombosis', 'dilatation', 'stenosis'). Do NOT include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        portal_vein_abnormality_sizes:
+            description: "Size of the abnormality mentioned for the portal vein as mentioned in the report. e.g (8mm) If multiple sizes exist, return a list. If no size is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        portal_vein_abnormality_location:
+            description: "Location of the abnormality mentioned for the portal vein as mentioned in the report. e.g (*image 30*, *main trunk*, *right branch*) If multiple locations exist, return a list. If no location is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        portal_vein_explanation:
+            description: "Bring the exact citation from the report that supports the answer. If there are multiple citations, return a list. If no citation is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        bladder_abnormality:
+            organ: "bladder"
+            description: "Name of the abnormality mentioned for the bladder using only 1-3 words (e.g., 'mass', 'calculi', 'thickening'). Do NOT include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        bladder_abnormality_sizes:
+            description: "Size of the abnormality mentioned for the bladder as mentioned in the report. e.g (12x8mm) If multiple sizes exist, return a list. If no size is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        bladder_abnormality_location:
+            description: "Location of the abnormality mentioned for the bladder as mentioned in the report. e.g (*image 40*, *bladder dome*, *posterior wall*) If multiple locations exist, return a list. If no location is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        bladder_explanation:
+            description: "Bring the exact citation from the report that supports the answer. If there are multiple citations, return a list. If no citation is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        small_intestine_abnormality:
+            organ: "small intestine"
+            description: "Name of the abnormality mentioned for the small intestine using only 1-3 words (e.g., 'mass', 'obstruction', 'inflammation'). Do NOT include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        small_intestine_abnormality_sizes:
+            description: "Size of the abnormality mentioned for the small intestine as mentioned in the report. e.g (15x10mm) If multiple sizes exist, return a list. If no size is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        small_intestine_abnormality_location:
+            description: "Location of the abnormality mentioned for the small intestine as mentioned in the report. e.g (*image 35*, *duodenum*, *jejunum*, *ileum*) If multiple locations exist, return a list. If no location is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        small_intestine_explanation:
+            description: "Bring the exact citation from the report that supports the answer. If there are multiple citations, return a list. If no citation is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        stomach_abnormality:
+            organ: "stomach"
+            description: "Name of the abnormality mentioned for the stomach using only 1-3 words (e.g., 'mass', 'ulcer', 'thickening'). Do NOT include the full sentence or measurements. If multiple abnormalities exist, return a list. If no abnormality is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        stomach_abnormality_sizes:
+            description: "Size of the abnormality mentioned for the stomach as mentioned in the report. e.g (20x15mm) If multiple sizes exist, return a list. If no size is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        stomach_abnormality_location:
+            description: "Location of the abnormality mentioned for the stomach as mentioned in the report. e.g (*image 28*, *antrum*, *fundus*, *body*) If multiple locations exist, return a list. If no location is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True
+
+        stomach_explanation:
+            description: "Bring the exact citation from the report that supports the answer. If there are multiple citations, return a list. If no citation is mentioned, leave this field blank."
+            type: "str"
+            allow_multiple: True

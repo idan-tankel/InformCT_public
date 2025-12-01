@@ -1,0 +1,10 @@
+INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; Low-risk patient; Decision: Benign, no further follow-up
+INCIDENTAL LIVER MASS DETECTED ON CT; <1 cm; High-risk patient; Decision: Follow-up MRI in 3-6 months
+INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Benign imaging features; Decision: Benign, no further follow-up
+INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Suspicious imaging features; Decision: Hepatic MRI now
+INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Flash-filling imaging feature; Low-risk patient; Decision: Benign, no further follow-up
+INCIDENTAL LIVER MASS DETECTED ON CT; 1.0-1.5 cm; Flash-filling imaging feature; High-risk patient; Decision: Hepatic MRI now
+INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Benign imaging features; Decision: Benign, no further follow-up
+INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or Flash-filling imaging features; Low-risk patient; Decision: Hepatic MRI now
+INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or Flash-filling imaging features; High-risk patient; Decision: Hepatic MRI now or biopsy
+Findings: NO LIVER MASS DETECTED ON CT; Decision: No further follow-up required

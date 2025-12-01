@@ -1,0 +1,65 @@
+I am trying to assess the analytsis and recommendation of incidental findings given a CT scan, particularly focusing on searching incidental findings of type {{ finding_type }} in {{ organ }}.
+
+Here is a set of all possible recommendations that can be predicted for this scan:
+
+{{ decision_paths }}
+
+And here is a clinical CT report provided by a medical expert for this CT scan:
+
+{{ input_report }}
+
+Based on the provided CT scan report, what is the most appropriate recommendation for the {{ organ }} incidental finding?
+
+## Guidelines:
+-- Consider the context of the report
+--make sure to be consistent with the finding type: {{ finding_type }} 
+-- Consider patient information, such as age and risk factor. 
+-- If the patient's risk factor is not provided, guess it based on the report and mentioned it below in your reponse ("low" or "high"). Guess a sepciifc risk factor if possible, and tend towards the lower end of the risk factor range if the risk factor is uncertain.
+-- If age appears as e.g., 065Y, this means the patient is 65 years old. Just 
+-- Important: Make sure the recommendation is consistent with the risk factor and the patient's age.
+-- Important: Make sure your selected recommendation is exactly as provided in the list above. Use the exact same name, including "" and ''. I will match the two strings exactly.
+-- Provide a brief explanation for your recommendation.
+
+
+
+
+Please analyze this patient case and provide your assessment based on clinical guidelines.
+
+Please provide your answer in the following JSON format:
+```json
+{
+    "organ": "{{ organ }}",
+    
+    "decision_tree_path": "The specific decision path from guidelines that led to this recommendation. use the ; to mention hirarchy. should be one of {{ allowed_decision_paths }}. 
+    For instance INCIDENTAL LIVER MASS DETECTED ON CT; >1.5 cm; Suspicious or Flash-filling imaging features; High-risk patient; Decision: Hepatic MRI now or biopsy",
+
+    "recommendation": "The last step of the decision_tree_path which is the final recommendation for that patient. One of: {{ allowed_recommendations }}.For instance,  Decision: Hepatic MRI now or biopsy",
+    
+    "explanation": "Detailed explanation of why this recommendation was made",
+    "is_patient_information_required": true/false,
+    "patient_lesion_type" (List[str]): [ 
+        For each lesion mentioned in the report: type of the lesion found. Pick the most appropriate one. Should be one of: 'cyst','tumor'.
+    ]
+    "patient_lesion_size" (List[float]): For each lesion (a few lesions might be mentioned): Size of the lesion found in the patient, if it is mentioned in the report. Should not include the units, e.g for 68mm would be 68 and for 6.8 cm would be 6.8. If there is no lesion, return 0.0",
+    "patient_lesion_units": "Units of the lesion size, either 'cm' or 'mm'. If there is no lesion, return 'mm'.",
+    "patient_lesion_size_category": "The range in the decision_paths which that lesion size falls. Should match the `decision_tree_path`. For instance, if the decision has a step of 0.5 < lesion_size < 1.5, and the lesion size is 1.2, the category should be 0.5-1.5. In case of multiple lesions, take the most severe",
+
+    "patient_high_risk_factors": [
+        {
+            "factor_name": "Name of high risk factor out of the list in the decision tree",
+            "factor_explanation": "Evidence from report supporting this high risk factor"
+        },
+        ...
+    ],
+    "patient_low_risk_factors": [
+        {
+            "factor_name": "Name of low risk factor",
+            "factor_explanation": "Evidence from report supporting this low risk factor"
+        },
+        ...
+    ],
+    "patient_risk": "high or low"
+}
+```
+
+Return only the JSON and nothing else, since the evaluation script expects the output in this format.

@@ -1,0 +1,9 @@
+Here is a deifnition of a clinial pipeline, together with definitions section
+{{ clinical_pipeline }}
+Verify that all the definitions in the clinilcal pipepline are well explained.
+
+If there are some more references and additional information about these definitions from the attached PDF, modify the attached clinical pipleline accordingly (you may add new definitions to the `definitions` section if you need to).
+
+Please mention a reference for each statement from the PDF file (i.e from what )
+
+Verify that the returning object is a valid JSON.

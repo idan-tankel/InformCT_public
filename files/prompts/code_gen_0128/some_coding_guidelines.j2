@@ -1,0 +1,65 @@
+When generating code, please follow these requirements:
+
+1. IMPLEMENTATION COMPLETENESS
+- Provide complete implementation for all functions
+- No placeholder or "pass" statements
+- No TODO comments without implementation
+- No functions marked as "placeholder" or "stub"
+
+2. DEPENDENCIES & IMPORTS
+- List all required external dependencies
+- Include version requirements if specific versions needed
+- All imports must be used in the code
+
+3. FUNCTION REQUIREMENTS
+- Each function must have:
+  * Complete implementation
+  * Type hints for parameters and return values
+  * Docstring explaining purpose, params, and return values
+  * Error handling for edge cases
+  * Input validation
+
+4. LOGIC REQUIREMENTS
+- All conditional branches must be implemented
+- No undefined variables or references
+- Clear flow control
+- Complete error handling paths
+
+5. DATA STRUCTURES
+- Define all data structures used
+- Document structure formats
+- Include validation for data structures
+
+6. TESTING CONSIDERATIONS
+- Include basic error checking
+- Handle edge cases
+- Validate inputs and outputs
+
+Example format for functions:
+```python
+def function_name(param1: type1, param2: type2) -> return_type:
+    """
+    Purpose: What the function does
+    Args:
+        param1: description
+        param2: description
+    Returns:
+        return_type: description
+    Raises:
+        ErrorType: When and why
+    """
+    # Implementation here
+
+7. USING INTERNAL API:
+- prefer using kwargs and not just args when calling a function. i.e, when using API function func(x,y), call it with
+```python
+func(x=x_value,y=y_value)
+```
+and not
+```python
+func(x_value,y_value)
+```
+That would prevent future confusions.
+
+8. PYTHON LINTING
+- Do a review using Flake8 or other possible linters

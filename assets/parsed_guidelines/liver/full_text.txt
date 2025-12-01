@@ -1,0 +1,54 @@
+lesions detected on CT. The process of developing this
+algorithm included naming a subcommittee chair, who
+appointed four additional abdominal radiologists, one
+hepatologist, and one hepatobiliary surgeon. The sub-
+committee then developed and gained consensus on a
+preliminary version of the algorithm using published
+evidence as their primary source. Where evidence was not
+available, they invoked the collective expertise of their
+team. The preliminary algorithm underwent review by
+additional members within the IFC, including the Body
+Commission chair, the IFC chair, and additional IFC
+subcommittee chairs. The revised algorithm and corre-
+sponding white paper draft were submitted to additional
+ACR stakeholders to gain input and feedback. Consensus
+was obtained iteratively after successive reviews and
+revisions. After completion of this process, the algorithm
+and white paper wereﬁnalized. The IFC’s consensus
+processes meet policy standards of the ACR. However,
+they do not meet any speciﬁc, formal national standards.
+This algorithm and set of recommendations does not
+represent policy of the ACR Practice Guidelines or the
+ACR Appropriateness Criteria. Our consensus may be
+termed“guidance” and “recommendations” rather than
+“guidelines,” which has a more formal deﬁnition.
+ELEMENTS OF THE FLOWCHARTS: COLOR
+CODING
+The proposed algorithm for incidental liver lesions is
+included in Figure 1. Yellow boxes indicate using or
+acquiring clinical data (eg, lesion size), green boxes
+describe recommendations for action (eg, follow-up
+MRI), and red boxes indicate that no follow-up is
+needed (eg, theﬁnding is benign). To minimize
+complexity, the algorithm addresses most, but not all,
+imaging appearances and clinical scenarios. Radiologists
+should feel comfortable deviating from the algorithm in
+Fig 1.Algorithm for incidental liver lesions.1If inadequate imaging is available to ascertain the presence of benign versus suspicious
+features in a/C21 1-cm lesion, prompt MRI is advised.2Low-risk patient: no known primary malignancy, hepatic dysfunction, or hepatic
+risk factors (seeTa b l e 1). 3High-risk patient: known primary malignancy with a propensity to metastasize to the liver, cirrhosis, and/or
+other hepatic risk factors (seeTa b l e 1). 4Follow-up MRI in 3 to 6 months. May need more immediate follow-up in some scenarios. CT
+is also acceptable in a patient with cancer who is due for routine CTsurveillance.5Benign features: sharp margin, homogeneous low
+attenuation (/C20 20 Hounsﬁeld units [HU]) on noncontrast and/or portal venous–phase imaging, and characteristic features of
+hemangiomas, focal nodular hyperplasia (FNH), focal fatty sparing or deposition, or perfusional changes (see“Commonly
+Encountered Benign Lesions” subsection). If pseudoenhancement is present, a benign cyst may measure>20 HU; radiologists’
+discretion is necessary.6Suspicious features: ill-deﬁned margins, heterogeneous density, mural thickening or nodularity, thick septa,
+and intermediate to high attenuation on portal venous–phase imaging (>20 HU, in the absence of pseudoenhancement). If pre- and
+postcontrast CT is available, enhancement>20 HU is a suspicious feature. T o evaluate, prefer MRI.7“Flash-ﬁlling” feature: uniform
+hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast
+imaging. If additional postcontrast phases are available to characterize lesion as benign (eg, hemangioma) or suspicious (eg, he-
+patocellular carcinoma), the lesion should be placed in one of those respective categories and not here.8Incidental hepatic lesions that
+are >1.5 cm and do not have benign features should at least undergo prompt MRI. Direct biopsy (without MRI) may be appropriate in
+some scenarios. Differentiation of FNH from adenoma is important, especially if larger than 3 cm and subcapsular in location; for
+such patients, MRI with gadoxetate disodium is advised.9If biopsy is pursued, core biopsy is preferred overﬁne-needle aspiration.
+1430 Journal of the American College of Radiology
+Volume 14 n Number 11 n November 2017

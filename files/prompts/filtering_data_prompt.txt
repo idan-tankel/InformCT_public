@@ -1,0 +1,3 @@
+you are validating an annotations for dataset of reports with pancreatic lesions. Can you suggest a prompt for a verifier LLM that goes over the predictions and state for each one of them if they conttain a lesion about the PANCREAS? 
+
+The original annotations are noisy and contain annotations about other organs' lesions, we would like to be focused only on Pancreas

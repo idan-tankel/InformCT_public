@@ -1,0 +1,55 @@
+{
+    "procedure": {
+        "age_at_presentation": {
+            "<65_years": {
+                "size_of_cyst": {
+                    "<1.5_cm": {
+                        "reimage_q1y_x5": {
+                            "stable_over_initial_5_years": {
+                                "reimage_q2y_x2": {
+                                    "stable_over_minimum_9_years": "STOP"
+                                }
+                            },
+                            "interval_growth": {
+                                "cyst_is_<1.5_cm": {
+                                    "reimage_q1y_or_EUS/FNA": {
+                                        "stable_over_minimum_10_years": "STOP"
+                                    }
+                                },
+                                "cyst_is_≥1.5_cm": "Move_to_Figure_2_or_EUS/FNA"
+                            }
+                        }
+                    }
+                }
+            },
+            "65-79_years": {
+                "size_of_cyst": {
+                    "<1.5_cm": {
+                        "reimage_q2y_x5": {
+                            "stable_over_10_years": "STOP"
+                        },
+                        "interval_growth": {
+                            "cyst_is_<1.5_cm": {
+                                "reimage_q1y_or_EUS/FNA": {
+                                    "stable_over_minimum_10_years": "STOP"
+                                }
+                            },
+                            "cyst_is_≥1.5_cm": "Move_to_Figure_2_or_EUS/FNA"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "low_risk_patient": "",
+        "reimage_q1y": "Reimage every 1 year (p. 912)",
+        "reimage_q2y": "Reimage every 2 years (p. 912)",
+        "stable_over_initial_5_years": "No change in size over the initial 5 years (p. 912)",
+        "interval_growth": "Growth defined as 100% increase in longest axis diameter (on axial or coronal image) for cysts <5mm, and 50% increase for cysts ≥5mm and <15mm (p. 912)",
+        "stable_over_minimum_9_years": "No change in size over a minimum of 9 years (p. 912)",
+        "stable_over_10_years": "No change in size over 10 years (p. 912)",
+        "stable_over_minimum_10_years": "No change in size over a minimum of 10 years (p. 912)",
+        "EUS/FNA": "Endoscopic ultrasound (EUS) or fine-needle aspiration (FNA) should be performed to further evaluate cysts, especially if there are worrisome features or high-risk stigmata (p. 911)"
+    }
+}

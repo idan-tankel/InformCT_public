@@ -1,0 +1,60 @@
+{
+   "procedure": {
+       "<65 years at presentation": {
+           "<1.5 cm Incidental pancreatic cyst": {
+               "Reimage q1y x 5 1,2*": {}
+           }
+       },
+       "65-79 years at presentation": {
+           "<1.5 cm Incidental pancreatic cyst": {
+               "Reimage q2y x 5 1,2*": {}
+           }
+       },
+       "1.5-2.5 cm Incidental pancreatic cyst. MPD communication established by imaging": {
+           "1.5-1.9 cm cyst": {
+               "Reimage q1y x 5 then q2y x 2": {}
+           },
+           "2.0-2.5 cm cyst": {
+               "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {}
+           }
+       },
+       "1.5-2.5 cm Incidental pancreatic cyst. MPD communication absent OR cannot be determined.": {
+           "Appearance of any mural nodule, wall thickening, dilation of MPD ≥7mm, or extrahepatic biliary obstruction/jaundice should prompt immediate EUS/FNA and surgical evaluation":
+                "EUS/FNA": {}
+            else:
+                "Reimage q6mo x 4, then q1y x 2 then q2y x 3": {},
+       },
+       ">2.5 cm Incidental pancreatic cyst": {
+           "SCA": "EUS/FNA",
+           "Low Risk by Imaging": {
+               "Reimage q6mos x 4": {}
+           },
+           "High Risk by Imaging": "EUS/FNA + Surgical consultation"
+       },
+       "Incidental pancreatic cyst in patient ≥80 years old at presentation": {
+           "Cyst ≤2.5 cm": {
+               "Reimage q2y x 2 *": {}
+           },
+           "Cyst >2.5 cm": {
+               "SCA 4": {},
+               "Low Risk by Imaging 5": {
+                   "Reimage q2y x 2 *": {}
+               },
+               "High Risk by Imaging 6": {}
+           }
+       },
+       "Findings: NO MASS DETECTED ON CT: {
+            Decision: No further follow-up required."
+       }
+   },
+   "definitions": {
+        "low risk patient": "A patient with no 'worrisome features' or 'high-risk stigmata' as per the guidelines.",
+        "EUS/FNA": "EUS/FNA can be performed instead of follow-up imaging: 1) at detection; or 2) after entry into chart (from Figure 1). In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts relative to smaller or slower-growing cysts. (Source: Page 912, 913)",
+        "Imaging follow-up": "Imaging follow-up with contrast-enhanced MRI or pancreas protocol CT. (Source: Page 912)",
+        "Interval growth": "Growth defined as 20% increase in longest axis diameter, as depicted on either axial or coronal image. No growth = stable. (Source: Page 913, Fig 2)",
+        "Follow-up imaging or EUS/FNA": "Following growth, imaging follow-up or EUS/FNA may be performed. In general, EUS/FNA merits stronger consideration for larger or faster-growing cysts. Note that definable growth of any cyst ≥2cm at detection (or at entry from Figure 1) will result in a cyst that is at minimum 2.4cm; for such cysts, EUS/FNA is advised. (Source: Page 913, Fig 2)",
+        "Further work-up": "After EUS/FNA, further work-up is result-dependent. (Source: Page 914, Fig 2)",
+        "Surgical evaluation": "Surgical evaluation is advised if growth occurs or if worrisome features or high-risk stigmata develop during the observation period. (Source: Page 914, Fig 2)",
+        "STOP if stable over 10 years": "If the patient reaches 80 years before the end of follow-up, follow-up should generally stop. If the patient is close to - but not yet - 80 years when the cyst is first detected, then when the patient reaches 80 years, Figure 4 can be used to guide further management. (Source: Page 912, 913, Fig 1)"
+    }
+}

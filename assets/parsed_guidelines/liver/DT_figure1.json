@@ -1,0 +1,66 @@
+{
+  "node": "Incidental Liver Mass Detected on CT",
+  "children": [
+    {
+      "node": "Mass Size < 1 cm",
+      "children": [
+        {
+          "node": "Low-risk patient",
+          "outcome": "Benign, no further follow-up"
+        },
+        {
+          "node": "High-risk patient",
+          "outcome": "Follow-up MRI in 3-6 months"
+        }
+      ]
+    },
+    {
+      "node": "Mass Size 1.0 - 1.5 cm",
+      "children": [
+        {
+          "node": "Benign imaging features",
+          "outcome": "Benign, no further follow-up"
+        },
+        {
+          "node": "Suspicious imaging features",
+          "outcome": "Hepatic MRI now"
+        },
+        {
+          "node": "Flash-filling imaging feature",
+          "children": [
+            {
+              "node": "Low-risk patient",
+              "outcome": "Benign, no further follow-up"
+            },
+            {
+              "node": "High-risk patient",
+              "outcome": "Hepatic MRI now"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Mass Size > 1.5 cm",
+      "children": [
+        {
+          "node": "Benign imaging features",
+          "outcome": "Benign, no further follow-up"
+        },
+        {
+          "node": "Suspicious or Flash-filling imaging features",
+          "children": [
+            {
+              "node": "Low-risk patient",
+              "outcome": "Hepatic MRI now"
+            },
+            {
+              "node": "High-risk patient",
+              "outcome": "Hepatic MRI now or biopsy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

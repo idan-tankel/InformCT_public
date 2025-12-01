@@ -1,0 +1,550 @@
+schema:
+  type: object
+  properties:
+    hepatic_cysts:
+      positive_sentence:
+      - cysts
+      - Hepatic cysts
+      - microcysts
+      - subcapsular cyst
+      - cystic images
+      - cystic lesion
+      - small cyst
+      - cystic appearance
+      negative_sentence:
+      - no cysts
+      - no cystic lesions
+      organ: liver
+      type: bool
+      description: Fluid-filled sacs within the liver
+    hepatic_steatosis:
+      positive_sentence:
+      - steatosis
+      - Minimal diffuse hepatic steatosis
+      - fat infiltration
+      - hepatic steatosis
+      - Mild diffuse hepatic steatosis
+      - fatty liver
+      - Diffuse hepatic steatosis
+      - Steatotic hepatic parenchyma
+      - Mild hepatic steatosis
+      - greater steatosis
+      - greater steatosis in segment IV
+      - mild diffuse steatosis
+      - respected area of steatosis
+      - mild steatosis
+      negative_sentence:
+      - no steatosis
+      - normal liver parenchyma
+      organ: liver
+      type: bool
+      description: Accumulation of fat in the liver
+    hepatic_hypodensity:
+      positive_sentence:
+      - decreased density
+      - hypodense
+      - low-density nodules
+      - hypodense center
+      - low density
+      - hypodense images
+      - hypodense nodular image
+      - hypodense nodules
+      - hypodense areas
+      - hypodense focal image
+      - low-attenuation lesion
+      - decrease in hepatic attenuation
+      - decreased attenuation
+      - decrease in attenuation
+      negative_sentence:
+      - normal density
+      - no hypodense lesions
+      organ: liver
+      type: bool
+      description: Areas of the liver that appear less dense on imaging
+    hepatic_solid_lesions:
+      positive_sentence:
+      - solid tumors
+      - tumor
+      - nodule
+      - lesions
+      - hepatic lesions
+      - nodular lesions
+      - solid focal lesion
+      - hypovascular lesions
+      - hypodense lesions
+      - nodular borders
+      - nodular lesions
+      negative_sentence:
+      - no solid lesions
+      - no focal lesions
+      organ: liver
+      type: bool
+      description: Non-fluid filled growths or masses in the liver
+    hepatic_metastasis:
+      positive_sentence:
+      - metastasis
+      - metastatic hepatomegaly
+      negative_sentence:
+      - no metastasis
+      - no metastatic disease
+      organ: liver
+      type: bool
+      description: Secondary malignant growths in the liver
+    hepatic_calcifications:
+      positive_sentence:
+      - calcified granuloma
+      negative_sentence:
+      - no calcifications
+      organ: liver
+      type: bool
+      description: Calcified deposits within the liver
+    hepatic_inflammation:
+      positive_sentence:
+      - chronic liver disease
+      - chronic disease
+      - advanced chronic liver disease
+      - liver disease
+      - slight changes in liver disease
+      - slight changes
+      - changes in liver disease
+      negative_sentence:
+      - no liver disease
+      - no chronic liver disease
+      organ: liver
+      type: bool
+      description: Inflammatory conditions affecting the liver
+    hepatic_enlargement:
+      positive_sentence:
+      - enlarged
+      - hepatomegaly
+      negative_sentence:
+      - normal liver size
+      - no hepatomegaly
+      organ: liver
+      type: bool
+      description: Enlargement of the liver
+    hepatic_vascular_changes:
+      positive_sentence:
+      - collateral circulation
+      negative_sentence:
+      - normal vascularity
+      organ: liver
+      type: bool
+      description: Changes in the liver's blood vessels
+    hepatic_fluid:
+      positive_sentence:
+      - free fluid
+      - fluid
+      - ascites
+      - subhepatic fluid
+      - scarce fluid
+      negative_sentence:
+      - no fluid
+      - no ascites
+      organ: liver
+      type: bool
+      description: Presence of fluid around the liver
+    hepatic_bile_duct_dilation:
+      positive_sentence:
+      - bile duct dilation
+      negative_sentence:
+      - no bile duct dilation
+      organ: liver
+      type: bool
+      description: Dilation of the bile ducts
+    hepatic_shape_changes:
+      positive_sentence:
+      - capsular retraction
+      - lobed margins
+      - globular edges
+      - nodular borders
+      negative_sentence:
+      - normal liver shape
+      organ: liver
+      type: bool
+      description: Changes in the shape or contour of the liver
+
+findings_to_labels_map:
+  atrophy: kidney_left_atrophy
+  hyperplasia: prostate_enlargement
+  normal: uterine_surgical_changes
+  thickening: stomach_thickening
+  nodules: nodular_lesions
+  adenomas: adrenal_gland_right_adenomas
+  nodular lesion: renal_mass
+  mass: uterine_masses
+  nodular image: adrenal_gland_right_nodules
+  hypodense nodular image: hepatic_hypodensity
+  nodule: stomach_neoplasm
+  acute appendicitis: acute_appendicitis
+  hyperuptake: appendiceal_hyperenhancement
+  increased caliber: appendiceal_dilation
+  thickened: wall_thickening
+  dilated: appendiceal_dilation
+  inflammatory changes: uterine_inflammation
+  increased enhancement: small_intestine_inflammation
+  inflammatory involvement: pancreatic_inflammation
+  microperforation: small_intestine_perforation
+  thickened appendix: appendiceal_thickening
+  infiltration: pancreatic_fat_infiltration
+  thickened walls: gallbladder_wall_thickening
+  trabeculation: stomach_trabeculation
+  inflammation: pancreatic_inflammation
+  appendicoliths: appendicoliths
+  inflamed: acute_appendicitis
+  infiltrate: acute_appendicitis
+  free fluid: splenic_fluid_collection
+  ureterohydronephrosis: bladder_obstruction
+  calcifications: pancreatic_calcifications
+  dense lesion: bladder_mass
+  dense pedicled lesion: bladder_mass
+  tumor infiltration: bladder_mass
+  mural thickening: small_intestine_thickening
+  diverticulum: stomach_diverticulum
+  arboriform images: bladder_arboriform_images
+  Foley catheter: bladder_catheter
+  focal lesion: splenic_lesions
+  neoplasia: bladder_mass
+  focal hyperuptake lesion: bladder_hyperuptake_lesion
+  hyperuptake lesion: bladder_hyperuptake_lesion
+  lesion: splenic_lesions
+  lytic lesion: lytic_lesions
+  osteolytic injury: lytic_lesions
+  hyperdensity: hyperdensity
+  metastatic involvement: metastatic_involvement
+  blast predominance: metastatic_involvement
+  sclerosis: sclerosis
+  fracture: fracture
+  spondyloarthrosis: spondyloarthrosis
+  arteriosclerosis: arteriosclerosis
+  increased fluid: fluid_accumulation
+  fluid: uterine_fluid
+  liquid content: fluid_accumulation
+  liquid bands: fluid_accumulation
+  increased attenuation: fluid_accumulation
+  inflammatory appearance: inflammatory_changes
+  inflammatory: inflammatory_changes
+  inflammatory signs: inflammatory_changes
+  colitis: inflammatory_changes
+  enterocolitis: inflammatory_changes
+  pancolitis: inflammatory_changes
+  rectosigmoiditis: inflammatory_changes
+  peritonitis: inflammatory_changes
+  appendagitis: inflammatory_changes
+  epiploic appendagitis: inflammatory_changes
+  mesenteric panniculitis: inflammatory_changes
+  parietal thickening: wall_thickening
+  mucosal thickening: wall_thickening
+  thickened cecum: wall_thickening
+  wall collection: collections
+  collection: splenic_fluid_collection
+  laminar collection: kidney_left_collections
+  pericolic collections: collections
+  abscess: kidney_left_collections
+  neoplasm: stomach_neoplasm
+  neoplastic process: neoplastic_process
+  neoformation: pancreatic_solid_lesions
+  diverticulosis: diverticular_disease
+  diverticular perforation: perforation
+  ileostomy: post_surgical_changes
+  post-surgical changes: post_surgical_changes
+  eventration: small_intestine_eventration
+  distension: small_intestine_distension
+  dilatation: bowel_dilatation
+  dilation: uterine_dilation
+  perforation: small_intestine_perforation
+  hernia: stomach_hernia
+  infarction: splenic_infarction
+  edema: stomach_edema
+  reactive lymph nodes: reactive_lymph_nodes
+  involvement of adjacent fat: involvement_of_adjacent_fat
+  loss of fatty planes: involvement_of_adjacent_fat
+  spiculation: involvement_of_adjacent_fat
+  distended: gallbladder_distension
+  distended gallbladder: gallbladder_distension
+  lithiasis: renal_lithiasis
+  calcium lithiasis: renal_lithiasis
+  cholelithiasis: cholelithiasis
+  microcalcifications: pancreatic_calcifications
+  microstones: gallstones
+  cholecystitis: cholecystitis
+  parietal enhancement: cholecystitis
+  mural edema: cholecystitis
+  wall thickening: gallbladder_wall_thickening
+  perivesicular fluid: perivesicular_fluid
+  perihepatic fluid: perivesicular_fluid
+  periventricular fluid: perivesicular_fluid
+  cholecystectomy: cholecystectomy
+  cholecystectomy clips: gallbladder_absent
+  absent: gallbladder_absent
+  not visualized: cholecystectomy
+  stenosis: small_intestine_stenosis
+  no stones: gallstones
+  surgical clips: kidney_left_surgical_changes
+  staples: cholecystectomy
+  surgical staples: cholecystectomy
+  bile duct dilation: hepatic_bile_duct_dilation
+  undilated bile duct: bile_duct_dilation
+  bile duct undilated: bile_duct_dilation
+  non-dilated biliary tract: bile_duct_dilation
+  undilated duct: bile_duct_dilation
+  gas: gas_in_gallbladder
+  hypodense image: pancreatic_solid_lesions
+  hypodensity: kidney_left_mass
+  renal cysts: renal_cysts
+  cysts: cysts
+  simple cystic formation: kidney_left_cysts
+  simple cortical cysts: renal_cysts
+  microcyst: kidney_left_cysts
+  parapyelic cysts: kidney_left_cysts
+  calcification: renal_lithiasis
+  microlithiasis: renal_lithiasis
+  non-obstructive lithiasis: kidney_left_calcifications
+  renal lithiasis: renal_lithiasis
+  coralliform stone: kidney_left_calcifications
+  nephritis: kidney_left_inflammation
+  non-obstructive pyelonephritis: kidney_left_inflammation
+  nephrectomy: kidney_left_surgical_changes
+  partial nephrectomy: kidney_left_surgical_changes
+  atrophic: kidney_left_atrophy
+  engorgement: kidney_left_engorgement
+  retraction: kidney_left_retraction
+  parenchymal retraction: kidney_left_retraction
+  double excretory system: kidney_left_double_excretory_system
+  circumcaortic vein: pancreatic_venous_collaterality
+  nephrogram: renal_nephrogram
+  bilateral and symmetrical nephrogram: kidney_left_nephrogram
+  non-dilated excretory tract: kidney_left_non_dilated_excretory_tract
+  fat infiltration: pancreatic_fat_infiltration
+  gas bubble: renal_gas_bubble
+  cortical scars: renal_scarring
+  decreased size: renal_size
+  slightly decreased size: renal_size
+  right renal cortical scar: renal_scarring
+  Bosniak II cyst: renal_cysts
+  microstone: renal_lithiasis
+  pyelonephritis: renal_inflammation
+  hypoperfusion: renal_hypoperfusion
+  Right kidney cysts: renal_cysts
+  cortical scarring: renal_scarring
+  complicated cyst: renal_cysts
+  punctate microcyst: renal_cysts
+  cortical thinning: renal_cortical_thinning
+  angiomyolipoma: renal_mass
+  corticosinus cysts: renal_cysts
+  heterogeneous uptake: renal_heterogeneous_uptake
+  globular appearance: renal_globular_appearance
+  parapylic cyst: renal_cysts
+  focality: splenic_lesions
+  steatosis: hepatic_steatosis
+  Hepatic cysts: hepatic_cysts
+  Minimal diffuse hepatic steatosis: hepatic_steatosis
+  decreased density: hepatic_hypodensity
+  hypodense: hepatic_hypodensity
+  lesions: hepatic_solid_lesions
+  low-density nodules: hepatic_hypodensity
+  hypodense center: hepatic_hypodensity
+  solid tumors: hepatic_solid_lesions
+  low density: hepatic_hypodensity
+  enlarged: splenomegaly
+  tumor: hepatic_solid_lesions
+  metastasis: hepatic_metastasis
+  calcified granuloma: hepatic_calcifications
+  hepatic steatosis: hepatic_steatosis
+  Mild diffuse hepatic steatosis: hepatic_steatosis
+  fatty liver: hepatic_steatosis
+  Diffuse hepatic steatosis: hepatic_steatosis
+  metastatic hepatomegaly: hepatic_metastasis
+  Steatotic hepatic parenchyma: hepatic_steatosis
+  non-specific millimetric images: hepatic_solid_lesions
+  microcysts: hepatic_cysts
+  hepatic lesions: hepatic_solid_lesions
+  hypovascular lesions: hepatic_solid_lesions
+  subcapsular cyst: hepatic_cysts
+  cystic images: hepatic_cysts
+  steatotic: hepatic_steatosis
+  cystic lesion: hepatic_cysts
+  hypodense images: hepatic_hypodensity
+  capsular retraction: hepatic_shape_changes
+  lobed margins: hepatic_shape_changes
+  LHD hypertrophy: hepatic_enlargement
+  nodular lesions: nodular_lesions
+  hemangiomas: hepatic_solid_lesions
+  Mild hepatic steatosis: hepatic_steatosis
+  greater steatosis: hepatic_steatosis
+  slight changes in liver disease: hepatic_inflammation
+  greater steatosis in segment IV: hepatic_steatosis
+  liver disease: hepatic_inflammation
+  Mild steatosis: hepatic_steatosis
+  slight changes: hepatic_inflammation
+  changes in liver disease: hepatic_inflammation
+  hypodense nodules: hepatic_hypodensity
+  small cyst: hepatic_cysts
+  collateral circulation: portal_hypertension
+  ascites: pancreatic_fluid_collections
+  chronic liver disease: hepatic_inflammation
+  globular edges: hepatic_shape_changes
+  chronic disease: hepatic_inflammation
+  mild diffuse steatosis: hepatic_steatosis
+  hypodense areas: hepatic_hypodensity
+  respected area of steatosis: hepatic_steatosis
+  subhepatic fluid: hepatic_fluid
+  scarce fluid: hepatic_fluid
+  nodular borders: hepatic_shape_changes
+  small size: hepatic_enlargement
+  advanced chronic liver disease: hepatic_inflammation
+  hepatomegaly: hepatic_enlargement
+  angiomas: hepatic_solid_lesions
+  hypodense lesions: hepatic_hypodensity
+  cystic appearance: hepatic_cysts
+  hypodense focal image: splenic_lesions
+  solid focal lesion: hepatic_solid_lesions
+  no focal lesions: hepatic_solid_lesions
+  homogeneous: hepatic_solid_lesions
+  decrease in hepatic attenuation: hepatic_hypodensity
+  decreased attenuation: hepatic_hypodensity
+  decrease in attenuation: hepatic_hypodensity
+  low-attenuation lesion: hepatic_hypodensity
+  fibrotic changes: fibrotic_changes
+  fibroscarring: fibrotic_changes
+  fibroscarring lesion: fibrotic_changes
+  scarring: fibrotic_changes
+  scar: fibrotic_changes
+  scar lesion: fibrotic_changes
+  adenopathy: lymphadenopathy
+  adenopathic conglomerate: lymphadenopathy
+  lymphadenopathy: lymphadenopathy
+  Right pulmonary nodules: nodular_lesions
+  Right nodules: nodular_lesions
+  pseudonodular image: nodular_lesions
+  micronodules: nodular_lesions
+  micronodular involvement: nodular_lesions
+  cavitated nodule: nodular_lesions
+  calcium deposit: calcifications
+  punctate lesion: calcifications
+  atelectasis: atelectasis
+  bullae: cysts
+  consolidation: consolidation
+  condensation: consolidation
+  effusion: effusion
+  pleural effusion: effusion
+  slight bilateral pleural effusion: effusion
+  loculated fluid: effusion
+  microgranuloma: granulomas
+  granulomas: granulomas
+  emphysema: emphysema
+  masses: masses
+  paratracheal masses: masses
+  parenchymal lesions: masses
+  parenchymal lesions reduction: masses
+  metastases: masses
+  cavitated lesion: masses
+  PTE: PTE
+  infiltrates: infiltrates
+  bronchiectasis: bronchiectasis
+  septal thickenings: septal_thickening
+  ground-glass opacities: ground_glass_opacities
+  ground glass: ground_glass_opacities
+  ground glass areas: ground_glass_opacities
+  cobblestone pattern: cobblestone_pattern
+  decompensated CHF: decompensated_CHF
+  possible viral infection: infection
+  possible infection: infection
+  bronchial wall thickening: bronchial_wall_thickening
+  Massive reduction: massive_reduction
+  Centered mediastinum: centered_mediastinum
+  enlarged nodes: lymphadenopathy
+  adenopathies: lymphadenopathy
+  paratracheal adenopathies: lymphadenopathy
+  adenopathic dissemination: lymphadenopathy
+  lymphadenopathies: lymphadenopathy
+  Calcified nodes: calcified_lymph_nodes
+  Calcified mesenteric nodes: calcified_lymph_nodes
+  nonspecific nodes: nonspecific_lymph_nodes
+  doubtful pathological character: nonspecific_lymph_nodes
+  doubtful: nonspecific_lymph_nodes
+  non-significant size: nonspecific_lymph_nodes
+  small nodes: nonspecific_lymph_nodes
+  No suspicious intra-abdominal lymphadenopathy: lymphadenopathy
+  no suspicious lymphadenopathy: lymphadenopathy
+  increased fat density: pancreatic_fat_infiltration
+  mass effect: pancreatic_solid_lesions
+  venous collaterality: venous_collaterals
+  pseudomass: pancreatic_solid_lesions
+  acute edematous pancreatitis: pancreatic_inflammation
+  heterogeneity: pancreatic_heterogeneity
+  pancreatitis: pancreatic_inflammation
+  increased volume: pancreatic_size_increase
+  acute pancreatitis: pancreatic_inflammation
+  edematous pancreatitis: pancreatic_inflammation
+  chronic pancreatitis: pancreatic_inflammation
+  irregularity: pancreatic_heterogeneity
+  increase in size: pancreatic_size_increase
+  size increase: pancreatic_size_increase
+  ectasia: pancreatic_dilation
+  increased diameter: pancreatic_size_increase
+  splenectomy: post_surgical_changes
+  pancreatectomy: pancreatic_postoperative_changes
+  cystic image: pancreatic_cysts
+  focal hypodensity: pancreatic_solid_lesions
+  duct ectasia: pancreatic_dilation
+  Wirsung's duct ectasia: pancreatic_dilation
+  blurring: pancreatic_heterogeneity
+  cyst: splenic_lesions
+  peripancreatic collections: pancreatic_fluid_collections
+  diffuse thickening: pancreatic_thickening
+  collections: pancreatic_fluid_collections
+  pseudocysts: pancreatic_cysts
+  fluid collection: pancreatic_fluid_collections
+  edematous appearance: pancreatic_edema
+  interstitial pancreatitis: pancreatic_inflammation
+  lipomatous infiltration: pancreatic_fat_infiltration
+  postoperative changes: pancreatic_postoperative_changes
+  permeable splenoportal axis: portal_vein_patency
+  permeable splenoportal confluence: normal_vascular_structure
+  permeable portal: portal_vein_patency
+  portal vein present: portal_vein_patency
+  portal hypertension: portal_hypertension
+  portal HT: portal_hypertension
+  calcified aneurysm: splenic_calcifications
+  enlargement: prostate_enlargement
+  Slight enlargement: prostate_enlargement
+  BPH: prostate_enlargement
+  heterogeneous: prostate_heterogeneity
+  prostatectomy changes: prostate_post_surgical_changes
+  caliber changes: small_intestine_distension
+  intestinal perforation: small_intestine_perforation
+  pneumoperitoneum: small_intestine_perforation
+  parastomal herniation: small_intestine_hernia
+  nodular thickening: stomach_thickening
+  occlusion: small_intestine_stenosis
+  ischemia: small_intestine_ischemia
+  mucosal hyperemia: small_intestine_inflammation
+  splenomegaly: splenomegaly
+  slightly enlarged: splenomegaly
+  increased size: splenomegaly
+  hypodensities: splenic_infarction
+  blood content: splenic_fluid_collection
+  microcalcification: splenic_calcifications
+  accessory spleen: accessory_spleen
+  angioma: splenic_lesions
+  laceration: splenic_laceration
+  small discontinuity: splenic_laceration
+  discontinuity: splenic_laceration
+  splenic discontinuity: splenic_laceration
+  perfusion pattern alteration: splenic_perfusion_alteration
+  morphology alteration: splenic_perfusion_alteration
+  hiatal hernia: stomach_hernia
+  GASTRIC diverticulum: stomach_diverticulum
+  gastric collaterals: stomach_collaterals
+  collaterals: stomach_collaterals
+  post-surgery changes: stomach_post_surgery_changes
+  hysterectomy changes: uterine_surgical_changes
+  Postoperative changes: uterine_surgical_changes
+  hysterectomy: uterine_surgical_changes
+  adnexectomy: uterine_surgical_changes
+  myomatous: uterine_masses
+  fibroid: uterine_masses
+  intrauterine device: intrauterine_device
+  IUD: intrauterine_device
+  liquid: uterine_fluid

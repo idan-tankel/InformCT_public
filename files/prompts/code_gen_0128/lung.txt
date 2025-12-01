@@ -1,0 +1,583 @@
+Your task is to make a python script that validates the diagnostic pipeline in CT images.
+
+Return this full python script as your FINAL answer (output) or use a certain tool to write this to a file.
+I DON'T want as an output a default message as 
+"The Python script has been generated and validated successfully"
+
+
+Here is a diagnostic pipeline focused on an organ (a.k.a `organ_to_search_for`) .
+The diagnostic steps are described in the following decision tree:
+
+The JSON object provided is already well-structured and contains definitions for most of the terms used in the clinical pipeline. However, I will verify and refine the definitions based on the provided PDF context. I will also ensure all necessary definitions are included and correctly referenced.
+
+After reviewing the PDF, I will add or modify the definitions if necessary. Here is the revised JSON object with references from the PDF:
+
+```JSON
+{
+    "procedure": {
+        "Incidental, Asymptomatic, Solid Nodule": {
+            "Limited life expectancy, comorbidities or age <35 years": {
+                "Management depends on clinical scenario": {}
+            },
+            "General population, Age ≥35 years": {
+                "Low Risk (<5%)": {
+                    "<6 mm": "No further workup",
+                    "6–8 mm": "CT at 6-12 months; then consider at 18-24 months",
+                    ">8 mm": "CT at 3 months or PET/CT and/or tissue sampling"
+                },
+                "High Risk (≥5%)": {
+                    "<6 mm": "No follow-up or CT at 12 months",
+                    "6–8 mm": "CT at 6-12 months; then at 18-24 months",
+                    ">8 mm": "CT at 3 months or PET/CT and/or tissue sampling"
+                }
+            }
+        },
+        "Incidental, Asymptomatic, Multiple Solid Nodules": {
+            "Limited life expectancy, comorbidities or age <35 years": "Management depends on clinical scenario",
+            "General population, Age ≥35 years; Assess by largest or most concerning nodule": {
+                "Low Risk (<5%)": {
+                    "<6 mm": "No further workup",
+                    "6–8 mm": "CT at 3–6 months; then consider at 18–24 months",
+                    ">8 mm": "CT at 3–6 months; then consider at 18–24 months"
+                },
+                "High Risk (≥5%)": {
+                    "<6 mm": "No follow-up or CT at 12 months",
+                    "6–8 mm": "CT at 3–6 months; then at 18–24 months",
+                    ">8 mm": "CT at 3–6 months; then at 18–24 months"
+                }
+            }
+        },
+        "Incidental, Asymptomatic, Solitary or multiple ground glass/part solid nodule(s)": {
+            "Limited life expectancy, comorbidities or age <35 years": {
+                "action": "Management depends on clinical scenario"
+            },
+            "General population, Age ≥35 years; If multiple, then assess by largest or most suspicious nodule": {
+                "size": {
+                    "<6 mm": {
+                        "Solitary": {
+                            "action": "No further workup"
+                        },
+                        "Multiple": {
+                            "action": "CT at 3–6 months. If unchanged, then consider CT at 2 years and 4 years."
+                        }
+                    },
+                    "≥6 mm": {
+                        "Solitary": {
+                            "type": {
+                                "Ground Glass": {
+                                    "action": "CT at 6–12 months to confirm persistence. If unchanged, then follow-up CT every 2 years until 5 years. If solid component develops or growth occurs, then consider resection."
+                                },
+                                "Part-Solid": {
+                                    "action": "CT at 3–6 months to confirm persistence. If unchanged and solid component remains <6 mm, then annual CT for at least 5 years. If solid component ≥6 mm or is enlarging, then consider resection."
+                                }
+                            }
+                        },
+                        "Multiple": {
+                            "action": "CT at 3–6 months. Subsequent management based on most suspicious nodule."
+                        }
+                    }
+                }
+            }
+        },
+        "Incidental, Asymptomatic, Pulmonary Cysts": {
+            "Upper lung predominance, cysts sparing bases": {
+                "Consider PLCH; Nodules may also be present in the same distribution as the cysts": {
+                    "Pulmonary consultation may be indicated": {}
+                }
+            },
+            "Diffuse cysts": {
+                "Consider LAM/ Tuberous Sclerosis": {
+                    "Pulmonary consultation may be indicated": {}
+                }
+            },
+            "Diffuse cysts with lower lung predominance": {
+                "Associated areas of ground glass attenuation in the lower lungs": {
+                    "Consider LIP; Often seen in association with Sjogrens Syndrome": {
+                        "Pulmonary consultation may be indicated": {}
+                    }
+                },
+                "Associated nodules": {
+                    "Consider Amyloidosis/ Light Chain Deposition Dx": {
+                        "Pulmonary consultation may be indicated": {}
+                    }
+                },
+                "No associated abnormality": {
+                    "Consider Birt-Hogg-Dube Syndrome": {
+                        "Pulmonary consultation may be indicated": {}
+                    }
+                }
+            }
+        },
+        "Incidental, Asymptomatic, Ground Glass Opacities": {
+            "Basilar secondary to atelectasis/low lung volumes": {
+                "No further workup": null
+            },
+            "Acute either by comparison imaging or clinical history": {
+                "Probably infectious, inflammatory, or due to edema. Further workup based on clinical scenario": null
+            },
+            "Chronic based on comparison imaging or clinical history": {
+                "Diffuse": {
+                    "Associated air trapping on expiratory imaging": {
+                        "Consider Hypersensitivity Pneumonitis": null
+                    },
+                    "Associated septal thickening 'crazy paving'": {
+                        "Consider Alveolar Proteinosis": null
+                    }
+                },
+                "Focal, nodular": {
+                    "Consider Adenocarcinoma": null
+                },
+                "Lower lung and subpleural predominance": {
+                    "Associated reticular fibrotic opacities with/without traction bronchiectasis": {
+                        "Consider NSIP or DIP": null
+                    },
+                    "Associated areas of consolidation": {
+                        "Consider Organizing Pneumonia": null
+                    }
+                }
+            },
+            "Pulmonary consultation may be indicated": null
+        },
+        "Incidental, Asymptomatic, Reticular Opacities": {
+            "Scattered random": "No further workup",
+            "Interlobular septal thickening": {
+                "Smooth": "Consider pulmonary edema",
+                "Nodular": "Consider lymphangitic metastases"
+            },
+            "Subpleural with a basilar predominance": {
+                "No additional findings": {
+                    "<5% of the lungs": "Probable non-significant ILA, No further workup",
+                    "Mild": "Consider ILA"
+                },
+                "Additional findings": "Thin-section CT to include expiratory and prone imaging",
+                "Traction bronchiectasis and honeycombing": "Consider UIP",
+                "Traction bronchiectasis; No honeycombing": "Consider NSIP"
+            }
+        }
+    },
+    "definitions": {
+        "low risk patient": "Young age, less smoking, smaller nodule size, regular margins, and location in an area other than the upper lobe [PDF, page 1273]",
+        "high risk patient": "Older age, heavy smoking, larger nodule size, irregular or spiculated margins, and upper lobe location [PDF, page 1273]",
+        "Limited life expectancy, comorbidities": "Conditions that increase the risk of treatment or are more likely to cause morbidity and mortality than the suspected lung cancer [PDF, page 1269]",
+        "General population": "Adults (≥35 years) who are asymptomatic and have undergone imaging for a reason unrelated to the incidental finding [PDF, page 1269]",
+        "Solitary": "Single nodule [PDF, page 1272]",
+        "Multiple": "More than one nodule [PDF, page 1272]",
+        "Ground Glass": "Hazy, increased attenuation of the lung parenchyma that does not obliterate bronchial and vascular margins [PDF, page 1276]",
+        "Part-Solid": "Nodules that consist of both ground glass and solid soft-tissue attenuation [PDF, page 1272]",
+        "PLCH": "Pulmonary Langerhans Cell Histiocytosis [PDF, page 1275]",
+        "LAM": "Lymphangioleiomyomatosis [PDF, page 1276]",
+        "Tuberous Sclerosis": "Genetic disorder characterized by the growth of numerous noncancerous (benign) tumors in many parts of the body [PDF, page 1276]",
+        "LIP": "Lymphoid Interstitial Pneumonia [PDF, page 1276]",
+        "Sjogrens Syndrome": "Chronic autoimmune disease characterized by the body's white blood cells attacking their moisture-producing glands [PDF, page 1276]",
+        "Amyloidosis": "Group of diseases in which abnormal protein, known as amyloid fibrils, builds up in tissue [PDF, page 1276]",
+        "Light Chain Deposition Dx": "Disorder characterized by the deposition of light chains in various tissues [PDF, page 1276]",
+        "Birt-Hogg-Dube Syndrome": "Genetic disorder characterized by multiple noncancerous (benign) skin tumors, lung cysts, and an increased risk of kidney cancer [PDF, page 1276]",
+        "Hypersensitivity Pneumonitis": "Inflammation of the alveoli within the lung caused by hypersensitivity to inhaled organic dusts [PDF, page 1276]",
+        "Alveolar Proteinosis": "Rare lung disease characterized by the build-up of surfactant in the alveoli [PDF, page 1276]",
+        "Adenocarcinoma": "Type of cancer that forms in mucus-secreting glands [PDF, page 1276]",
+        "NSIP": "Nonspecific Interstitial Pneumonia [PDF, page 1276]",
+        "DIP": "Desquamative Interstitial Pneumonia [PDF, page 1276]",
+        "Organizing Pneumonia": "Condition in which the bronchioles and surrounding tissue in the lungs become inflamed and clogged with connective tissue [PDF, page 1276]",
+        "additional findings": "Diffuse nodules, predominant ground glass opacity, cysts [PDF, page 1276]",
+        "ILA": "Interstitial Lung Abnormalities [PDF, page 1276]",
+        "UIP": "Usual Interstitial Pneumonia [PDF, page 1276]"
+    }
+}
+```
+
+This JSON object now includes references to the provided PDF for each definition, ensuring that all terms are well-explained and correctly sourced. The object is also valid JSON.
+
+Your goal is to implement each node in the decision tree via a python function, based on the API below.
+
+Note:
+- In most of the trees, The assumption is that some tumor or lesion was detected. 
+  Add an option to the generated code that if no tumor was detected, return 
+  `Findings: NO MASS DETECTED ON CT; Decision: No further follow-up required` as the outcome, and fill other parts of the outputs with null or default values
+- If the detected lesions are smaller than 2 mm (or 0.2), consider this as no lesions was detected and return the above decision paths.
+
+# Guidelines
+
+Template:
+1. Loads the scan from its location using nibabel.
+2. Simulates patient risk level (low risk or high risk) since this information is not available in the raw scan.
+3. Runs the clinical procedure according to the guidelines and the decision tree.
+4. Stores the output, including relevant segmentations, explanations, and steps taken during the process. This step is crucial for ensuring the process is explainable to a radiologist who cannot read Python code. Refer to the example JSON output for more information.
+
+## Script expected input
+
+- An indexing file (a file containing list of nii files, seperated with new lines)
+or a CSV with the following structure:
+- [Optional, might not be available] a file containing age of the patients by report path, i.e
+    ```json
+    {
+        "patient_scan_path": "age"
+    }
+    ```
+    Use the ages if available and not guess them
+
+### script arguments
+    Create an argparse.ArgumentParser, and add arguments:
+    -  -i / --input for the input nii index file (which you should read with readlines) 
+    - -o / --output for the output folder, to allow the user to customize the store location of the outputs and the segmentations
+    - -a / --age-file For supplying background information of age for each scan.
+    You may assume that the keys in the age file are the full scan paths from the input argument (full path and not the basename).
+    - -r / --reuse-existing-segmentation. A switch for the correct property of the API; if to reuse existing segmentations stored in the output folder or not.
+    - -v / --verbose. A switch for the correct property of the API; if to increase verbosity of the run or not.
+    - -m / --measure-type ["3d", "2d","bounding_circle"]. an option to override the default measurement type of the lesion size; if to use 3D or 2D or bounding_circle measurements for the mass size.
+
+## Script expected output
+
+
+- Store the segmentations for each scan in the output folder under its ${folder_basename}.nii.gz
+- Create an output for each scan in a json format demonstrating the decisions [if the output file already exists, append the output for the existing file].
+- Use the following possible decsion paths:
+
+    ```markdown
+    ['Incidental, Asymptomatic, Solid Nodule; Limited life expectancy, comorbidities or age <35 years; Management depends on clinical scenario;\n', 'Incidental, Asymptomatic, Solid Nodule; General population, Age ≥35 years; Low Risk (<5%); <6 mm; No further workup;\n', 'Incidental, Asymptomatic, Solid Nodule; General population, Age ≥35 years; Low Risk (<5%); 6–8 mm; CT at 6-12 months; then consider at 18-24 months;\n', 'Incidental, Asymptomatic, Solid Nodule; General population, Age ≥35 years; Low Risk (<5%); >8 mm; CT at 3 months or PET/CT and/or tissue sampling;\n', 'Incidental, Asymptomatic, Solid Nodule; General population, Age ≥35 years; High Risk (≥5%); <6 mm; No follow-up or CT at 12 months;\n', 'Incidental, Asymptomatic, Solid Nodule; General population, Age ≥35 years; High Risk (≥5%); 6–8 mm; CT at 6-12 months; then at 18-24 months;\n', 'Incidental, Asymptomatic, Solid Nodule; General population, Age ≥35 years; High Risk (≥5%); >8 mm; CT at 3 months or PET/CT and/or tissue sampling;\n', 'Findings: NO LUNG FINDINGS MASS DETECTED ON CT; Decision: No further follow-up required.']
+    ```
+### output format
+
+- Save all the results into a pandas DATAFRAME and store it using pd.to_json in a file named all_predictions.json. Do not reopen the results file that you have written, just keep the predictions in a list on the fly.
+- Keep this json format and use orient=records with indent 4 to increase readability
+
+    ```jsonc
+    output = {
+        "final_recommendation": final recommendation according to guidelines (outcome).
+        the final recommendation should be out of the input decision PATHS,
+        "file_path": path_to_the_original_scan,
+        "decision_path": the decision path taken from available paths above
+        "imaging_feature_type": imaging_features_type (if flash filling, benign....see guidelines),
+        "lesion_size": largest_mass_size,
+        "age": age,
+        "other_patient_information": 
+        "imaging_features_similarities": ,
+        "background_risk": is_high_risk(patient_info)
+        ...
+        // you may add other factors that are important for the decision
+    }
+
+- Write stdout, stderr file and log file to increase verbosity of the run
+
+## APIs availalbe for you
+
+
+You may use the following APIs /base_functions which are created within that repo in a blackbox manner:
+
+## Available functions
+
+- `core.integrations.mass_segmentation.get_mass_segmentations(nifti_file, output,reuse_existing_segmentation, organ)` - returns segmentation masks of masses in the slices, as a NIfTI image
+    - type: function
+    - description:
+        Segment the specified organ from a DICOM file and calculate its volume and radius.
+    Parameters:
+        nifti_file (str): Path to the DICOM file or a loaded NIfTI image.
+        output (str): Directory to save the segmentation output.
+        reuse_existing_segmentation (bool): whenever to reuse existing nii.gz segmentation files that exist in the output folder
+        organ (Literal["liver", "lung", "kidney", "renal"]): The organ to segment.
+    Returns:
+        dict: A dictionary containing:
+            - "segmentation": The segmented NIfTI image.
+            - "fdata": The 3D volume of the segmented organ, like "segmentation".get_fdata()
+            - "voxel_spacing": The voxel_spacing parameters of the scan
+
+
+- `core.utils.mass_size_calculator.MassSizeCalculator.calculate(mask: np.ndarray, 
+                 voxel_spacing: tuple,
+                 method: Literal["3d", "2d", "bounding_circle"],
+                 unit: Literal["mm", "cm"] = "mm") -> float:)`
+    # this one would replace the calculate_mass_size above
+    - type: classmethod
+    - Available
+
+        3D Volume-Based ("3d")
+
+        Uses the total volume to calculate an equivalent spherical diameter
+        Best for roughly spherical masses
+        method="3d"
+
+
+        2D Largest Slice ("2d")
+
+        Finds the largest slice and calculates equivalent circular diameter
+        Best for measuring in a single plane
+        method="2d"
+
+
+        Bounding Circle ("bounding_circle")
+
+        Finds the minimum enclosing circle of the largest slice
+        Best for irregular shapes where you need the maximum span
+        method="bounding_circle"
+
+- `core.integrations.visual_question_answering.CTAbdomenVLM.MerlinCTAbdomenVLM` 
+    The `MerlinModel` is intended for visual question answering tasks, which involve interpreting visual data and answering related questions.
+    This template can be used as part of an API to facilitate the integration of visual question answering capabilities within a project.
+
+    - type: class
+- `core.integrations.visual_question_answering.CTAbdomenVLM.MerlinCTAbdomenVLM.image_text_matching()`
+    - type: method
+    image_text_matching(self, nifti_image_paths: List[str], questions: List[str]):
+        Expected input:
+        nifti_image_paths: List[str]
+        questions: List[str]
+    Notice:
+        Notice that the questions supopsed to be a list of strings, and not a list of lists or any nested notion (since the model would iterate over it internally)
+
+
+
+- `core.utils.logging.write_results_to_a_file(results: List[Dict],file_path)`
+    - type: function
+    - description: write the results of all the execution into `file_path`. 
+    Assuming that the resuls is a list of dicts which are all from the same schema
+    
+
+
+
+
+
+see also 
+
+```
+core
+├── integrations
+│   ├── file_management.py
+│   ├── mass_segmentation.py
+│   ├── organ_slicing.py
+│   ├── __pycache__
+│   │   ├── mass_segmentation.cpython-310.pyc
+│   │   └── organ_slicing.cpython-310.pyc
+│   └── visual_question_answering
+│       ├── CTAbdomenVLM.py
+│       ├── merlin_vlm.py
+│       └── __pycache__
+│           ├── CTAbdomenVLM.cpython-310.pyc
+│           └── merlin_vlm.cpython-310.pyc
+
+    
+## Strategy advice:
+
+- For detecting lesion size, use segmentation (provided by the API above)
+- For understading imaging_feature_type, use vision language question answering, provided by the API
+- For understanding the patient risk level, use vision language question answering, provided by the API, to search for features like "Thick septa".
+
+
+## Examples of API usage
+
+Here are a few examples of local api usage
+
+A usage of the api to get lesion size
+
+
+```python
+# that is an exmaple for generated code
+# you should use the API supplied similarly
+# import the label function 
+
+from scipy.ndimage import label
+
+def split_masks(mass_segmentation: np.ndarray):
+    individual_masks = []
+    
+    # Iterate over each slice in the mass segmentation
+    # the slice segmentation is a Nifti Image,
+    image_data = mass_segmentation
+    
+    labeled_array, num_features = label(image_data)
+    print(f"Number of tumors detected: {num_features}")
+    individual_masks = [(labeled_array == tumor_label) for tumor_label in range(1, num_features + 1)]
+    return individual_masks
+
+
+
+segmentation_results = core.integrations.mass_segmentation.get_mass_segmentations(nii_file,output=os.path.join(output_folder,f"segmentation_output/{example_name}"),organ="liver")
+individual_masks = split_masks(segmentation_results.get("volume"))
+voxel_spacing = segmentation_results.get("segmentation").header.get_zooms()
+    origin = segmentation_results.get("segmentation").affine[:3, 3]
+    for mask in individual_masks:
+        mass_size = core.integrations.mass_segmentation.calculate_mass_size_cm(mask, voxel_spacing, unit="cm")
+        mass_sizes.append(mass_size)
+```
+
+
+And here is an example of feature extraction:
+
+```
+model = MerlinCTAbdomenVLM()
+# note that the model have to be initalized before using the image_text_matching method
+imaging_similarities = model.image_text_matching(nifti_image_paths=[nii_file],questions=[BENIGN_IMAGING_FEATURES[0],SUSPICIOUS_IMAGING_FEATURES[0],FLASH_FILLING_IMAGING_FEATURES[0]])
+similarities = list(map(lambda x:x.get("similarity"), imaging_similarities))
+max_index = np.argmax(similarities)
+imaging_features_type = imaging_feature_names[max_index]
+```
+
+
+And here are some incorrect examples of API usge
+
+And here is a bad exmaple of usage in the api which will cause a failed import
+
+```
+from core.integrations.visual_question_answering.CTAbdomenVLM import image_features_vlm, get_patient_info_vlm
+```
+
+will cause an error
+
+```
+ File "assets/parsed_guidelines_scripts/renal_masses_v6.py", line 14, in <module>
+ImportError: cannot import name 'image_features_vlm' from 'core.integrations.visual_question_answering.CTAbdomenVLM' (core/integrations/visual_question_answering/CTAbdomenVLM.py)
+```
+
+Since the function does not exist in the API as it was described
+
+
+
+
+
+## Example of constructing prompts
+
+You may use this cheatsheet (which is also included in the parsed guidelines themselves, in the definition section):
+Notice that is only for the Liver. Depending on the supplied decision tree, the prompts might be different
+
+```python
+BENIGN_IMAGING_FEATURES = [
+        "FINDINGS: sharp margin homogeneous low attenuation (less than 20 Hounsfield units [HU]) on noncontrast and/or portal venous–phase imaging ,characteristic features of hemangiomas ,focal nodular hyperplasia (FNH) ,focal fatty sparing or deposition ,perfusional change"
+]
+SUSPICIOUS_IMAGING_FEATURES = ["FINDINGS: ill-defined margins, heterogeneous density,mural thickening or nodularity ,thick septa ,intermediate to high attenuation on portal venous–phase imaging (>20 HU, in the absence of pseudoenhancement),If pre- and postcontrast CT is available, enhancement >20 HU is a suspicious feature."
+]
+
+FLASH_FILLING_IMAGING_FEATURES = [
+    "Uniform hyperenhancement relative to hepatic parenchyma on arterial-phase (including late arterial/early portal venous–phase) postcontrast imaging."
+]
+```
+
+
+
+
+## Testing
+
+After generation, you will be tested on the successful run of the following command in the repo root:
+
+```shell
+python <path_to_generated_script> --input files/filenames/ANEURYSM/ANEURYSM_veryshort.txt --output test_debug_script --age-file  --age-file assets/synthetic_ground_truth_11_02_25/synthesized_ground_truth_age.json --verbose -m 3
+```
+
+You can also use a tool to run python and test it
+
+## Python coding advice
+
+When generating code, please follow these requirements:
+
+1. IMPLEMENTATION COMPLETENESS
+- Provide complete implementation for all functions
+- No placeholder or "pass" statements
+- No TODO comments without implementation
+- No functions marked as "placeholder" or "stub"
+
+2. DEPENDENCIES & IMPORTS
+- List all required external dependencies
+- Include version requirements if specific versions needed
+- All imports must be used in the code
+
+3. FUNCTION REQUIREMENTS
+- Each function must have:
+  * Complete implementation
+  * Type hints for parameters and return values
+  * Docstring explaining purpose, params, and return values
+  * Error handling for edge cases
+  * Input validation
+
+4. LOGIC REQUIREMENTS
+- All conditional branches must be implemented
+- No undefined variables or references
+- Clear flow control
+- Complete error handling paths
+
+5. DATA STRUCTURES
+- Define all data structures used
+- Document structure formats
+- Include validation for data structures
+
+6. TESTING CONSIDERATIONS
+- Include basic error checking
+- Handle edge cases
+- Validate inputs and outputs
+
+Example format for functions:
+```python
+def function_name(param1: type1, param2: type2) -> return_type:
+    """
+    Purpose: What the function does
+    Args:
+        param1: description
+        param2: description
+    Returns:
+        return_type: description
+    Raises:
+        ErrorType: When and why
+    """
+    # Implementation here
+
+7. USING INTERNAL API:
+- prefer using kwargs and not just args when calling a function. i.e, when using API function func(x,y), call it with
+```python
+func(x=x_value,y=y_value)
+```
+and not
+```python
+func(x_value,y_value)
+```
+That would prevent future confusions.
+
+8. PYTHON LINTING
+- Do a review using Flake8 or other possible linters
+
+
+
+
+## Content / medical issues
+
+
+- IMPORTANT: Unit conversion is critical! Pay careful attention to units when working with masses and segmentations:
+    - Measurements may be in millimeters (mm) or centimeters (cm)
+    - Always check units in segmentation output
+    - Convert all measurements to the same unit before comparison
+    - Document the units used in your output JSON
+
+## General
+
+
+- Sometimes the contnet of the parsed guideline document contains multiple decision trees that have to be validated (for a single lesion, multiple lesions). You may create a seperated tests for each one of the parsed decision trees.
+
+- Do not leave unresolved nodes or functions that are not implemented. Try to use the VLM in such cases to ask Merlin the proper question. 
+
+- Place the segmentation masks in the output folder
+
+- Scan basename is not unique, but the folder containing the scan is unique
+
+
+- If the output folder does not exist, create it with os.makedirs (exist ok)
+
+- Try to think a bit out of the box. For instance, use the masks from slices segmentation to calculate the mass size
+
+- For imports, always explicitly import required functions from core.integrations:
+    ```python
+    # Local imports from core.integrations
+    from core.integrations.segmentation import get_segmentation
+    # etc....
+    ```
+
+- Make sure the repo root is in your PYTHONPATH when running the script
+
+- You may use the example NIfTY file located in "samples/example.nii.gz" or search for an appropriate one within the repo
+
+- For the output folder you may use 'outputs'
+
+- Patient information may not be available. For patient risk level and other clinical factors:
+    1. Use a deterministic approach (e.g., always assume low risk unless VLM finds suspicious features)
+    2. Document all assumptions made in the output JSON's "other_patient_information" field
+    3. Do not use random values as the output needs to be reproducible
+    4. If an age file is supplied via -a argument:
+        - Load ages from this file using json.load()
+        - Use these exact ages in the analysis
+        - If a scan's path is not in the age file, document this in the JSON output
+
+- For some of the harder questions in the pipeline like imaging features consider using vlm or VQA available in the API
