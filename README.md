@@ -8,7 +8,7 @@ This is the official implementation of InformCT framework for identifying and ma
 
 ## Updates June 2026
 
-Added documentation changes to complete details already in the paper. For any further support you may open here an issue/discussion or contact the correspondig author directly [via Email](mailto:itankel@outlook.com)
+Added documentation changes to complete details already in the paper. The code is going thorugh improvements and documentation updates to make it more accesible and deployable. For any further support you may open here an issue/discussion or contact the correspondig author directly [via Email](mailto:itankel@outlook.com)
 
 ## Table of Contents
 
@@ -31,8 +31,11 @@ To get started with the project, follow these steps:
 1. Clone the repository:
 
 ```bash
-  git clone https://github.com/idan-tankel/InformCT.git
-  cd InformCT
+  #!/bin/bash
+  git clone https://github.com/idan-tankel/InformCT_public.git
+  cd InformCT_public
+  # that is mainly for totalsegmentator and nnunet submodules
+  # and for the INFORMCT dataset (custom submodule) 
   git submodule update --init --recursive
 ```
 
