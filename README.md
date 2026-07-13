@@ -1,7 +1,7 @@
 # InformCT: Integrating LLMs and VLMs for Incidental Findings Management in Abdomen CT
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![arXiv](https://img.shields.io/badge/arXiv-1234.56789-b31b1b.svg)](https://arxiv.org/abs/2512.14732)
+[![arXiv](https://img.shields.io/badge/arXiv-2512.14732-b31b1b.svg)](https://arxiv.org/abs/2512.14732)
 
 This is the official implementation of InformCT framework for identifying and managing incidental findings using agantic pipeline. The examplified downstream task is to enhance the accuracy and efficiency of detecting incidental findings in medical images. For additional details refer the arXiv paper link above 
 
