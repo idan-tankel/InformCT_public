@@ -1,21 +1,14 @@
 # InformCT: Integrating LLMs and VLMs for Incidental Findings Management in Abdomen CT
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![arXiv](https://img.shields.io/badge/arXiv-1234.56789-b31b1b.svg)](https://arxiv.org/abs/2512.14732)
 
-This is the official implementation of the InformCT framework for identifying and managing incidental findings using Retrieval-Augmented Generation with Vision-Language Models (RAG-VLM). The goal is to enhance the accuracy and efficiency of detecting incidental findings in medical images.
+This is the official implementation of InformCT framework for identifying and managing incidental findings using agantic pipeline. The examplified downstream task is to enhance the accuracy and efficiency of detecting incidental findings in medical images. For additional details refer the arXiv paper link above 
 
-## Citation
 
-If you use this code or methodology in your research, please cite our work:
+## Updates June 2026
 
-```bibtex
-@article{informct2025,
-  title={InformCT: Integrating LLMs and VLMs for Incidental Findings Management in Abdomen CT},
-  author={[Authors]},
-  journal={[Journal/Conference]},
-  year={2025}
-}
-```
+Added documentation changes to complete details already in the paper. For any further support you may open here an issue/discussion or contact the correspondig author directly [via Email](mailto:itankel@outlook.com)
 
 ## Table of Contents
 
@@ -373,3 +366,24 @@ For questions, issues, or discussions:
 ## Disclaimer
 
 This software is provided for research purposes only. It is not intended for clinical use or medical decision-making. Always consult with qualified healthcare professionals for medical advice.
+
+
+## Citation
+
+If you use this code or methodology in your research, please cite our work:
+
+```bibtex
+@InProceedings{pmlr-v315-tankel26a,
+  title = 	 {INFORM-CT: INtegrating LLMs and VLMs FOR Incidental Findings Management in Abdominal CT},
+  author =       {Tankel, Idan and Mazor, Nir and Brada, Rafi and Lebedis, Christina and Ben-Yosef, Guy},
+  booktitle = 	 {Proceedings of The 9th International Conference on Medical Imaging with Deep Learning},
+  pages = 	 {2461--2473},
+  year = 	 {2026},
+  editor = 	 {Huo, Yuankai and Gao, Mingchen and Kuo, Chang-Fu and Jin, Yueming and Deng, Ruining},
+  volume = 	 {315},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {08--10 Jul},
+  publisher =    {PMLR},
+  pdf = 	 {https://raw.githubusercontent.com/mlresearch/v315/main/assets/tankel26a/tankel26a.pdf},
+  url = 	 {https://proceedings.mlr.press/v315/tankel26a.html}
+```
