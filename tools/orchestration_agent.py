@@ -10,18 +10,11 @@ from langchain.tools import tool
 from langchain_experimental.utilities import PythonREPL
 # https://python.langchain.com/docs/integrations/tools/python/
 sys.path.insert(0, ".")
-from core.utils.azure_openai_utils import get_token, RateLimitedAzureChatOpenAI
 from langchain.memory import ConversationBufferMemory
-from utils.config_helper import load_azure_config, setup_environment
+from utils.config_helper import setup_environment
 from argparse import ArgumentParser
 import git
 from typing import Dict
-
-# Load Azure configuration
-config = setup_environment()
-APIM_KEY = config['APIM_KEY']
-OPENAI_DEPLOYMENT_MODEL = config['OPENAI_DEPLOYMENT_MODEL']
-OPENAI_AZURE_API_VERSION = config['OPENAI_AZURE_API_VERSION']
     
     
 class ThinkingCodeGenerator:
@@ -184,6 +177,68 @@ class ThinkingCodeGenerator:
             },
         )
 
+
+def _build_llm(llm_type: str, llm_model: str = None):
+    """Instantiate the requested LLM provider.
+
+    For Azure the configuration is loaded from environment variables /
+    the keys module as before.  For all other providers the Azure credential
+    setup is skipped so missing keys do not cause a crash.
+
+    Parameters
+    ----------
+    llm_type:
+        Provider identifier, one of: ``azure``, ``ollama``, ``huggingface``,
+        ``llamacpp``, ``local_openai``, ``medgemma``.
+    llm_model:
+        Optional model specifier whose meaning depends on the provider:
+        * ``ollama``      – Ollama model name (e.g. ``"llama3.2"``)
+        * ``huggingface`` – HuggingFace Hub model ID
+        * ``llamacpp``    – path to a GGUF model file
+        * other providers – ignored
+    """
+    import sys as _sys
+    _sys.path.insert(0, ".")
+    from AbdominalCT_dataset.models import load_llm
+
+    kwargs = {}
+
+    if llm_type == "azure":
+        from utils.config_helper import setup_environment
+        from core.utils.azure_openai_utils import get_token
+        config = setup_environment(llm_provider="azure")
+        token = get_token()
+        kwargs = {
+            "azure_deployment": config["OPENAI_DEPLOYMENT_MODEL"],
+            "default_headers": {
+                "Authorization": f"******",
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": config["APIM_KEY"],
+            },
+            "api_key": "xxx",
+            "api_version": config["OPENAI_AZURE_API_VERSION"],
+        }
+    elif llm_type == "ollama":
+        if llm_model:
+            kwargs["model"] = llm_model
+    elif llm_type == "huggingface":
+        if not llm_model:
+            raise ValueError(
+                "--llm-model is required for the 'huggingface' provider "
+                "(e.g. --llm-model meta-llama/Llama-3.2-3B-Instruct)"
+            )
+        kwargs["model_id"] = llm_model
+    elif llm_type == "llamacpp":
+        if not llm_model:
+            raise ValueError(
+                "--llm-model must be the path to a GGUF file when using 'llamacpp' "
+                "(e.g. --llm-model ./models/llama-3.2-3B-Q4_K_M.gguf)"
+            )
+        kwargs["model_path"] = llm_model
+
+    return load_llm(llm_type, **kwargs)
+
+
 def main():
     """
     Input: checklist, meta info, scan info, patient info
@@ -207,6 +262,27 @@ def main():
     parser.add_argument("--conda-env-path", type=str, 
                         default='/home/idan/anaconda/envs/petct_vl/lib/python3.10/site-packages',
                         help="Path to the conda environment's site-packages")
+    parser.add_argument(
+        "--llm-type",
+        type=str,
+        default=os.environ.get("LLM_PROVIDER", "azure"),
+        choices=["azure", "ollama", "huggingface", "llamacpp", "local_openai", "medgemma"],
+        help=(
+            "LLM provider to use for code generation. "
+            "Defaults to the LLM_PROVIDER environment variable, or 'azure' if unset."
+        ),
+    )
+    parser.add_argument(
+        "--llm-model",
+        type=str,
+        default=None,
+        help=(
+            "Model identifier for the chosen provider. "
+            "For 'ollama': Ollama model name (e.g. 'llama3.2'). "
+            "For 'huggingface': HuggingFace Hub model ID. "
+            "For 'llamacpp': path to the GGUF model file."
+        ),
+    )
     # do not use the -c since python -c usually reserved for codes
     args = parser.parse_args()
     if args.conda_env_path not in sys.path:
@@ -218,13 +294,7 @@ def main():
     parsed_decision_tree_file = args.parsed_decision_tree_file
     parsed_code_output = args.parsed_code_output
 
-    token = get_token()
-    default_headers = {
-        'Authorization': f'Bearer {token}',
-        'Content-Type': 'application/json',
-        'Ocp-Apim-Subscription-Key': APIM_KEY
-    }
-    llm = RateLimitedAzureChatOpenAI(azure_deployment=OPENAI_DEPLOYMENT_MODEL, default_headers=default_headers, api_key="xxx",api_version=OPENAI_AZURE_API_VERSION)
+    llm = _build_llm(args.llm_type, args.llm_model)
 
     with open(os.path.join(prompts_folder, "main.j2")) as f:
         main_template = f.read()
