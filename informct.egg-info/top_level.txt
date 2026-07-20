@@ -1,0 +1,12 @@
+AbdominalCT_dataset
+assets
+core
+figures
+files
+paper
+samples
+scripts
+synthetic_gt_ABDOMEN
+third_party
+tools
+utils
