@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![arXiv](https://img.shields.io/badge/arXiv-2512.14732-b31b1b.svg)](https://arxiv.org/abs/2512.14732)
+[![PaperTalk](https://img.shields.io/badge/PaperTalk-brightgreen?style=plastic&logo=target)](https://papertalk.org/papertalks/37786)
 
 This is the official implementation of InformCT framework for identifying and managing incidental findings using agantic pipeline. The examplified downstream task is to enhance the accuracy and efficiency of detecting incidental findings in medical images. For additional details refer the arXiv paper link above 
 
