@@ -211,7 +211,7 @@ def _build_llm(llm_type: str, llm_model: str = None):
         kwargs = {
             "azure_deployment": config["OPENAI_DEPLOYMENT_MODEL"],
             "default_headers": {
-                "Authorization": f"******",
+                "Authorization": f"Bearer {token}",
                 "Content-Type": "application/json",
                 "Ocp-Apim-Subscription-Key": config["APIM_KEY"],
             },

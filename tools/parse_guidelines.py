@@ -112,7 +112,7 @@ def _build_llm_for_parse_guidelines(llm_type: str, llm_model: str = None):
         kwargs = {
             "azure_deployment": config.get("OPENAI_DEPLOYMENT_MODEL", MODEL_ID),
             "default_headers": {
-                "Authorization": f"******",
+                "Authorization": f"Bearer {token}",
                 "Content-Type": "application/json",
                 "Ocp-Apim-Subscription-Key": config.get("APIM_KEY", APIM_KEY),
             },
